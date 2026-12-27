@@ -1,0 +1,8 @@
+{
+  "excel_output": ["R-201","R-301","R-501"],
+  "mobile_offline": ["D01","D05","D09","D13"],
+  "enterprise_login": ["D02","D07","D11"],
+  "dashboard_latency": ["D03","D06","D10"],
+  "night_mode": ["D04","D08","D12"],
+  "singletons": ["R-101","R-220","D14","D15","D16"]
+}

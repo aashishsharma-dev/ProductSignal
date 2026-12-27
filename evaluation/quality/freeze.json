@@ -1,0 +1,12 @@
+{
+  "artifacts": {
+    "evaluation/quality/audit.labels.json": "103e0d9dbe0c04d4c1f3df262f11ce07180d014c07c3b04ddbf6a9c68816f7fe",
+    "evaluation/quality/challenge.json": "4c629fe57a919e3b4d2818758884eed3bf25d6bf5b21538d8e2c0a20d91fdeaf",
+    "evaluation/quality/challenge.labels.json": "80f0393a3941201ed5a75903e8bfef65def131cceb8a7af618b6860a3657ecd5",
+    "evaluation/quality/predict.py": "8daf6ea2a418188e219351999d36d26f7ab59a37786d573c00ffdb1fe57d85ab",
+    "evaluation/quality/rubric.json": "f760eea0521b7f491ba620f098db8ed1aeb8ed64b3d6b9f3fcfaa2117b4d6446",
+    "productsignal/scaled.py": "2ddc2aef482e04b5fd04b7c24c6a09b645a179692cc6aeb939e254cff2a3301f",
+    "productsignal/signal_spans.py": "430afafaa46b30910c03953bb93efff6dbe92bca85c8275322b2b0828b2fe0d5"
+  },
+  "snapshot": "0459ae79ee4ef90beb1841a4a99a3286fe9ec871ad76737ed2095d9178413ab0"
+}

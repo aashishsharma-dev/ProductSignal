@@ -1,0 +1,80 @@
+.qSplit{grid-template-columns:1.06fr 1fr}
+.qChart{display:grid;gap:2px}
+.qBar{width:100%;border-radius:6px;padding-inline:5px}
+.qBar:hover,.qBar[aria-pressed=true]{background:#f2f8f9}
+.qBar[aria-pressed=true] b{color:var(--green)}
+.qTime{font-size:12px;margin-top:13px;color:var(--muted);gap:7px}
+.qTime svg{width:15px}
+.qExample{font-size:14px;margin-top:12px;line-height:1.48;overflow-wrap:anywhere}
+.qExample+.qExample{border-top:1px solid var(--line);padding-top:10px}
+.qExample small,.qPair small{display:block;color:var(--muted);font-size:11.5px;margin-bottom:4px;font-weight:540}
+.qAudit{overflow:hidden}
+.qTabs{display:flex;gap:24px;border-bottom:1px solid var(--line);padding-inline:var(--pad-card)}
+.qTabs button{color:#5d6d83;font-size:13px;font-weight:580;padding:17px 0 14px;border-bottom:3px solid transparent}
+.qTabs button[aria-pressed=true]{color:var(--green);border-color:var(--green)}
+.qBody{padding:var(--pad-card)}
+.qBody:has(table){padding:0}
+.qBody:has(table)>.subtle{padding:14px var(--pad-card)}
+.qTable .traceLink{white-space:normal;max-width:320px;line-height:1.5}
+.qTable td:last-child{white-space:normal}
+.qTable tr:hover{background:#f6fafc}
+.qPair{display:grid;width:100%;grid-template-columns:1fr 1fr 18px;gap:18px;padding:15px 0;border-bottom:1px solid var(--line);line-height:1.55;font-size:13px}
+.qPair:hover{color:var(--green)}
+.qPair svg{color:var(--muted)}
+.qPager{margin-top:16px;justify-content:space-between}
+.qPager button:disabled{cursor:default}
+.qBody>.subtle{margin-block:10px}
+.qBody:has(table)>.subtle{margin:0}
+.qTiles .metric .name{padding-right:22px}
+.qTiles .metric strong{font-size:clamp(23px,2.4vw,33px)}
+.qEvidence .labelPair b{white-space:normal}
+.qEvidence .labelPair span{flex-shrink:0}
+.qEvidence blockquote{white-space:pre-line}
+@media(max-width:1190px){
+ #benchNav{gap:16px;justify-content:space-between}
+ #benchNav button{font-size:12px;gap:5px}
+ .qTiles .metric .tile{height:25px;width:25px;top:12px;right:11px}
+ .qTiles .metric .tile svg{width:16px}
+ .qBar .labLine{grid-template-columns:97px 1fr 43px;font-size:12px}
+ .qSplit .labCard h2{font-size:16px}
+}
+@media(max-width:1090px){
+ #benchNav{gap:10px}
+ #benchNav button svg{display:none}
+ .qTiles .metric .tile{display:none}
+ .qTiles .metric .name{padding:0;font-size:12px}
+ .qTiles .metric small{font-size:11.5px}
+ .qExample{font-size:13px}
+ .qSplit .labCard{padding:16px}
+ .qSplit .subtle{font-size:12px}
+ .qTabs{gap:18px}
+ .qTable button{font-size:12px}
+}
+@media(max-width:800px){
+ .qSplit{grid-template-columns:1fr 1fr}
+ .qBar .labLine{grid-template-columns:86px 1fr 40px;gap:6px}
+ .qTabs button{font-size:12px}
+ .qTable td,.qTable th{white-space:normal}
+ .qSplit .labCard h2{font-size:15px}
+ .qTime{font-size:11px}
+ .qTiles .metric small{font-size:11px}
+}
+@media(max-width:700px){
+ .qSplit{grid-template-columns:1fr}
+ .qTiles{grid-template-columns:1fr 1fr}
+ .qTabs{display:grid;grid-template-columns:1fr 1fr;gap:0 8px}
+ .qTabs button{padding:13px 0 10px}
+ .qTable tr{grid-template-columns:repeat(2,1fr)}
+ .qTable td:last-child{overflow-wrap:anywhere}
+ .qPair{grid-template-columns:1fr;gap:8px}
+ .qPair svg{display:none}
+ #evaluation .evalContext:has(+ #scores .qTiles){align-items:flex-start;flex-direction:column}
+}
+@media(max-width:420px){
+ .qTabs button{font-size:11.5px}
+ #evaluation:has(.qTiles) #options{flex-wrap:wrap}
+ #evaluation:has(.qTiles) #options .control{font-size:11.5px;padding-inline:6px;gap:4px}
+ #evaluation:has(.qTiles) #options svg{width:13px}
+ #benchNav button{font-size:11px}
+ .qSplit .labCard{padding:13px}
+}

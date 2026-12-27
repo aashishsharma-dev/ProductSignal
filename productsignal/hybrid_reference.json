@@ -1,0 +1,95 @@
+{
+  "threshold": 0.42,
+  "regression": {
+    "n": 24,
+    "positives": 12,
+    "reviews": 11,
+    "positives_in_review": 5,
+    "rule": {
+      "tp": 6,
+      "fp": 1,
+      "fn": 6,
+      "tn": 11,
+      "precision": 0.8571428571428571,
+      "recall": 0.5,
+      "f1": 0.631578947368421,
+      "accuracy": 0.7083333333333334
+    },
+    "semantic": {
+      "tp": 10,
+      "fp": 9,
+      "fn": 2,
+      "tn": 3,
+      "precision": 0.5263157894736842,
+      "recall": 0.8333333333333334,
+      "f1": 0.6451612903225806,
+      "accuracy": 0.5416666666666666
+    },
+    "union": {
+      "tp": 12,
+      "fp": 9,
+      "fn": 0,
+      "tn": 3,
+      "precision": 0.5714285714285714,
+      "recall": 1.0,
+      "f1": 0.7272727272727273,
+      "accuracy": 0.625
+    },
+    "validated": {
+      "tp": 7,
+      "fp": 1,
+      "fn": 5,
+      "tn": 11,
+      "precision": 0.875,
+      "recall": 0.5833333333333334,
+      "f1": 0.7,
+      "accuracy": 0.75
+    }
+  },
+  "fresh": {
+    "n": 24,
+    "positives": 12,
+    "reviews": 12,
+    "positives_in_review": 4,
+    "rule": {
+      "tp": 4,
+      "fp": 4,
+      "fn": 8,
+      "tn": 8,
+      "precision": 0.5,
+      "recall": 0.3333333333333333,
+      "f1": 0.4,
+      "accuracy": 0.5
+    },
+    "semantic": {
+      "tp": 9,
+      "fp": 9,
+      "fn": 3,
+      "tn": 3,
+      "precision": 0.5,
+      "recall": 0.75,
+      "f1": 0.6,
+      "accuracy": 0.5
+    },
+    "union": {
+      "tp": 9,
+      "fp": 10,
+      "fn": 3,
+      "tn": 2,
+      "precision": 0.47368421052631576,
+      "recall": 0.75,
+      "f1": 0.5806451612903226,
+      "accuracy": 0.4583333333333333
+    },
+    "validated": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 7,
+      "tn": 12,
+      "precision": 1.0,
+      "recall": 0.4166666666666667,
+      "f1": 0.5882352941176471,
+      "accuracy": 0.7083333333333334
+    }
+  }
+}

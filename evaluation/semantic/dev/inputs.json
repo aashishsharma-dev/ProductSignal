@@ -1,0 +1,66 @@
+[
+  {
+    "id": "D01",
+    "text": "Please add an Excel export for our month-end report."
+  },
+  {
+    "id": "D02",
+    "text": "We need to import Excel workbooks when onboarding new suppliers."
+  },
+  {
+    "id": "D03",
+    "text": "Our team wants the weekly sales results saved directly to an .xlsx file."
+  },
+  {
+    "id": "D04",
+    "text": "Let us download a PDF of the dashboard instead."
+  },
+  {
+    "id": "D05",
+    "text": "An Excel download is no longer necessary. We use the API."
+  },
+  {
+    "id": "D06",
+    "text": "Can the system email each branch a Microsoft Excel workbook of outstanding orders?"
+  },
+  {
+    "id": "D07",
+    "text": "Give finance a native workbook for Excel, with each region on its own tab."
+  },
+  {
+    "id": "D08",
+    "text": "Excel corrupts the dates when I open the CSV report. Please fix the CSV formatting."
+  },
+  {
+    "id": "D09",
+    "text": "Does your connector read our existing .xlsx files?"
+  },
+  {
+    "id": "D10",
+    "text": "Please export these figures as an Office Open XML spreadsheet."
+  },
+  {
+    "id": "D11",
+    "text": "Schedule a daily alert when a support ticket is overdue."
+  },
+  {
+    "id": "D12",
+    "text": "The board needs an XLSX download instead of a flat CSV."
+  },
+  {
+    "id": "D13",
+    "text": "Let us receive the aging report as a native Excel workbook."
+  },
+  {
+    "id": "D14",
+    "text": "How can we group the charts on the dashboard into tabs?"
+  },
+  {
+    "id": "D15",
+    "text": "We have not decided what format the report should use."
+  },
+  {
+    "id": "D16",
+    "text": "Can I get the audit results in an editable Excel file from Meridian?"
+  }
+]

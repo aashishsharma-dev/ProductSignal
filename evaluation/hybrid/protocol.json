@@ -1,0 +1,9 @@
+{
+  "question": "Does the buyer actively request a report or analysis delivered as a native Excel workbook?",
+  "exclude": "Inbound-only files, unspecified format, other products or formats, feedback without a new request and withdrawn demand.",
+  "positive": "Explicit outbound native Excel need, including mixed requests with a clear new outbound ask.",
+  "primary": "Count only include. A positive sent to review is a miss until a human accepts it. Report review burden separately. Score rules, semantic, union and validated on identical text.",
+  "threshold": 0.42,
+  "selection": "Keep Lesson 4 calibration fixed. Freeze policy before creating the additional synthetic set. Original 24 are regression only.",
+  "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41"
+}

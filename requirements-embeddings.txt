@@ -1,0 +1,4 @@
+# Optional local CPU inference for the Intel Mac used in this project.
+numpy==2.3.5
+openvino==2025.4.1
+tokenizers==0.22.2

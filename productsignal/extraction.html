@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ProductSignal · Signal extraction</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f7f7f1;color:#153f36;font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{max-width:1150px;margin:auto;padding:0 28px 38px}
+header,nav,.brand,.line,.controls,.tags,.tabs{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+header,.line,.controls{justify-content:space-between}
+header{padding:18px 0;border-bottom:1px solid #ccdbd1}
+.brand{font-weight:750;letter-spacing:-.75px;font-size:21px}
+.logo{display:flex;align-items:end;gap:3px}.logo i{background:#08725d;width:5px;height:10px}.logo i+i{height:16px}.logo i+i+i{height:22px;background:#c4662d}
+a{color:#08614e;text-underline-offset:3px}nav,.note,footer,small{color:#516b61;font-size:13px}
+h1,h2,p,blockquote{margin:0}h1{font:normal clamp(34px,4.5vw,48px)/1.1 Georgia,serif;letter-spacing:-1.5px;margin:6px 0 9px}
+h2{font-size:19px;letter-spacing:-.45px;line-height:1.3}p{color:#375c50}.eyebrow{font-size:11px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:#16624d}
+.hero{padding:20px 0}.hero p{max-width:720px}
+button,select{font:600 14px/1.35 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:inherit;background:#fff;border:1px solid #bbcfc2;border-radius:8px;padding:10px 13px;cursor:pointer;max-width:100%}
+button:focus-visible,summary:focus-visible,select:focus-visible{outline:3px solid #d18a44;outline-offset:2px}
+button:hover{border-color:#13624f;box-shadow:inset 0 0 0 1px #13624f}
+select{max-width:min(100%,410px);text-overflow:ellipsis}select#date{background:transparent}
+label{font-size:13px;font-weight:650;display:grid;gap:5px;min-width:0}
+.controls{align-items:end;margin-bottom:16px}.tags{gap:6px}
+#examples button,.chip{font-size:12px;padding:7px 10px;border-radius:18px}
+#examples button[aria-pressed=true],.tabs button[aria-pressed=true]{background:#145745;border-color:#145745;color:white}
+.grid{display:grid;grid-template-columns:0.92fr 1.08fr;gap:16px;align-items:start}
+.source{border-radius:15px;background:#123f36;color:white;padding:22px}
+.source .eyebrow{color:#a8dfc8}.source small,.source p{color:#dbede5}
+.source h2{font:normal 25px/1.2 Georgia,serif;margin:6px 0}
+blockquote{font:normal 21px/1.55 Georgia,serif;white-space:pre-wrap;overflow-wrap:anywhere;margin:19px 0}
+mark{color:inherit;background:transparent;border-bottom:1px dotted #c2d8cd;cursor:pointer}
+mark.active{background:#f9d5aa;color:#462e14;border-radius:3px;box-shadow:0 0 0 2px #f9d5aa;border-bottom-color:transparent}
+.source .line{border-top:1px solid #477164;padding-top:14px}
+.source button{background:#f6f9ed;color:#123f36;border:none;padding:9px 13px}
+button:disabled{cursor:wait;opacity:.7}
+.signals .line{margin:2px 0 10px}.card{display:block;text-align:left;width:100%;padding:12px 14px;margin:7px 0;background:white;border-color:#cfddd2;font-size:14px;overflow-wrap:anywhere}
+.card[aria-pressed=true]{background:#e8f2ea;border-color:#27735b;box-shadow:inset 3px 0 #1c7859}
+.title{display:flex;align-items:center;gap:9px;flex-wrap:wrap}.title b{font-size:15px}.title small{margin-left:auto;font-size:12px}
+.quote{display:block;font-weight:400;margin-top:6px;color:#304d44}
+code{font:12px Menlo,monospace;color:#995227}.pill{font-size:11px;font-weight:650;background:#ebf1f0;color:#46645c;padding:3px 8px;border-radius:6px}.yes{background:#d8eddf;color:#176246}.warning{color:#874619;background:#fcebd8}
+.audit{background:white;border:1px solid #cddcd0;border-radius:13px;padding:17px 20px;margin-top:14px}
+.audit h2{margin:4px 0 10px}.trail{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:10px 0}.trail div{min-width:130px;flex:1;border-left:2px solid #a9c9b7;padding-left:10px}.trail b{display:block}.audit p{font-size:14px}
+details{margin-top:10px}summary{font-size:13px;font-weight:650;cursor:pointer}pre{font:12px/1.5 Menlo,monospace;white-space:pre-wrap;word-break:break-word;background:#edf2eb;padding:12px;border-radius:6px}
+#comparison{border-top:1px solid #c8d9cf;margin-top:22px;padding-top:20px}
+.tabs{gap:3px;background:#e1ebe3;border-radius:9px;padding:4px}.tabs button{background:transparent;border:0;font-size:13px;padding:8px 10px}
+#groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(265px,100%),1fr));gap:10px;margin-top:12px}
+.group{padding:15px;background:white;border:1px solid #cfddd2;border-radius:12px;overflow-wrap:anywhere}
+.group p{font:17px/1.36 Georgia,serif;margin:9px 0 14px}
+.group .pill{display:inline-block;margin-top:9px}
+footer{border-top:1px solid #d0ddd3;margin-top:22px;padding-top:13px}
+[hidden]{display:none!important}
+@media(max-width:790px){.grid{grid-template-columns:1fr}.source{padding:18px}main{padding:0 15px 30px}blockquote{font-size:19px}.trail div{min-width:95px}.trail{gap:7px}label{width:100%}select{max-width:100%;width:100%}.controls{gap:10px}.audit{padding:14px}.title small{margin-left:0}}
+</style></head>
+<body><main>
+<header><div class="brand"><span class="logo"><i></i><i></i><i></i></span>ProductSignal</div>
+<nav><a href="/weekly">Weekly signal</a><a href="/feedback">← Lesson 9 · Feedback</a><a href="/review">Lesson 11 · Review</a><small id="mode"></small></nav></header>
+<div class="hero"><div class="eyebrow">Lesson 10 &nbsp; / &nbsp; Meridian Systems &nbsp; / &nbsp; Signal extraction</div>
+<h1>What did the customer actually ask for?</h1>
+<p>A single conversation can contain praise, a problem and a question. Select an excerpt to see how the rules and local AI interpreted the same words.</p></div>
+<div class="controls">
+<label>Evidence through<select id="date"><option value="2027-01-26">Tue 26 Jan 2027</option><option value="2027-01-25">Mon 25 Jan 2027</option><option value="2027-01-22">Fri 22 Jan 2027</option></select></label>
+<label>Source record<select id="records"></select></label><div class="tags" id="examples"></div>
+</div>
+<p id="status" role="status"></p>
+<div id="content" hidden>
+<div class="grid" id="study">
+<section><article class="source"><div class="eyebrow" id="meta"></div><h2 id="account"></h2><small id="voice"></small>
+<blockquote id="body"></blockquote>
+<div class="line"><small id="timing"></small><button id="run">Run Qwen locally</button></div>
+<p id="progress" role="status" class="note"></p></article>
+<div class="audit" id="audit" aria-live="polite"></div></section>
+<section class="signals"><div class="line"><h2 id="headline"></h2><small id="count"></small></div>
+<div id="cards"></div><small>Questions can point to a documentation need. A milestone provides timing. Neither proves a missing feature.</small>
+</section></div>
+<section id="comparison"><div class="line"><h2>Which records sound related?</h2>
+<div class="tabs" role="group" aria-label="Grouping method"><button id="whole">Whole records</button><button id="extracted">Extracted excerpts</button></div></div>
+<p class="note" id="description"></p><div id="groups"></div>
+</section></div>
+<footer>Fictional Meridian data · Read-only exploration · Groups use recorded MiniLM scores at 0.36 and saved Qwen labels. A live run checks only the selected record. It never changes saved results or pipeline.</footer>
+</main><script>
+const saved = null;
+const $=id=>document.getElementById(id);
+const put=(parent,tag,text,cls)=>{const el=document.createElement(tag);if(text!==undefined)el.textContent=text;if(cls)el.className=cls;parent.append(el);return el};
+const names={praise:'Praise',problem:'Reported problem',request:'Capability request',question:'Information question',blocker:'Purchase condition',milestone:'Commercial milestone',withdrawn:'Declined or withdrawn',resolved:'Reported resolution',context:'Background',review:'Needs review'};
+const title={sales_call:'Sales call',support:'Support case',salesforce:'Salesforce',email:'Customer email',portal:'Portal idea',success:'Success meeting'};
+let data,record,idx=0,focused=0,method='extracted',epoch=0,busy=false;
+if(saved)document.querySelectorAll('nav a').forEach(a=>a.hidden=true);
+function select(i,span,scroll=false){
+ idx=i;record=data.records[i];$('records').value=String(i);$('progress').textContent='';
+ document.querySelectorAll('#examples button').forEach(b=>b.setAttribute('aria-pressed',String(i===Number(b.dataset.i))));
+ const position=record.signals.findIndex(s=>s.key===span);
+ const changed=record.signals.findIndex(s=>s.model!==s.kind||s.kind!==s.rule);
+ const problem=record.signals.findIndex(s=>s.eligible);
+ focused=position>=0?position:changed>=0?changed:Math.max(0,problem);
+ draw();
+ if(scroll)$('study').scrollIntoView({block:'start'});
+}
+function focusSpan(n){
+ focused=n;
+ document.querySelectorAll('mark').forEach((m,i)=>m.classList.toggle('active',n===i));
+ document.querySelectorAll('.card').forEach((b,i)=>b.setAttribute('aria-pressed',String(n===i)));
+ const s=record.signals[n],box=$('audit');box.replaceChildren();
+ if(!s){put(box,'p','No usable excerpt. Inspect the source.');return;}
+ put(box,'div','Decision trace · '+s.key,'eyebrow');
+ const trail=put(box,'div',undefined,'trail');
+ for(const [label,v] of [['Rules alone',s.rule],['Qwen',s.model],['After checks',s.kind]]){
+  const cell=put(trail,'div');put(cell,'small',label);put(cell,'b',names[v]||'Unavailable');
+ }
+ if(s.note)put(box,'p',s.note);
+ if(s.rule==='blocker'&&s.kind!=='blocker')put(box,'p','The rule found purchase language. Confirm the condition with the seller before assigning commercial significance.','warning');
+ put(box,'p',s.eligible?'Included for similarity comparison. Check whether the interpretation fits the quote.':'Kept as evidence and excluded from similarity comparison.');
+ const d=put(box,'details');put(d,'summary','View structured evidence');
+ put(d,'pre',JSON.stringify({source:record.source,id:record.native_id,revision:record.updated_at,voice:record.voice,...s},null,2));
+}
+function draw(){
+ const r=record;
+ $('meta').textContent=title[r.source]+' · '+r.native_id;
+ $('account').textContent=r.account_name;
+ $('voice').textContent=r.voice+' · '+r.updated_at.slice(0,10)+' · normalized text';
+ $('timing').textContent=r.mode==='review'?'Human review':(r.mode==='live'?'Live Qwen':'Qwen replay')+' · '+(r.elapsed_ms/1000).toFixed(2)+' s '+(r.mode==='live'?'':'recorded');
+ $('run').hidden=!!saved||!data.installed;
+ $('headline').textContent=r.signals.length+(r.signals.length===1?' labeled excerpt':' labeled excerpts');
+ $('count').textContent=r.signals.filter(s=>s.eligible).length+' used for grouping';
+ const body=$('body'),cards=$('cards');body.replaceChildren();cards.replaceChildren();
+ const chars=Array.from(r.body);let end=0;
+ for(const [j,s] of r.signals.entries()){
+  body.append(chars.slice(end,s.start).join(''));
+  const m=put(body,'mark',s.quote);m.onclick=()=>focusSpan(j);end=s.end;
+  const b=put(cards,'button',undefined,'card');b.onclick=()=>focusSpan(j);
+  const line=put(b,'span',undefined,'title');
+  put(line,'code',s.key);put(line,'b',names[s.kind]);
+  put(line,'span',s.eligible?'Compare':s.kind==='review'?'Review':'Set aside','pill '+(s.eligible?'yes':''));
+  if(s.model!==s.kind||s.rule!==s.kind)put(line,'small',s.model!==s.kind?'Check applied':'Rules differ');
+  put(b,'span',s.quote,'quote');
+ }
+ body.append(chars.slice(end).join(''));focusSpan(focused);
+}
+function grouping(){
+ for(const name of ['whole','extracted'])$(name).setAttribute('aria-pressed',String(name===method));
+ $('description').textContent=method==='whole'?'Each record is compared as one block of text. Select an ID to inspect it.':'One record can now appear in several groups. Select an ID to inspect the exact matching excerpt.';
+ const panel=$('groups');panel.replaceChildren();
+ const groups=data[method];
+ if(!groups||!groups.length){put(panel,'p',groups?'No related records in this view.':'No complete replay for this view. Inspect the sources above.');return;}
+ for(const g of groups){
+  const card=put(panel,'div',undefined,'group');
+  put(card,'b',g.members.length+' matches · '+g.accounts+(g.accounts===1?' account':' accounts'));
+  const first=g.members[0],r=data.records[first.index];
+  const excerpt=first.span?r.signals.find(s=>s.key===first.span).quote:r.body;
+  put(card,'p','“'+excerpt+'”');
+  const row=put(card,'div',undefined,'tags');
+  for(const m of g.members){
+   const b=put(row,'button',data.records[m.index].native_id+(m.span?' · '+m.span:''),'chip');
+   b.onclick=()=>select(m.index,m.span,true);
+  }
+  if(g.mixed_direction)put(card,'span','Review · imports and exports overlap','pill warning');
+  else if(g.accounts<3)put(card,'span','Below three accounts','pill');
+  else put(card,'span','Candidate for review','pill yes');
+ }
+}
+function ready(r){
+ data=r;const records=$('records'),examples=$('examples');records.replaceChildren();examples.replaceChildren();
+ $('mode').textContent=saved?'Offline replay':r.installed?'Local model available':'Replay only';
+ if(!r.records.length){$('status').textContent='No visible records on this date.';return;}
+ $('status').textContent='';$('content').hidden=false;
+ r.records.forEach((v,i)=>{put(records,'option',v.native_id+' · '+v.account_name).value=i;});
+ const most=r.records.reduce((a,x,i)=>x.signals.length>r.records[a].signals.length?i:a,0);
+ const choices=[['Most excerpts',most],['Refusal',r.records.findIndex(x=>x.signals.some(s=>s.kind==='withdrawn'&&s.model!==s.kind))],['Purchase condition',r.records.findIndex(x=>x.signals.some(s=>s.rule==='blocker'))]];
+ for(const [label,i] of choices)if(i>=0){const b=put(examples,'button',label);b.dataset.i=i;b.onclick=()=>select(i);}
+ select(most);grouping();
+}
+async function load(){
+ const token=++epoch,day=$('date').value;
+ $('content').hidden=true;$('status').textContent='Reading authorized evidence…';$('examples').replaceChildren();$('records').replaceChildren();
+ try{
+  let r;
+  if(saved)r=saved[day];else{
+   const res=await fetch('/api/extraction?as_of='+day,{cache:'no-store'});
+   if(!res.ok)throw Error();r=await res.json();
+  }
+  if(token===epoch)ready(r);
+ }catch(e){if(token===epoch){$('content').hidden=true;$('status').textContent='Evidence unavailable. Check the local API.';}}
+}
+$('run').onclick=async()=>{
+ if(busy)return;
+ const original=record,token=epoch;busy=true;$('run').disabled=true;$('progress').textContent='Reading this record with local Qwen…';
+ try{
+  const res=await fetch('/api/extraction/live',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({source:original.source,native_id:original.native_id,as_of:data.as_of})});
+  if(!res.ok)throw Error();
+  const live=await res.json();
+  if(token!==epoch||record!==original)return;
+  if(live.updated_at!==record.updated_at||live.body!==record.body){await load();return;}
+  const same=live.signals.every((s,j)=>s.model===data.records[idx].signals[j]?.model);
+  record=live;draw();
+  $('progress').textContent=live.reason||(same?'Raw labels match the saved run.':'Raw labels differ from the saved run. Groups still show the saved comparison.');
+ }catch(e){if(token===epoch&&record===original)$('progress').textContent='Local run unavailable. The displayed evidence is unchanged.';}
+ finally{busy=false;$('run').disabled=false;}
+};
+$('records').onchange=()=>select(Number($('records').value));$('date').onchange=load;
+for(const name of ['whole','extracted'])$(name).onclick=()=>{method=name;grouping()};
+load();
+</script></body></html>

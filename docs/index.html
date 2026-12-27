@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ProductSignal · From customer feedback to a weekly product decision</title>
+<meta name="description" content="Three customers asked for the same feature in three different places. Follow their requests from a sales call, a support ticket and a meeting note to one product decision.">
+<meta property="og:title" content="ProductSignal · Three customers, one request">
+<meta property="og:description" content="See how a product manager can spot a recurring request across teams, check the product docs and decide what to investigate.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://aashishsharma-dev.github.io/ProductSignal/">
+<meta property="og:image" content="https://aashishsharma-dev.github.io/ProductSignal/preview.png">
+<meta property="og:image:alt" content="Three customer quotes point to a shared request for Excel report downloads.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<style>
+:root{--ink:#102638;--muted:#50667c;--line:#d7e3ea;--teal:#00786b;--navy:#102634;--white:#fff;--bg:#f4f8fb;color:var(--ink);background:var(--bg);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+*{box-sizing:border-box}
+body,p,h1,h2,h3,blockquote{margin:0}
+button,a{font:inherit;color:inherit;text-decoration:none;cursor:pointer}
+button{padding:0;border:none;background:none}
+button,a,.brand,.eyebrow,.inline{display:inline-flex;align-items:center;gap:8px}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #548ae0;outline-offset:5px}
+[hidden]{display:none!important}
+svg{display:block;flex-shrink:0;width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+.wrap{width:min(1092px,91%);margin-inline:auto}
+header{background:var(--navy);color:white}
+header .wrap,header nav,footer,.result,.source,.tabs{display:flex;align-items:center;justify-content:space-between}
+header .wrap{height:69px}
+.brand{font-size:21px;font-weight:720;letter-spacing:-.85px;gap:11px}
+.brand em{display:inline-flex;align-items:end;gap:3px;transform:skew(-10deg)}
+.brand i{display:block;border-radius:2px;width:6px;height:11px;background:#59d2c3}
+.brand i:nth-child(2){height:17px;background:#a2f6dc}
+.brand i:last-child{height:23px;background:#ffc15b}
+header nav{gap:24px;font-size:14px;font-weight:560}
+.ghost{padding:8px 15px;border:1px solid #647b89;border-radius:8px}
+.ghost:hover{background:#254050}
+.github svg{fill:currentColor;stroke:none}
+.github:hover{color:#9eead6}
+.intro{text-align:center;margin:clamp(32px,5vh,60px) auto 24px}
+.eyebrow{color:var(--teal);font-size:12px;letter-spacing:1.65px;font-weight:700;text-transform:uppercase}
+.eyebrow:before{content:"";width:8px;height:8px;border-radius:50%;background:#11aa94;box-shadow:0 0 0 4px #dcf4ef;margin-right:4px}
+h1{font-size:clamp(35px,4vw,53px);line-height:1.1;letter-spacing:-.034em;margin:13px 0}
+h1 span{color:var(--teal)}
+.intro p{color:var(--muted);font-size:clamp(16px,1.5vw,18px);max-width:690px;margin:auto}
+.tabs{justify-content:center;gap:17px;margin:28px auto;max-width:680px}
+.tabs button{gap:9px;font-size:14px;font-weight:600;color:var(--muted);line-height:1.2}
+.tabs button b{display:grid;place-items:center;border-radius:100%;height:26px;width:26px;background:#e2ebf2;font-size:13px}
+.tabs button[aria-current=step],.tabs button:hover{color:var(--teal)}
+.tabs button[aria-current=step] b{color:#fff;background:var(--teal)}
+.tabs i{width:48px;height:1px;background:#bfd0db}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:21px}
+.card,.doc,.agenda{background:#fff;border-radius:15px;border:1px solid var(--line);box-shadow:0 4px 13px #20436506,0 2px 2px #20436504}
+.card{position:relative;display:flex;flex-direction:column;align-items:start;text-align:left;gap:17px;padding:22px;width:100%;transition:border-color .15s,transform .15s}
+.card:hover{transform:translateY(-2px);border-color:#6cb9b0}
+.source{width:100%;gap:7px;font-weight:650;font-size:14px}
+.tile{display:inline-grid;place-items:center;background:#daf5f0;color:#007669;border-radius:10px;width:36px;height:36px;flex-shrink:0}
+.tile.blue{background:#e8eeff;color:#4163bf}
+.tile.purple{background:#ede8fd;color:#7251c4}
+.source small{font-weight:500;color:#60778a;font-size:12px}
+.words{font-size:clamp(17px,1.6vw,20px);letter-spacing:-.3px;line-height:1.46;font-weight:500}
+.card .byline{margin-top:auto;display:flex;gap:6px;align-items:center;color:var(--muted);font-size:13px;font-weight:550;width:100%}
+.byline svg{margin-left:auto;color:#7994a4;width:16px}
+.card:hover .byline,.card:hover .byline svg{color:var(--teal)}
+.merge{width:100%;height:55px;color:#61afaa;stroke-width:1.6;overflow:visible}
+.merge path{vector-effect:non-scaling-stroke}
+.result{border-radius:15px;background:var(--navy);color:white;gap:20px;padding:24px 28px}
+.result .inline{gap:18px}
+.result .tile{width:48px;height:48px;background:#224a50;color:#8de6d7;border-radius:13px}
+.result .tile svg{width:24px;height:24px}
+.result h2{font-size:23px;line-height:1.25;letter-spacing:-.5px}
+.result p{color:#c2d4df;font-size:14.5px;margin-top:5px}
+.primary{display:inline-flex;justify-content:center;border-radius:9px;color:#0a413d;background:#83ebd6;font-size:14px;font-weight:650;padding:13px 17px;gap:14px;flex-shrink:0}
+.primary:hover{background:#a4f4e4}
+.primary svg{width:17px}
+footer{margin:27px 0 25px;color:var(--muted);font-size:13px;gap:17px;flex-wrap:wrap}
+footer a,.textLink{color:var(--teal);font-size:13.5px;font-weight:650}
+footer a:hover,.textLink:hover{text-decoration:underline}
+footer svg,.textLink svg{width:16px}
+footer .inline{gap:18px}
+.doc,.agenda{padding:28px 32px;margin-bottom:20px}
+.doc h2,.agenda h2{font-size:24px;letter-spacing:-.55px;margin:12px 0}
+.kicker{font-size:12px;font-weight:650;letter-spacing:.07em;color:var(--teal);text-transform:uppercase}
+.doc blockquote,dialog blockquote{border-left:3px solid #6bc5b7;padding-left:18px;line-height:1.5;font-size:19px;margin:16px 0}
+.doc p,.agenda p,dialog p{color:var(--muted)}
+.agenda{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.agenda>div+div{padding-left:30px;border-left:1px solid var(--line)}
+.agenda p{line-height:1.6}
+dialog{color:var(--ink);border:0;padding:28px;width:min(486px,92%);border-radius:16px;box-shadow:0 30px 100px #07253a40}
+dialog::backdrop{background:#0f263868}
+dialog button{border-radius:7px;background:#edf3f7;padding:7px}
+dialog h2{margin-top:17px;font-size:23px}
+dialog p{font-size:14px}
+dialog .textLink{margin-top:22px}
+@media(max-width:980px){
+ .wrap{width:94%}.cards{gap:12px}.card{padding:16px;gap:14px}.source{font-size:13px}.source .inline{gap:6px}
+ .tile{width:31px;height:31px}.card .byline{font-size:12px}.source small{font-size:11px}
+ .result{padding:20px}.result h2{font-size:20px}.result p{font-size:13px}.result .inline{gap:12px}
+}
+@media(max-width:755px){
+ .wrap{width:calc(100% - 34px)}header nav{gap:14px}.brand{font-size:18px;gap:8px}.ghost{padding:7px 10px;font-size:12px}
+ .github span{display:none}.brand i{width:5px}.brand i:last-child{height:20px}header .wrap{height:58px}
+ .intro{margin:20px auto 12px}.intro p{font-size:15px}.eyebrow{font-size:10px;letter-spacing:1.3px}
+ h1{font-size:clamp(30px,6vw,39px);margin:9px 0 10px}
+ .tabs{justify-content:space-between;gap:6px;margin:14px 0}.tabs button{gap:6px;font-size:12px}.tabs button b{height:21px;width:21px;font-size:11px}.tabs i{display:none}
+ .cards,.agenda{grid-template-columns:1fr;gap:11px}.card{gap:6px;border-radius:12px;padding:11px 15px}
+ .source .tile{width:25px;height:25px;border-radius:6px}.tile svg{width:15px;height:15px}.card .words{font-size:16px;line-height:1.35}
+ .card .byline{font-size:12px}.merge{height:23px}.merge path:first-child,.merge path:nth-child(2){display:none}
+ .result{flex-direction:column;align-items:stretch;gap:10px;padding:15px}.result .tile{display:none}.primary{padding:11px 14px}
+ .doc,.agenda{padding:20px;margin-bottom:16px}.agenda{gap:18px}.agenda>div+div{border:0;border-top:1px solid var(--line);padding:17px 0 0}
+ .doc h2,.agenda h2{font-size:20px;margin:9px 0}.doc blockquote{font-size:16px}
+ footer{margin:17px 0 22px;gap:10px;justify-content:center;text-align:center}footer>span{font-size:12px}
+}
+@media(max-width:420px){h1 span{display:block} .tabs button{flex-direction:column;font-size:12px;gap:5px} .brand{font-size:17px} .ghost svg{display:none} header nav{gap:10px}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="display:none" aria-hidden="true">
+ <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+ <symbol id="out" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></symbol>
+ <symbol id="call" viewBox="0 0 24 24"><path d="M4 4v16m4-11v6m4-12v18m4-14v10m4-7v4"/></symbol>
+ <symbol id="case" viewBox="0 0 24 24"><path d="M4 17v-5a8 8 0 0 1 16 0v5a4 4 0 0 1-4 4h-4M4 11h3v7H4M20 11h-3v7h2"/></symbol>
+ <symbol id="note" viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H5V3zM9 12h6m-6 4h4m1-13v5h5"/></symbol>
+ <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+ <symbol id="more" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+</svg>
+<header><div class="wrap">
+ <a href="./index.html" class="brand"><em aria-hidden="true"><i></i><i></i><i></i></em>ProductSignal</a>
+ <nav aria-label="Project links">
+ <a class="github" aria-label="GitHub repository" href="https://github.com/aashishsharma-dev/ProductSignal"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 .3a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.39v-1.49c-2.23.48-2.7-.95-2.7-.95-.36-.93-.89-1.18-.89-1.18-.73-.5.05-.49.05-.49.8.06 1.22.82 1.22.82.72 1.23 1.88.87 2.34.66.07-.52.28-.87.51-1.07-1.78-.2-3.65-.89-3.65-3.97 0-.88.31-1.6.82-2.16-.08-.2-.36-1.02.08-2.13 0 0 .67-.22 2.2.82A7.69 7.69 0 0 1 8 4.09c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.11.16 1.93.08 2.13.52.56.82 1.28.82 2.16 0 3.09-1.88 3.76-3.66 3.96.29.25.54.74.54 1.5v2.21c0 .22.15.46.55.39A8 8 0 0 0 8 .3Z"/></svg><span>GitHub</span></a>
+ <a class="ghost" href="dashboard/index.html">Open dashboard <svg aria-hidden="true"><use href="#out"/></svg></a>
+ </nav>
+</div></header>
+<main class="wrap">
+ <div class="intro">
+  <div class="eyebrow">Weekly product review</div>
+  <h1>Three customers. <span>One request.</span></h1>
+  <p>ProductSignal connects customer feedback across teams so product managers can spot recurring requests and decide what to investigate.</p>
+ </div>
+ <nav aria-label="Walkthrough" class="tabs">
+  <button data-step="feedback" aria-current="step"><b>1</b>Customer feedback</button><i></i>
+  <button data-step="product"><b>2</b>Product check</button><i></i>
+  <button data-step="decision"><b>3</b>Weekly brief</button>
+ </nav>
+ <section id="feedback" aria-label="Customer feedback">
+  <div class="cards">
+   <button class="card" data-record="CALL-09"><span class="source"><span class="inline"><span class="tile"><svg aria-hidden="true"><use href="#call"/></svg></span>Sales call</span><small>CALL-09</small></span>
+    <span class="words">“Can we download our reports as Excel workbooks?”</span>
+    <span class="byline">Northlake University<svg aria-hidden="true"><use href="#more"/></svg></span></button>
+   <button class="card" data-record="CASE-26"><span class="source"><span class="inline"><span class="tile blue"><svg aria-hidden="true"><use href="#case"/></svg></span>Support ticket</span><small>CASE-26</small></span>
+    <span class="words">“Our dispatchers need to download reports as Excel workbooks.”</span>
+    <span class="byline">Springfield Transit Authority<svg aria-hidden="true"><use href="#more"/></svg></span></button>
+   <button class="card" data-record="QBR-26"><span class="source"><span class="inline"><span class="tile purple"><svg aria-hidden="true"><use href="#note"/></svg></span>Customer success</span><small>QBR-26</small></span>
+    <span class="words">“The buyer wants to export reports to Excel.”</span>
+    <span class="byline">City of Springfield, IL<svg aria-hidden="true"><use href="#more"/></svg></span></button>
+  </div>
+  <svg class="merge" aria-hidden="true" viewBox="0 0 1092 55" preserveAspectRatio="none"><path d="M175 0v13q0 10 10 10h351q10 0 10 10v22"/><path d="M917 0v13q0 10-10 10H556q-10 0-10 10v22"/><path d="M546 0v55"/></svg>
+  <div class="result">
+    <div class="inline"><span class="tile"><svg aria-hidden="true"><use href="#download"/></svg></span><div><h2>Customers want Excel downloads</h2><p>3 distinct customers across 3 channels. Can the product do this today?</p></div></div>
+    <button class="primary" data-next="product">Check product docs <svg aria-hidden="true"><use href="#arrow"/></svg></button>
+  </div>
+ </section>
+ <section id="product" aria-label="Product documentation" hidden>
+  <div class="doc"><span class="kicker">Meridian Reports · January release · KB-12</span>
+   <h2>Can customers download an Excel file today?</h2>
+   <blockquote>“The January release exports reports as CSV or PDF only. Native Excel workbooks (.xlsx, Office Open XML spreadsheet files) are unsupported.”</blockquote>
+   <p>The release note confirms a product limitation. Sending the customer a how-to article would leave this request open.</p>
+  </div>
+  <div class="result"><div><h2>Excel downloads are missing</h2><p>The PM has evidence from three customers and a product document.</p></div>
+   <button class="primary" data-next="decision">See the weekly brief <svg aria-hidden="true"><use href="#arrow"/></svg></button></div>
+ </section>
+ <section id="decision" aria-label="Weekly brief" hidden>
+  <div class="agenda"><div><span class="kicker">Product team</span><h2>Find out why Excel matters</h2><p>Ask the three teams to show how they use a report after downloading it. Do they need formulas, separate tabs or a file they can share without reformatting?</p></div>
+   <div><span class="kicker">Sales team</span><h2>Give a clear answer today</h2><p>Explain that CSV and PDF are available. Ask which part of the customer’s workflow needs Excel. Avoid promising a release date.</p></div></div>
+  <div class="result"><div><h2>One topic for the weekly review</h2><p>The PM can investigate demand before committing engineering time.</p></div>
+    <a class="primary" href="dashboard/index.html#briefing">Open the full briefing <svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
+ </section>
+ <footer>
+  <span>Interactive demo · Fictional customers · Recorded AI results</span>
+  <div class="inline"><a href="dashboard/index.html#discovery">Explore 1,082 records <svg aria-hidden="true"><use href="#out"/></svg></a>
+   <a href="dashboard/index.html#quality">See AI results <svg aria-hidden="true"><use href="#out"/></svg></a></div>
+ </footer>
+</main>
+<dialog id="sourceDialog" aria-labelledby="account">
+ <div class="source"><span id="record" class="kicker"></span><form method="dialog"><button aria-label="Close"><svg viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></svg></button></form></div>
+ <h2 id="account"></h2><blockquote id="quote"></blockquote>
+ <p>ProductSignal counts this customer once. More notes about the same request from this account would still count as one customer.</p>
+ <a class="textLink" href="dashboard/index.html#exports">See the supporting evidence <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+</dialog>
+<script>
+const byId=id=>document.getElementById(id);
+const steps=[...document.querySelectorAll("[data-step]")];
+function navigate(){
+ const key=steps.some(b=>b.dataset.step===location.hash.slice(1))?location.hash.slice(1):"feedback";
+ for(const b of steps){
+  const selected=b.dataset.step===key;
+  if(selected)b.setAttribute("aria-current","step");else b.removeAttribute("aria-current");
+  byId(b.dataset.step).hidden=!selected;
+ }
+ if(byId("sourceDialog").open)byId("sourceDialog").close();
+}
+function choose(key){
+ if(location.hash!=="#"+key)history.pushState(null,"","#"+key);
+ navigate();
+ const current=document.querySelector("[aria-current=step]");
+ current.focus({preventScroll:true});
+ if(current.getBoundingClientRect().top<0)current.scrollIntoView({block:"center"});
+}
+for(const b of document.querySelectorAll("[data-step],[data-next]"))b.onclick=()=>choose(b.dataset.step||b.dataset.next);
+for(const card of document.querySelectorAll(".card"))card.onclick=()=>{
+ byId("record").textContent=card.querySelector(".source .inline").textContent+" · "+card.dataset.record;
+ byId("account").textContent=card.querySelector(".byline").textContent;
+ byId("quote").textContent=card.querySelector(".words").textContent;
+ byId("sourceDialog").showModal();
+};
+window.addEventListener("popstate",navigate);
+window.addEventListener("hashchange",navigate);
+navigate();
+</script>
+</body>
+</html>

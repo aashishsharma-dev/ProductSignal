@@ -1,0 +1,98 @@
+[
+  {
+    "id": "H01",
+    "text": "Please let me drag our budget.xlsx into the portal to load forecasts."
+  },
+  {
+    "id": "H02",
+    "text": "Could the payroll summary come out as an Excel workbook every fortnight?"
+  },
+  {
+    "id": "H03",
+    "text": "We want the report delivered as a Google Sheets link."
+  },
+  {
+    "id": "H04",
+    "text": "Let us download the full case history as an .xlsx spreadsheet."
+  },
+  {
+    "id": "H05",
+    "text": "At quarter close we need a Microsoft Excel file of the report, one worksheet per division."
+  },
+  {
+    "id": "H06",
+    "text": "Export the dashboard to PDF. We use Excel only to plan shifts."
+  },
+  {
+    "id": "H07",
+    "text": "Please send the renewal list in an Excel workbook."
+  },
+  {
+    "id": "H08",
+    "text": "No Excel export please. The auditors require a signed PDF."
+  },
+  {
+    "id": "H09",
+    "text": "Can the app read a native Excel workbook from our shared drive?"
+  },
+  {
+    "id": "H10",
+    "text": "Export stock levels to Excel with subtotals intact."
+  },
+  {
+    "id": "H11",
+    "text": "Could we download a sample Excel workbook to fill in and upload as a template?"
+  },
+  {
+    "id": "H12",
+    "text": "The Excel export already works for us. Thanks for the quick fix."
+  },
+  {
+    "id": "H13",
+    "text": "I would like a button to save my results as XLSX."
+  },
+  {
+    "id": "H14",
+    "text": "Can we receive the inspection report as an Office Open XML spreadsheet?"
+  },
+  {
+    "id": "H15",
+    "text": "We want an export that looks exactly like the chart, format still undecided."
+  },
+  {
+    "id": "H16",
+    "text": "We need the actual Excel workbook, not a CSV, when downloading statements."
+  },
+  {
+    "id": "H17",
+    "text": "Our administrators would like dark mode for the dispatch console."
+  },
+  {
+    "id": "H18",
+    "text": "Provide the capacity dashboard in a multi-sheet .xlsx attachment on Mondays."
+  },
+  {
+    "id": "H19",
+    "text": "We only need to download a CSV and open it in Excel."
+  },
+  {
+    "id": "H20",
+    "text": "Is an XLSX export of the scorecard possible?"
+  },
+  {
+    "id": "H21",
+    "text": "Can we proceed without the Excel download? We won't use it."
+  },
+  {
+    "id": "H22",
+    "text": "Add an option for the analysis to arrive as a native Excel workbook."
+  },
+  {
+    "id": "H23",
+    "text": "Can Meridian calculate the same formula as our Excel workbook inside the app?"
+  },
+  {
+    "id": "H24",
+    "text": "Let a supervisor pull down an editable Microsoft Excel copy of the activity report."
+  }
+]

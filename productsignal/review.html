@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ProductSignal · Review queue</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#163f36;--green:#125542;--line:#d2ded4;--muted:#526b63;--paper:#f7f8f3;--gold:#954a1c}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{max-width:1180px;margin:auto;padding:0 30px 40px}
+header,.row,.brand,.bar,nav,.tags,.actions,.tabs{display:flex;flex-wrap:wrap;gap:9px;align-items:center}
+header,.row,.bar{justify-content:space-between}
+header{border-bottom:1px solid var(--line);padding:17px 0}.brand{font-size:21px;letter-spacing:-.7px;font-weight:730}
+.logo{display:flex;gap:3px;align-items:end}.logo i{width:5px;height:10px;background:#08725d}.logo i+i{height:16px}.logo i+i+i{height:22px;background:#c4662d}
+a{color:#11654d;text-underline-offset:3px}nav,small,footer,.note{color:var(--muted);font-size:13px}
+h1,h2,h3,blockquote,p{margin:0}h1,h2{font:normal 44px/1.15 Georgia,serif;letter-spacing:-1.3px}h2{font-size:29px;letter-spacing:-.6px;overflow-wrap:anywhere}h3{font-size:16px;letter-spacing:-.2px}
+.hero{padding:22px 0 16px}h1{margin:4px 0 7px}p{color:#3b5c50}.label{font-size:11px;font-weight:700;letter-spacing:1.45px;color:#206650;text-transform:uppercase}
+button,select,input,textarea{font:600 14px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);padding:9px 13px;border:1px solid #b2cabd;border-radius:8px;background:white;max-width:100%}
+button,select,summary{cursor:pointer}
+button:hover{box-shadow:inset 0 0 0 1px #24765f}button:disabled{opacity:.52;box-shadow:none;cursor:default}
+:focus-visible{outline:3px solid #cc7a42;outline-offset:2px}
+.tabs{background:#e3ece4;gap:3px;padding:4px;border-radius:10px}
+.tabs button{background:transparent;border:0;font-size:13px}
+.tabs button[aria-pressed=true],.primary{background:var(--green);color:white;border-color:var(--green)}
+details>summary{font-size:14px;font-weight:650}.guide{padding:10px 0 13px;border-bottom:1px solid var(--line)}
+.guide ol{max-width:820px;margin:10px 0 0;padding-left:20px;color:#3b5c50}
+#notice:not(:empty){margin:13px 0 0;padding:10px 15px;border-radius:8px;background:#e0efe5}
+#notice.warn:not(:empty){background:#faead6;color:var(--gold)}
+.layout{display:grid;grid-template-columns:minmax(300px,0.82fr) minmax(0,1.72fr);gap:20px;align-items:start;margin-top:18px}
+aside{min-width:0}
+#filters{margin-bottom:12px;justify-content:space-between;gap:2px}#filters button{padding:8px 9px;flex:auto}
+.item{display:block;text-align:left;padding:15px;margin:8px 0;width:100%;border-radius:11px;border-color:var(--line)}
+.item b{display:block;font-size:16px;margin:7px 0 6px;overflow-wrap:anywhere;letter-spacing:-.25px}
+.item small{display:block;font-weight:400}.item[aria-pressed=true]{background:#153f36;color:white;border-color:#153f36}
+.item[aria-pressed=true] small{color:#d2e9de}.item[aria-pressed=true] .pill{background:#e3f1e9;color:#17523f}.item[aria-pressed=true] .orange{background:#ffe6c9;color:#86451d}
+.pill{display:inline-block;background:#eaf1ed;color:#376056;padding:3px 9px;border-radius:6px;font-size:12px;font-weight:620}
+.orange{color:#8f471b;background:#fbead7}.good{background:#dcf2e3;color:#186444}
+#detail{background:white;border:1px solid #cfddd2;border-radius:14px;padding:20px 23px;min-width:0;overflow-wrap:anywhere}
+#detail h2{margin:10px 0 6px}.banner{padding:10px 13px;border-radius:8px;font-size:14px;margin:12px 0}
+.step{background:#edf4ed;border-radius:9px;padding:13px 15px;margin:15px 0 12px}.step p{color:#214a3f;margin-top:4px;white-space:pre-wrap}
+.actions{gap:6px}.actions button{padding:8px 13px}.rule{border-top:1px solid var(--line);margin:18px 0 4px;padding-top:14px}
+.evidence{padding:13px 0;border-bottom:1px solid #dde6df}.evidence:last-child{border-bottom:0}
+.evidence b{font-size:14px}code{font:12px Menlo,monospace;color:#8e4d24}
+blockquote{margin:6px 0;font:18px/1.42 Georgia,serif}.buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:7px}
+.buttons button{border:0;background:none;border-radius:3px;padding:1px;font-weight:600;font-size:13px;color:#106b52;text-decoration:underline;text-underline-offset:3px}
+.buttons button:hover{box-shadow:none;color:#9d4b16}
+.muted{color:var(--muted)}.empty{padding:22px 14px;border:1px dashed #b9cdc0;border-radius:9px;text-align:center}
+#history{border-top:1px solid var(--line);margin-top:10px;padding-top:14px}.event{padding:12px 0;border-bottom:1px solid var(--line)}.event p{margin:5px 0;white-space:pre-wrap}
+.event details{margin-top:8px}.event summary{font-size:13px}
+dialog{padding:22px;border:1px solid var(--line);border-radius:15px;width:min(480px,94vw);color:var(--ink);box-shadow:0 18px 60px #132f2d25}
+dialog::backdrop{background:#0a2c2694}dialog h2{font-size:25px;margin-bottom:6px}dialog p{margin:6px 0 13px;overflow-wrap:anywhere}
+label{display:grid;gap:6px;font-size:13px;font-weight:650;margin:13px 0}
+input,textarea,select{width:100%;font-weight:400}textarea{resize:vertical;min-height:82px}.end{justify-content:end;margin-top:18px}
+#failure{color:var(--gold);font-size:14px}footer{margin-top:22px;border-top:1px solid var(--line);padding-top:12px}
+[hidden]{display:none!important}
+@media(max-width:820px){main{padding:0 14px 30px}.layout{grid-template-columns:1fr;gap:12px}#detail{padding:16px}.hero{padding:17px 0 10px}h1{font-size:36px}.item{padding:10px 12px}.item b{margin:4px 0}.bar{gap:12px}#dates{width:100%}#dates button{flex:1;padding:9px;font-size:13px}#filters button{padding:7px}h2{font-size:26px}}
+</style></head><body><main>
+<header><div class="brand"><span class="logo"><i></i><i></i><i></i></span>ProductSignal</div>
+<nav><a href="/dashboard" id="overview">Dashboard</a><a href="/extraction">← Lesson 10 · Extraction</a><a href="/briefing" id="brief">Lesson 12 · Briefing →</a><span id="store"></span></nav></header>
+<div class="hero"><div class="label">Lesson 11 &nbsp; / &nbsp; Meridian Systems &nbsp; / &nbsp; January – February 2027</div>
+<h1>Product review queue</h1>
+<p>Review the evidence, correct a grouping and decide which signals deserve follow-up.</p></div>
+<div class="bar"><div class="tabs" id="dates" role="group" aria-label="Review week">
+<button data-date="2027-01-26">26 Jan · First review</button><button data-date="2027-02-02">2 Feb · Refresh</button><button data-date="2027-02-09">9 Feb · New evidence</button>
+</div><button id="reload">Refresh queue</button></div>
+<details class="guide"><summary>Try the three-week replay</summary>
+<ol><li>On 26 Jan, find the Excel import quote. Choose <b>Split out</b>, give the import its own name and save a reason.</li>
+<li>Dismiss the remaining export group if two buyers are too few for discovery. Look in <b>Decided</b> to find the dismissal.</li>
+<li>On 2 Feb the case timestamp changes. On 9 Feb another buyer asks for an export. Compare the active queue and history. Earlier weeks become read-only for a topic once you save a later decision.</li></ol>
+</details>
+<div id="notice" role="status"></div>
+<div class="layout" id="workspace" hidden>
+<aside><div class="tabs" id="filters" role="group" aria-label="Review status"></div>
+<div id="list"></div></aside><article id="detail"></article>
+</div>
+<footer>Local synthetic exercise · Assignments are internal labels. No messages, CRM updates or model training. Three distinct accounts is the default discovery threshold. Smaller groups remain available for review.</footer>
+</main>
+<dialog id="dialog"><form id="form">
+<h2 id="heading"></h2><p id="context"></p>
+<label id="inputLabel"><span id="caption"></span><input id="value" maxlength="300"></label>
+<label id="choiceLabel"><span id="choose"></span><select id="choice"></select></label>
+<label>Reason for this decision<textarea id="reason" maxlength="400" required placeholder="What evidence led you to this decision?"></textarea></label>
+<div id="failure" role="alert"></div><div class="actions end"><button id="cancel" type="button">Cancel</button><button class="primary" type="submit" id="save">Save decision</button></div>
+</form></dialog>
+<script>
+const saved = null;
+const $=id=>document.getElementById(id);
+function put(parent,tag,value,cls){
+ const e=document.createElement(tag);if(value!==undefined)e.textContent=value;if(cls)e.className=cls;parent.append(e);return e;
+}
+function btn(p,label,click,cls){const b=put(p,'button',label,cls);b.onclick=click;return b}
+const labels={accept:'Accept',dismiss:'Dismiss',assign:'Assign',edit:'Edit next step',reopen:'Return to queue',correct:'Correct intent',exclude:'Exclude',restore:'Restore',split:'Split out'};
+const states={pending:'Needs review',reopened:'Reopened',accepted:'Accepted',assigned:'Assigned',dismissed:'Dismissed'};
+const kinds={request:'Capability request',question:'Information question',problem:'Reported problem',blocker:'Purchase condition',milestone:'Commercial milestone',withdrawn:'Declined or withdrawn',resolved:'Resolved',context:'Background',review:'Uncertain',praise:'Praise'};
+const active=c=>['pending','reopened'].includes(c.status);
+const count=(n,s)=>n+' '+s+(n===1?'':'s');
+const pill=(p,s,c='')=>put(p,'span',s,'pill '+c);
+const fmt=d=>new Date(d+'T00:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'short',timeZone:'UTC'});
+const byStatus={open:'To review',done:'Decided',all:'All'};
+let data,week='2027-01-26',tab='open',selected=null,serial=0,submission,saving=false;
+const params=new URLSearchParams(location.search);
+if(!saved&&[...document.querySelectorAll('[data-date]')].some(b=>b.dataset.date===params.get('as_of'))){
+ week=params.get('as_of');selected=params.get('signal');if(selected)tab='all';
+}
+if(saved){tab='all';selected='workbooks';document.querySelectorAll('nav a').forEach(a=>a.hidden=true);$('reload').hidden=true;}
+function notify(msg,warning=false){$('notice').textContent=msg;$('notice').className=warning?'warn':''}
+function show(){
+ $('workspace').hidden=false;
+ $('store').textContent=saved?'Read-only example':data.reviewer+' · '+data.storage;
+ const filters=$('filters'),list=$('list'),panel=$('detail');filters.replaceChildren();list.replaceChildren();panel.replaceChildren();
+ const matches=(c,t)=>t==='all'||active(c)===(t==='open');
+ for(const t of Object.keys(byStatus)){
+  const n=data.cards.filter(c=>matches(c,t)).length;
+  const b=btn(filters,byStatus[t]+' '+n,()=>{tab=t;selected=null;show()});b.setAttribute('aria-pressed',String(t===tab));
+ }
+ const cards=data.cards.filter(c=>matches(c,tab));
+ const current=cards.find(c=>c.id===selected)||cards.find(c=>c.status==='reopened')||cards[0];selected=current?.id;
+ for(const c of cards){
+  const b=btn(list,undefined,()=>{selected=c.id;show();if(innerWidth<=820)panel.scrollIntoView({block:'start'})},'item');
+  b.setAttribute('aria-pressed',String(selected===c.id));
+  const row=put(b,'span',undefined,'tags');
+  pill(row,states[c.status],c.status==='reopened'?'orange':'');
+  if(c.mixed)pill(row,'Mixed intent','orange');
+  put(b,'b',c.title);put(b,'small',count(c.accounts,'account')+' · '+count(c.mentions,'mention')+(c.owner?' · '+c.owner:''));
+ }
+ if(!current){put(list,'div','No signals in this view.','empty');put(panel,'h2',tab==='open'?'Review complete':'Nothing here yet');
+ put(panel,'p','Choose another week or check All for the full history.');return;}
+ const c=current, readonly=c.locked||!!saved;
+ const bar=put(panel,'div',undefined,'row');put(bar,'span',c.id===c.parent?'Product signal':'Separated evidence','label');
+ pill(bar,states[c.status],c.status==='reopened'?'orange':'good');
+ put(panel,'h2',c.title);
+ put(panel,'small',count(c.accounts,'distinct account')+' · '+count(c.mentions,'included mention')+' · '+(c.owner||'Unassigned'));
+ if(c.reopened_reason)put(panel,'div',c.reopened_reason.replace(/\d{4}-\d{2}-\d{2}/,fmt)+' Review the changed evidence before deciding again.','banner orange');
+ if(c.mixed)put(panel,'div','Imports and exports are grouped together. Separate or exclude the mismatched evidence before accepting.','banner orange');
+ if(c.locked)put(panel,'div','Historical view · A later decision exists for this topic.','banner orange');
+ const step=put(panel,'div',undefined,'step');put(step,'div','Proposed next step','label');put(step,'p',c.recommendation);
+ if(!readonly){
+  const row=put(panel,'div',undefined,'actions');
+  for(const action of ['accept','assign','edit','dismiss','reopen']){
+   if((action==='reopen'&&c.status==='pending')||(action==='dismiss'&&c.status==='dismissed')||(action==='accept'&&c.status==='accepted'))continue;
+   const b=btn(row,labels[action],()=>edit(c,action),action==='accept'?'primary':'');
+   if(action==='accept'&&(c.mixed||!c.mentions))b.disabled=true;
+  }
+ }
+ const lead=put(panel,'div',undefined,'row rule');put(lead,'h3','Supporting evidence');put(lead,'small',count(c.evidence.length,'excerpt'));
+ for(const ev of [...c.evidence].sort((a,b)=>Number(b.new)-Number(a.new))){
+  const block=put(panel,'div',undefined,'evidence'+(ev.included?'':' muted'));
+  const line=put(block,'div',undefined,'tags');
+  put(line,'b',ev.account_name);put(line,'code',ev.native_id+' · '+ev.id.split('/').at(-1));
+  if(ev.new)pill(line,'New evidence','orange');
+  if(!ev.included)pill(line,'Set aside');
+  put(block,'blockquote','“'+ev.quote+'”');
+  put(block,'small',ev.voice+' · '+fmt(ev.updated_at.slice(0,10))+' · '+kinds[ev.kind]+(ev.kind!==ev.original?' (was '+kinds[ev.original]+')':''));
+  if(readonly)continue;
+  const actions=put(block,'div',undefined,'buttons');
+  const action=(a,label)=>btn(actions,label||labels[a],()=>edit(c,a,ev));
+  if(!ev.excluded)action('correct');
+  if(ev.included&&!ev.separated&&c.mentions>=2)action('split');
+  if(ev.included)action('exclude');
+  if(ev.excluded||ev.separated||ev.kind!==ev.original)action('restore',ev.excluded?'Restore excerpt':ev.separated?'Return to original group':'Restore original label');
+ }
+ const hist=put(panel,'details');hist.id='history';hist.open=c.history.length>0;
+ put(hist,'summary','Shared topic history · '+c.history.length);
+ if(!c.history.length)put(hist,'p','Your first saved decision will appear here.','note');
+ for(const event of c.history){
+  const item=put(hist,'div',undefined,'event');
+  put(item,'b',fmt(event.week)+' · '+labels[event.action]+' · '+event.title);
+  if(event.recommendation)put(item,'p','Proposed at review · '+event.recommendation,'note');
+  if(event.value)put(item,'p',event.value);
+  put(item,'p',event.reason);put(item,'small',event.reviewer+' · Revision '+event.revision+' · Saved '+new Date(event.created_at).toLocaleString());
+  const d=put(item,'details');put(d,'summary','Evidence at decision time');
+  for(const e of event.evidence)put(d,'p',e.id+' · '+e.updated_at.slice(0,10)+' · '+kinds[e.kind]+(e.included?'':' · set aside')+'\n“'+e.quote+'”','note');
+ }
+}
+function edit(c,action,ev){
+ if(saved)return;
+ $('form').reset();$('failure').textContent='';$('heading').textContent=labels[action];
+ $('context').textContent=c.title+' · '+fmt(week)+(ev?' — “'+ev.quote+'”':'')+(action==='assign'?' · Saves a team label only.':'');
+ submission={as_of:week,signal:c.id,version:c.version,action,request_id:crypto.randomUUID()};
+ if(ev)submission.evidence=ev.key;
+ const field=['split','edit'].includes(action),choice=['correct','assign'].includes(action);
+ $('inputLabel').hidden=!field;$('value').required=field;$('value').maxLength=action==='split'?90:300;
+ $('caption').textContent=action==='split'?'Name for the separate signal':'Revised next step';
+ $('value').value=action==='edit'?c.recommendation:'';
+ $('choiceLabel').hidden=!choice;$('choice').required=choice;$('choice').replaceChildren();
+ $('choose').textContent=action==='assign'?'Assign to team':'Corrected intent';
+ if(choice)for(const v of action==='assign'?data.teams:data.kinds){
+  const opt=put($('choice'),'option',kinds[v]||v);opt.value=v;opt.selected=action==='assign'?c.owner===v:ev.kind===v;
+ }
+ $('dialog').showModal();$(field?'value':choice?'choice':'reason').focus();
+}
+$('cancel').onclick=()=>$('dialog').close();
+$('dialog').oncancel=e=>{if(saving)e.preventDefault()};
+$('form').onsubmit=async e=>{
+ e.preventDefault();if(saving||saved)return;
+ const body={...submission,reason:$('reason').value.trim()};
+ if(!$('inputLabel').hidden)body.value=$('value').value.trim();
+ if(!$('choiceLabel').hidden)body.value=$('choice').value;
+ if(!body.reason||body.value===''){$('failure').textContent='Enter a value and a reason.';return;}
+ saving=true;$('save').disabled=true;$('cancel').disabled=true;$('failure').textContent='';
+ try{
+  const res=await fetch('/api/review',{method:'POST',headers:{'Content-Type':'application/json','X-ProductSignal-Review':'1'},body:JSON.stringify(body)});
+  const next=await res.json();
+  if(!res.ok){$('failure').textContent=res.status===409?next.detail:'Could not save. Check your entries and access.';return;}
+  data=next;$('dialog').close();
+  const changed=data.cards.find(c=>c.id===body.signal);
+  if(changed&&active(changed))tab='open';
+  else if(!changed)tab='all';
+  notify('Saved · '+labels[body.action]+' on '+fmt(week)+'. '+(changed&&!active(changed)?'Find it under Decided.':'The history shows the decision and evidence.'));
+  show();
+ }catch(error){$('failure').textContent='Save was not confirmed. Retry with the same entries or refresh the queue.'}
+ finally{saving=false;$('save').disabled=false;$('cancel').disabled=false;}
+};
+async function load(){
+ const token=++serial;
+ $('overview').href='/dashboard?as_of='+week;
+ $('brief').href='/briefing?as_of='+week;
+ for(const b of document.querySelectorAll('[data-date]'))b.setAttribute('aria-pressed',String(b.dataset.date===week));
+ $('workspace').hidden=true;notify('Reading this week’s evidence…');
+ try{
+  let next;
+  if(saved)next=saved[week];
+  else{
+   const response=await fetch('/api/review?as_of='+week,{cache:'no-store'});
+   if(response.status===403){if(token===serial)notify('Review is available to the product manager only.',true);return;}
+   if(!response.ok)throw Error();next=await response.json();
+  }
+  if(token!==serial)return;
+  data=next;notify(saved?'Illustrative saved decisions · Open the local application to make your own.':'');show();
+ }catch(error){if(token===serial)notify('Could not read the queue. Check the local server and refresh.',true);}
+}
+for(const b of document.querySelectorAll('[data-date]'))b.onclick=()=>{week=b.dataset.date;selected=saved?'workbooks':null;tab=saved?'all':'open';load()};
+$('reload').onclick=load;load();
+</script></body></html>

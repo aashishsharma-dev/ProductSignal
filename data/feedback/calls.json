@@ -1,0 +1,12 @@
+[
+  {
+    "call_id": "CALL-18",
+    "organization": "org-northlake",
+    "started_at": "2027-01-18T09:15:00-06:00",
+    "transcript_ready": "2027-01-18T10:10:00-06:00",
+    "turns": [
+      {"speaker":"seller","text":"What would the assistant need to search?"},
+      {"speaker":"customer","text":"We like the AI assistant, but our employees need to access information stored in several separate SharePoint environments."}
+    ]
+  }
+]

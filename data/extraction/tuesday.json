@@ -1,0 +1,29 @@
+[
+  {"source":"sales_call","raw":{
+    "call_id":"CALL-26","organization":"org-northlake",
+    "started_at":"2027-01-26T08:30:00-06:00","transcript_ready":"2027-01-26T09:00:00-06:00",
+    "turns":[
+      {"speaker":"seller","text":"Should I put a request for a new analytics dashboard on the roadmap?"},
+      {"speaker":"customer","text":"We really like the AI assistant, but our subsidiaries cannot search across Microsoft 365 tenants."},
+      {"speaker":"seller","text":"What else should we cover before the next meeting?"},
+      {"speaker":"customer","text":"How long do you retain our assistant search logs?"},
+      {"speaker":"customer","text":"Our renewal is in March."}
+    ]
+  }},
+  {"source":"support","raw":{
+    "number":"CASE-26","customer":"cust-47","opened_at":"2027-01-26T15:05:00Z","updated_at":"2027-01-26T15:05:00Z",
+    "description":"The indexing issue is fixed. Our dispatchers need to download reports as Excel workbooks. Is there a guide explaining how long you keep assistant search logs?"
+  }},
+  {"source":"portal","raw":{
+    "ideaKey":"IDEA-26","submittedBy":{"tenant":"tenant-06"},"submittedAt":"2027-01-26T15:45:00Z",
+    "request":"We no longer need an Excel download. Please let us import Excel workbooks into the inventory system."
+  }},
+  {"source":"success","raw":{
+    "meeting_key":"QBR-26","client_code":"client-01","held_at":"2027-01-26T17:00:00Z","saved_at":"2027-01-26T17:45:00Z",
+    "csm_note":"The buyer wants to export reports to Excel. Their branch offices also need one assistant to search multiple Microsoft 365 tenants."
+  }},
+  {"source":"email","raw":{
+    "message_id":"MSG-26","customer_ref":"buyer-55","sent_at":"2027-01-26T18:40:00Z","crm_opportunity":"OPP-850",
+    "plain_text":"We don't want the ability to download Excel reports. How long are the assistant search logs retained?"
+  }}
+]

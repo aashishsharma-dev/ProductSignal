@@ -1,0 +1,48 @@
+[
+  {
+    "source": "support",
+    "raw": {
+      "number": "CASE-26",
+      "customer": "cust-47",
+      "opened_at": "2027-01-26T15:05:00Z",
+      "updated_at": "2027-02-02T15:05:00Z",
+      "description": "The indexing issue is fixed. Our dispatchers need to download reports as Excel workbooks. Is there a guide explaining how long you keep assistant search logs?"
+    }
+  },
+  {
+    "source": "sales_call",
+    "raw": {
+      "call_id": "CALL-09",
+      "organization": "org-northlake",
+      "started_at": "2027-02-09T10:00:00Z",
+      "transcript_ready": "2027-02-09T10:35:00Z",
+      "turns": [
+        {
+          "speaker": "customer",
+          "text": "Can we download our reports as Excel workbooks?"
+        }
+      ]
+    }
+  },
+  {
+    "source": "portal",
+    "raw": {
+      "ideaKey": "IDEA-09",
+      "submittedBy": {
+        "tenant": "tenant-06"
+      },
+      "submittedAt": "2027-02-09T11:00:00Z",
+      "request": "How long do you retain assistant search logs?"
+    }
+  },
+  {
+    "source": "support",
+    "raw": {
+      "number": "CASE-09",
+      "customer": "cust-47",
+      "opened_at": "2027-02-09T13:00:00Z",
+      "updated_at": "2027-02-09T13:00:00Z",
+      "description": "We need one AI assistant to search across multiple Microsoft 365 tenants."
+    }
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "target": "Download or receive a report as a native Microsoft Excel workbook (.xlsx), with separate worksheets.",
+  "positive": "The writer wants an outbound report or analysis in a native Excel file.",
+  "negative": "Inbound files, alternatives, templates for upload, praise, negation or unspecified spreadsheet output.",
+  "selection": "Choose maximum development F1 over thresholds 0.01 to 1.00 at 0.01 intervals. Break ties by precision then larger cutoff. Score >= cutoff counts. Do not tune on held-out results.",
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41"
+}

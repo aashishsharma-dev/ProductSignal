@@ -1,0 +1,4 @@
+{"number":"CASE-47","customer":"cust-47","opened_at":"2027-01-19T13:15:00Z","updated_at":"2027-01-19T13:15:00Z","description":"Our AI search only returns documents from one Microsoft environment. Our subsidiaries maintain separate environments."}
+{"number":"CASE-47","customer":"cust-47","opened_at":"2027-01-19T13:15:00Z","updated_at":"2027-01-19T13:15:00Z","description":"Our AI search only returns documents from one Microsoft environment. Our subsidiaries maintain separate environments."}
+{"number":"CASE-88","customer":"cust-88","opened_at":"2027-01-19T14:00:00Z","updated_at":"2027-01-19T14:00:00Z","description":"Our private payroll connector has stopped refreshing."}
+{"number":"CASE-47","customer":"cust-47","opened_at":"2027-01-19T13:15:00Z","updated_at":"2027-01-25T09:00:00Z","description":"Correction from IT. Both subsidiaries are in the same Microsoft tenant. One SharePoint site was missing from the search index."}

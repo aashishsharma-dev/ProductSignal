@@ -1,0 +1,55 @@
+[
+  {
+    "id":"KB-21", "version":1, "title":"Meridian Assistant · Search data policy",
+    "status":"approved", "audience":"customer", "published":"2027-01-12", "effective":"2027-01-15", "until":"2027-02-01",
+    "sections":[
+      {"section":"Query log retention", "subject":"assistant", "field":"retention", "kind":"guidance", "text":"Meridian Assistant retains search logs for 30 days."},
+      {"section":"Access to logs", "subject":"assistant", "field":"access", "kind":"guidance", "text":"Only workspace administrators can view assistant search logs."}
+    ]
+  },
+  {
+    "id":"KB-21", "version":2, "title":"Meridian Assistant · Search data policy",
+    "status":"approved", "audience":"customer", "published":"2027-01-25", "effective":"2027-02-01", "until":null,
+    "sections":[
+      {"section":"Query log retention", "subject":"assistant", "field":"retention", "kind":"guidance", "text":"Meridian Assistant retains search logs for 60 days."},
+      {"section":"Access to logs", "subject":"assistant", "field":"access", "kind":"guidance", "text":"Only workspace administrators can view assistant search logs."}
+    ]
+  },
+  {
+    "id":"KB-22", "version":1, "title":"Meridian Assistant · Microsoft 365 connector",
+    "status":"approved", "audience":"customer", "published":"2027-01-17", "effective":"2027-01-17", "until":null,
+    "sections":[
+      {"section":"Search in one tenant", "subject":"microsoft", "field":"one_tenant", "kind":"capability", "text":"The Microsoft 365 connector supports search within a single configured tenant."},
+      {"section":"Document permissions", "subject":"microsoft", "field":"permissions", "kind":"guidance", "text":"Within the connected Microsoft 365 tenant, search results respect each user's existing file permissions."}
+    ]
+  },
+  {
+    "id":"KB-23", "version":1, "title":"Meridian Admin · Audit history",
+    "status":"approved", "audience":"customer", "published":"2027-01-15", "effective":"2027-01-15", "until":null,
+    "sections":[
+      {"section":"Audit log retention", "subject":"admin", "field":"retention", "kind":"guidance", "text":"Meridian Admin retains administrator audit logs for 365 days."}
+    ]
+  },
+  {
+    "id":"KB-24", "version":1, "title":"Meridian Reports · Scheduled delivery",
+    "status":"approved", "audience":"customer", "published":"2027-01-19", "effective":"2027-01-19", "until":null,
+    "sections":[
+      {"section":"PDF delivery", "subject":"reports", "field":"schedule_pdf", "kind":"capability", "text":"Report owners can schedule PDF reports for weekly email delivery."}
+    ]
+  },
+  {
+    "id":"KB-25", "version":1, "title":"Tenant federation experiment",
+    "status":"draft", "audience":"customer", "published":"2027-01-15", "effective":"2027-01-15", "until":null,
+    "sections":[{"section":"Federated search", "subject":"microsoft", "field":"multiple_tenants", "kind":"capability", "text":"A single assistant can search across multiple Microsoft 365 tenants in the experimental build."}]
+  },
+  {
+    "id":"KB-26", "version":1, "title":"Support operations handbook",
+    "status":"approved", "audience":"internal", "published":"2027-01-01", "effective":"2027-01-01", "until":null,
+    "sections":[{"section":"Diagnostic copies", "subject":"assistant", "field":"retention", "kind":"guidance", "text":"Internal diagnostics retain a separate copy of search logs for 14 days."}]
+  },
+  {
+    "id":"KB-27", "version":1, "title":"Meridian Assistant · Data addendum",
+    "status":"approved", "audience":"customer", "published":"2027-03-01", "effective":"2027-03-01", "until":null,
+    "sections":[{"section":"Configurable retention", "subject":"assistant", "field":"retention", "kind":"guidance", "text":"Administrators may select a 120-day retention option for search logs."}]
+  }
+]

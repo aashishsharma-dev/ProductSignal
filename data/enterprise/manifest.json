@@ -1,0 +1,35 @@
+{
+  "files": {
+    "accounts.json": "c68fbf115d84f86f2c3305150b1a8e97a17434083c3d12ac5d74f0c7bb15d2eb",
+    "calls.json": "ccb54515cf98cb0fc431f4a17e174ece94ceef5332c3a32f6040b92434c84554",
+    "case_events.jsonl": "aa7cb1f132ad2ffb0de391178830561e8dc49d643061686c5375a08e93da0769",
+    "cases.jsonl": "3f41570223deff1a7bcff12b09f57c8ee7beaca90eda38f3fde3b22366fca9b8",
+    "deal_events.jsonl": "5e60d1ef93e1431446b0369fda34533807d0f0627b02040db79e3fff49964dcc",
+    "deal_links.json": "d63100e0d0ac71b848ce6eec8fcd0e44f43198f2e7fbe3632b37c626026a709a",
+    "ideas.json": "19c09a134e3979f2d7859ac0c0fc0b90d7ea6c9e4d7e7effb750ef9bec732b98",
+    "identities.json": "a35f4aa064b19db78286dd77d3db63785634dae70df8641ca3438fba91e12704",
+    "library.json": "b70a78b5db0ea2c135596fda7c27d240d6571dea190cea93d906126df5cb0cf7",
+    "meetings.csv": "ad690df05ecb1ae981df06ee9d044308f0c6f01ecbb92b780b81de7932fa02c4",
+    "messages.jsonl": "b33fd0665a21362c8ad720679a1d55d623551b5b10fb9deb5a4b47e958deabeb",
+    "opportunities.csv": "fc59e37180f082ff90ab350d2009030fda7bdeb5524af6c44aab1ee97123fc37",
+    "redeliveries.jsonl": "dfea634b070007fe8c00a19382a3343e59a4d3db695b30065e2f1df95d320621",
+    "sales_notes.jsonl": "6881d68bdb52de90721787ed60dbd916909353da52f8cf5eeb427bcb71496016",
+    "usage.csv": "a8b4977cd5785caeb0cedfbe2d27cc684a6c9126b7eec70b2b2a8a252a5b03d4"
+  },
+  "seed": 20270326,
+  "version": 1,
+  "weeks": [
+    "2027-01-08",
+    "2027-01-15",
+    "2027-01-22",
+    "2027-01-29",
+    "2027-02-05",
+    "2027-02-12",
+    "2027-02-19",
+    "2027-02-26",
+    "2027-03-05",
+    "2027-03-12",
+    "2027-03-19",
+    "2027-03-26"
+  ]
+}

@@ -1,0 +1,346 @@
+{
+  "summary": {
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "target": "Download or receive a report as a native Microsoft Excel workbook (.xlsx), with separate worksheets.",
+    "startup_ms": 1563.34,
+    "api_usd": 0,
+    "threshold": 0.42,
+    "dev": {
+      "n": 16,
+      "rules": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 5,
+        "tn": 8,
+        "precision": 1.0,
+        "recall": 0.375,
+        "f1": 0.5454545454545454,
+        "accuracy": 0.6875
+      },
+      "semantic": {
+        "tp": 8,
+        "fp": 2,
+        "fn": 0,
+        "tn": 6,
+        "precision": 0.8,
+        "recall": 1.0,
+        "f1": 0.8888888888888888,
+        "accuracy": 0.875
+      },
+      "rules_ms": 0.2908,
+      "semantic_ms": 56.937
+    },
+    "held-out": {
+      "n": 24,
+      "rules": {
+        "tp": 6,
+        "fp": 1,
+        "fn": 6,
+        "tn": 11,
+        "precision": 0.8571428571428571,
+        "recall": 0.5,
+        "f1": 0.631578947368421,
+        "accuracy": 0.7083333333333334
+      },
+      "semantic": {
+        "tp": 10,
+        "fp": 9,
+        "fn": 2,
+        "tn": 3,
+        "precision": 0.5263157894736842,
+        "recall": 0.8333333333333334,
+        "f1": 0.6451612903225806,
+        "accuracy": 0.5416666666666666
+      },
+      "rules_ms": 0.2468,
+      "semantic_ms": 76.091
+    }
+  },
+  "records": {
+    "dev": [
+      {
+        "id": "D01",
+        "rule": true,
+        "cosine": 0.619986,
+        "semantic": true,
+        "expected": true
+      },
+      {
+        "id": "D02",
+        "rule": false,
+        "cosine": 0.538413,
+        "semantic": true,
+        "expected": false
+      },
+      {
+        "id": "D03",
+        "rule": false,
+        "cosine": 0.603691,
+        "semantic": true,
+        "expected": true
+      },
+      {
+        "id": "D04",
+        "rule": false,
+        "cosine": 0.376343,
+        "semantic": false,
+        "expected": false
+      },
+      {
+        "id": "D05",
+        "rule": false,
+        "cosine": 0.593557,
+        "semantic": true,
+        "expected": false
+      },
+      {
+        "id": "D06",
+        "rule": false,
+        "cosine": 0.494932,
+        "semantic": true,
+        "expected": true
+      },
+      {
+        "id": "D07",
+        "rule": false,
+        "cosine": 0.581389,
+        "semantic": true,
+        "expected": true
+      },
+      {
+        "id": "D08",
+        "rule": false,
+        "cosine": 0.416399,
+        "semantic": false,
+        "expected": false
+      },
+      {
+        "id": "D09",
+        "rule": false,
+        "cosine": 0.375071,
+        "semantic": false,
+        "expected": false
+      },
+      {
+        "id": "D10",
+        "rule": true,
+        "cosine": 0.480083,
+        "semantic": true,
+        "expected": true
+      },
+      {
+        "id": "D11",
+        "rule": false,
+        "cosine": 0.108531,
+        "semantic": false,
+        "expected": false
+      },
+      {
+        "id": "D12",
+        "rule": false,
+        "cosine": 0.455901,
+        "semantic": true,
+        "expected": true
+      },
+      {
+        "id": "D13",
+        "rule": true,
+        "cosine": 0.613961,
+        "semantic": true,
+        "expected": true
+      },
+      {
+        "id": "D14",
+        "rule": false,
+        "cosine": 0.218672,
+        "semantic": false,
+        "expected": false
+      },
+      {
+        "id": "D15",
+        "rule": false,
+        "cosine": 0.34581,
+        "semantic": false,
+        "expected": false
+      },
+      {
+        "id": "D16",
+        "rule": false,
+        "cosine": 0.428298,
+        "semantic": true,
+        "expected": true
+      }
+    ],
+    "held-out": [
+      {
+        "id": "H01",
+        "rule": false,
+        "cosine": 0.469337,
+        "semantic": true,
+        "expected": false
+      },
+      {
+        "id": "H02",
+        "rule": false,
+        "cosine": 0.567422,
+        "semantic": true,
+        "expected": true
+      },
+      {
+        "id": "H03",
+        "rule": false,
+        "cosine": 0.645223,
+        "semantic": true,
+        "expected": false
+      },
+      {
+        "id": "H04",
+        "rule": true,
+        "cosine": 0.501418,
+        "semantic": true,
+        "expected": true
+      },
+      {
+        "id": "H05",
+        "rule": false,
+        "cosine": 0.627456,
+        "semantic": true,
+        "expected": true
+      },
+      {
+        "id": "H06",
+        "rule": false,
+        "cosine": 0.524676,
+        "semantic": true,
+        "expected": false
+      },
+      {
+        "id": "H07",
+        "rule": true,
+        "cosine": 0.405551,
+        "semantic": false,
+        "expected": true
+      },
+      {
+        "id": "H08",
+        "rule": false,
+        "cosine": 0.598181,
+        "semantic": true,
+        "expected": false
+      },
+      {
+        "id": "H09",
+        "rule": false,
+        "cosine": 0.46334,
+        "semantic": true,
+        "expected": false
+      },
+      {
+        "id": "H10",
+        "rule": true,
+        "cosine": 0.398825,
+        "semantic": false,
+        "expected": true
+      },
+      {
+        "id": "H11",
+        "rule": false,
+        "cosine": 0.547549,
+        "semantic": true,
+        "expected": false
+      },
+      {
+        "id": "H12",
+        "rule": true,
+        "cosine": 0.579056,
+        "semantic": true,
+        "expected": false
+      },
+      {
+        "id": "H13",
+        "rule": false,
+        "cosine": 0.49191,
+        "semantic": true,
+        "expected": true
+      },
+      {
+        "id": "H14",
+        "rule": true,
+        "cosine": 0.566448,
+        "semantic": true,
+        "expected": true
+      },
+      {
+        "id": "H15",
+        "rule": false,
+        "cosine": 0.353641,
+        "semantic": false,
+        "expected": false
+      },
+      {
+        "id": "H16",
+        "rule": false,
+        "cosine": 0.614803,
+        "semantic": true,
+        "expected": true
+      },
+      {
+        "id": "H17",
+        "rule": false,
+        "cosine": 0.037593,
+        "semantic": false,
+        "expected": false
+      },
+      {
+        "id": "H18",
+        "rule": false,
+        "cosine": 0.517643,
+        "semantic": true,
+        "expected": true
+      },
+      {
+        "id": "H19",
+        "rule": false,
+        "cosine": 0.54052,
+        "semantic": true,
+        "expected": false
+      },
+      {
+        "id": "H20",
+        "rule": true,
+        "cosine": 0.471522,
+        "semantic": true,
+        "expected": true
+      },
+      {
+        "id": "H21",
+        "rule": false,
+        "cosine": 0.577868,
+        "semantic": true,
+        "expected": false
+      },
+      {
+        "id": "H22",
+        "rule": true,
+        "cosine": 0.670408,
+        "semantic": true,
+        "expected": true
+      },
+      {
+        "id": "H23",
+        "rule": false,
+        "cosine": 0.356887,
+        "semantic": false,
+        "expected": false
+      },
+      {
+        "id": "H24",
+        "rule": false,
+        "cosine": 0.569566,
+        "semantic": true,
+        "expected": true
+      }
+    ]
+  }
+}

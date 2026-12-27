@@ -1,0 +1,17 @@
+{
+  "0d50a1c9556ec556fe4a0543bf3925ef3cce56fcffe80c645f5f097f8cbf272f": "{\"headline\": \"Clarify export format needs\", \"question\": \"What format do you need for your reports?\", \"source\": \"E1\"}",
+  "113a07b5d531987a7bf8133f7c73071a0f13bbd368d11d015db1afcd4fde6606": "{\"P1\": \"Review Excel export format and columns.\", \"P2\": \"Identify tenants requiring cross-tenant searches.\", \"P3\": \"Verify search log retention policy.\"}",
+  "22b72bc968f252b0c42f943c6353c31cbb1c29c961f72b128a6c35dd1e1e9be0": "{\"headline\": \"Clarify cross-tenant enterprise search requirements\", \"question\": \"What are the specific search permissions needed for cross-tenant enterprise search?\", \"source\": \"E2\"}",
+  "280d540096991d82f904d41921cba9020eb72be212664314c04ccfc302572a4e": "{\"P1\": \"Identify tenants needing cross-tenant searches.\", \"P2\": \"Review and approve the search log retention policy.\", \"P3\": \"Verify Excel export format and required columns.\"}",
+  "2e9a6f42e564ab48aba475f86e906e8ace66dd5966909070d4f9588721e9b8a6": "{\"headline\": \"Clarify search capability needs\", \"question\": \"What specific search features do you require?\", \"source\": \"E2\"}",
+  "367bd0e333d9b0e11009bafa1e143c50c623ca8c436965e11175d6c84ff58d20": "{\"headline\": \"Clarify log retention period\", \"question\": \"How long are the assistant search logs retained?\", \"source\": \"E1\"}",
+  "37c084503b420f75b84518a952ca1ecccdf2c13c62aafa8098dd44c51f4abf3a": "{\"P1\": \"Identify tenants needing cross-tenant searches.\", \"P2\": \"Review and update search log retention policy.\"}",
+  "547cdba1fa51f3d92adc2c47794b09e60fa28b5c95e2d5fe0c197e7ec530e6cb": "{\"headline\": \"Clarify inventory import workflow requirements\", \"question\": \"What specific steps are needed for importing Excel workbooks into the inventory system?\", \"source\": \"E1\"}",
+  "6ef86c40f5298284e36a4f46f5899f4456c517f5d72d3e1f573a25f683023093": "{\"headline\": \"Clarify download format needs\", \"question\": \"What format do you need for report downloads?\", \"source\": \"E2\"}",
+  "722e9589a2d7a8a8c5b47edccdb23d4dd6f12436f442b4ee8b5588cadcb1473b": "{\"P1\": \"Review file permissions across tenants.\", \"P2\": \"Review the approved policy for search log retention.\", \"P3\": \"Verify workbook format and required columns for Excel export.\"}",
+  "9dcaea7afcd9289f87ab553fc41d8147463caffbb86cf08d1364a0b92b856fcb": "{\"P1\": \"Review file permissions across tenants.\", \"P2\": \"Verify approved policy for search log retention.\", \"P3\": \"Check inventory upload requirements for Excel import.\"}",
+  "b0c2350aa5468830d89a168038b2a1fd01bfcf48bd6be948aaff4091fa5af5dd": "{\"P1\": \"Review Excel export format and columns.\", \"P2\": \"Confirm buying condition with seller.\", \"P3\": \"Check approval policy for search log retention.\"}",
+  "cab3806d091e361e721182e4fbed36b41257ff5900ad76c075ddde6a9955df4e": "{\"P1\": \"Review file permissions across tenants.\", \"P2\": \"Verify the approved retention policy before making changes.\"}",
+  "ee4120619e3d703f0437838f801124899f9d911b087c9e2e242829687b143f74": "{\"headline\": \"Clarify search across multiple tenants\", \"question\": \"Which Microsoft 365 tenants can the assistant search across?\", \"source\": \"E2\"}",
+  "f9c8be987242f1a3df3ad1a0164e048f40f2f312ae8164e02703fa5a3d7d0159": "{\"headline\": \"Clarify log retention period\", \"question\": \"How long do you retain assistant search logs?\", \"source\": \"E3\"}"
+}

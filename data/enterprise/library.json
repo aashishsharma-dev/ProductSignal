@@ -1,0 +1,303 @@
+[
+  {
+    "audience": "customer",
+    "effective": "2027-01-15",
+    "id": "KB-21",
+    "published": "2027-01-12",
+    "sections": [
+      {
+        "field": "retention",
+        "kind": "guidance",
+        "section": "Query log retention",
+        "subject": "assistant",
+        "text": "Meridian Assistant retains search logs for 30 days."
+      },
+      {
+        "field": "access",
+        "kind": "guidance",
+        "section": "Access to logs",
+        "subject": "assistant",
+        "text": "Only workspace administrators can view assistant search logs."
+      }
+    ],
+    "status": "approved",
+    "title": "Meridian Assistant · Search data policy",
+    "until": "2027-02-01",
+    "version": 1
+  },
+  {
+    "audience": "customer",
+    "effective": "2027-02-01",
+    "id": "KB-21",
+    "published": "2027-01-25",
+    "sections": [
+      {
+        "field": "retention",
+        "kind": "guidance",
+        "section": "Query log retention",
+        "subject": "assistant",
+        "text": "Meridian Assistant retains search logs for 60 days."
+      },
+      {
+        "field": "access",
+        "kind": "guidance",
+        "section": "Access to logs",
+        "subject": "assistant",
+        "text": "Only workspace administrators can view assistant search logs."
+      }
+    ],
+    "status": "approved",
+    "title": "Meridian Assistant · Search data policy",
+    "until": null,
+    "version": 2
+  },
+  {
+    "audience": "customer",
+    "effective": "2027-01-17",
+    "id": "KB-22",
+    "published": "2027-01-17",
+    "sections": [
+      {
+        "field": "one_tenant",
+        "kind": "capability",
+        "section": "Search in one tenant",
+        "subject": "microsoft",
+        "text": "The Microsoft 365 connector supports search within a single configured tenant."
+      },
+      {
+        "field": "permissions",
+        "kind": "guidance",
+        "section": "Document permissions",
+        "subject": "microsoft",
+        "text": "Within the connected Microsoft 365 tenant, search results respect each user's existing file permissions."
+      }
+    ],
+    "status": "approved",
+    "title": "Meridian Assistant · Microsoft 365 connector",
+    "until": null,
+    "version": 1
+  },
+  {
+    "audience": "customer",
+    "effective": "2027-01-15",
+    "id": "KB-23",
+    "published": "2027-01-15",
+    "sections": [
+      {
+        "field": "retention",
+        "kind": "guidance",
+        "section": "Audit log retention",
+        "subject": "admin",
+        "text": "Meridian Admin retains administrator audit logs for 365 days."
+      }
+    ],
+    "status": "approved",
+    "title": "Meridian Admin · Audit history",
+    "until": null,
+    "version": 1
+  },
+  {
+    "audience": "customer",
+    "effective": "2027-01-19",
+    "id": "KB-24",
+    "published": "2027-01-19",
+    "sections": [
+      {
+        "field": "schedule_pdf",
+        "kind": "capability",
+        "section": "PDF delivery",
+        "subject": "reports",
+        "text": "Report owners can schedule PDF reports for weekly email delivery."
+      }
+    ],
+    "status": "approved",
+    "title": "Meridian Reports · Scheduled delivery",
+    "until": null,
+    "version": 1
+  },
+  {
+    "audience": "customer",
+    "effective": "2027-01-15",
+    "id": "KB-25",
+    "published": "2027-01-15",
+    "sections": [
+      {
+        "field": "multiple_tenants",
+        "kind": "capability",
+        "section": "Federated search",
+        "subject": "microsoft",
+        "text": "A single assistant can search across multiple Microsoft 365 tenants in the experimental build."
+      }
+    ],
+    "status": "draft",
+    "title": "Tenant federation experiment",
+    "until": null,
+    "version": 1
+  },
+  {
+    "audience": "internal",
+    "effective": "2027-01-01",
+    "id": "KB-26",
+    "published": "2027-01-01",
+    "sections": [
+      {
+        "field": "retention",
+        "kind": "guidance",
+        "section": "Diagnostic copies",
+        "subject": "assistant",
+        "text": "Internal diagnostics retain a separate copy of search logs for 14 days."
+      }
+    ],
+    "status": "approved",
+    "title": "Support operations handbook",
+    "until": null,
+    "version": 1
+  },
+  {
+    "audience": "customer",
+    "effective": "2027-03-01",
+    "id": "KB-27",
+    "published": "2027-03-01",
+    "sections": [
+      {
+        "field": "retention",
+        "kind": "guidance",
+        "section": "Configurable retention",
+        "subject": "assistant",
+        "text": "Administrators may select a 120-day retention option for search logs."
+      }
+    ],
+    "status": "approved",
+    "title": "Meridian Assistant · Data addendum",
+    "until": null,
+    "version": 1
+  },
+  {
+    "audience": "customer",
+    "effective": "2026-12-01",
+    "id": "KB-11",
+    "published": "2026-12-01",
+    "sections": [
+      {
+        "section": "Overview",
+        "text": "Approved for prospects. Meridian Cloud encrypts stored files and connections. Administrators assign access by role and can review sign-in history. This overview makes no certification claims."
+      }
+    ],
+    "status": "approved",
+    "title": "Meridian Cloud security overview",
+    "until": null,
+    "version": 1
+  },
+  {
+    "audience": "customer",
+    "effective": "2027-01-04",
+    "id": "KB-12",
+    "published": "2027-01-04",
+    "sections": [
+      {
+        "section": "Overview",
+        "text": "The January release exports reports as CSV or PDF only. Native Excel workbooks (.xlsx, Office Open XML spreadsheet files) are unsupported. Changing a file extension does not convert a CSV file."
+      }
+    ],
+    "status": "approved",
+    "title": "Meridian Reports • January release",
+    "until": null,
+    "version": 1
+  },
+  {
+    "audience": "customer",
+    "effective": "2027-01-05",
+    "id": "KB-13",
+    "published": "2027-01-05",
+    "sections": [
+      {
+        "section": "Overview",
+        "text": "An experimental build writes Excel files. Internal concept only. No release date."
+      }
+    ],
+    "status": "draft",
+    "title": "Spreadsheet exporter concept",
+    "until": null,
+    "version": 1
+  },
+  {
+    "audience": "customer",
+    "effective": "2027-01-04",
+    "id": "KB-31",
+    "published": "2027-01-04",
+    "sections": [
+      {
+        "section": "Workspace onboarding",
+        "text": "Administrators can invite team members under Settings → Members. New members receive a link that expires after seven days."
+      }
+    ],
+    "status": "approved",
+    "title": "Meridian · Workspace onboarding",
+    "until": null,
+    "version": 1
+  },
+  {
+    "audience": "customer",
+    "effective": "2027-01-04",
+    "id": "KB-32",
+    "published": "2027-01-04",
+    "sections": [
+      {
+        "section": "Sign-in troubleshooting",
+        "text": "Check the user assignment and configured identity provider. If the browser loops, record the time and contact support."
+      }
+    ],
+    "status": "approved",
+    "title": "Meridian · Sign-in troubleshooting",
+    "until": null,
+    "version": 1
+  },
+  {
+    "audience": "customer",
+    "effective": "2027-01-04",
+    "id": "KB-33",
+    "published": "2027-01-04",
+    "sections": [
+      {
+        "section": "Mobile availability",
+        "text": "Reading saved runbooks requires a network connection. Mobile users can bookmark a runbook for quick access."
+      }
+    ],
+    "status": "approved",
+    "title": "Meridian · Mobile availability",
+    "until": null,
+    "version": 1
+  },
+  {
+    "audience": "customer",
+    "effective": "2027-01-04",
+    "id": "KB-34",
+    "published": "2027-01-04",
+    "sections": [
+      {
+        "section": "Inventory onboarding",
+        "text": "The onboarding wizard accepts the supplied UTF-8 CSV template. Keep the header row and use one row per item."
+      }
+    ],
+    "status": "approved",
+    "title": "Meridian · Inventory onboarding",
+    "until": null,
+    "version": 1
+  },
+  {
+    "audience": "customer",
+    "effective": "2027-01-04",
+    "id": "KB-35",
+    "published": "2027-01-04",
+    "sections": [
+      {
+        "section": "Search diagnostics",
+        "text": "Workspace administrators can review query times in the activity panel. Report the workspace and approximate time of a delayed search."
+      }
+    ],
+    "status": "approved",
+    "title": "Meridian · Search diagnostics",
+    "until": null,
+    "version": 1
+  }
+]

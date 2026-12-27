@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Product intelligence · ProductSignal</title>
+<style>/* dashboard.css */
+/* evaluation.css */
+/* assistant.css */
+/* enterprise.css */
+/* scaled.css */
+/* quality.css */</style>
+</head>
+<body data-start="overview">
+<a class="skip" href="#main">Skip to overview</a>
+<aside id="rail">
+  <a class="brand" href="#main" aria-label="ProductSignal overview">
+    <span class="logo"><i></i><i></i><i></i></span><span>ProductSignal</span>
+  </a>
+  <nav aria-label="Workspace">
+    <p>Workspace</p>
+    <button data-go="overview" aria-current="page" data-icon="grid" title="Overview">Overview</button>
+    <button data-go="explore" data-icon="pulse" title="Signal explorer">Signal explorer</button>
+    <button data-go="accounts" data-icon="people" title="Accounts">Accounts</button>
+    <button data-go="pipeline" data-icon="layers" title="Pipeline">Pipeline</button>
+    <a id="enterpriseLink" href="/enterprise" data-icon="database" title="Enterprise data">Enterprise data</a>
+    <a id="assistantLink" href="/assistant" data-icon="spark" title="Product assistant">Product assistant</a>
+    <a id="evalLink" href="/evaluation" data-icon="chart" title="AI evaluation">AI evaluation</a>
+    <p>Product review</p>
+    <button data-go="briefing" data-icon="brief" title="Weekly briefing">Weekly briefing</button>
+    <button data-go="review" data-icon="check" title="Review queue">Review queue</button>
+    <button data-go="knowledge" data-icon="book" title="Product knowledge">Product knowledge</button>
+  </nav>
+  <nav class="extra" aria-label="Resources">
+    <a href="/weekly" id="lab" data-icon="lab" title="Learning lab">Learning lab</a>
+    <button data-go="about" data-icon="info" title="How it works">How it works</button>
+  </nav>
+  <div class="profile"><span class="avatar">PM</span><span>Product manager<small id="store">Meridian Systems</small></span></div>
+</aside>
+<div class="workspace">
+  <header>
+    <div class="row crumb"><span class="compactBrand">ProductSignal</span><span data-icon="building"></span><span class="org">Meridian Systems</span><span data-icon="right"></span><strong>Overview</strong></div>
+    <div class="row"><span class="demo">Synthetic data</span><button id="refresh" data-icon="refresh" aria-label="Refresh dashboard" title="Refresh dashboard"></button></div>
+  </header>
+  <main id="main" tabindex="-1">
+    <div id="product">
+    <div class="mast">
+      <div><h1>Product intelligence</h1><div id="insight" aria-live="polite">Preparing the weekly review…</div></div>
+      <div class="row actions">
+        <label class="control" id="cutoff"><span data-icon="calendar"></span><select id="week" aria-label="Review date" disabled><option>Review date</option></select><span data-icon="down"></span></label>
+        <button data-go="briefing" class="solid" data-icon="brief">Weekly brief</button>
+      </div>
+    </div>
+    <div id="alert" role="alert" hidden></div>
+    <div id="board" hidden>
+      <section id="metrics" aria-label="Weekly totals"></section>
+      <div class="charts">
+        <section class="panel reach" aria-labelledby="reach">
+          <div class="row heading"><h2 id="reach">Accounts by signal</h2><div id="legend" class="row"></div></div>
+          <div id="bars"></div>
+        </section>
+        <section class="panel sources" aria-labelledby="sources">
+          <div class="row heading"><h2 id="sources">Feedback sources</h2><button data-go="mentions" class="textBtn" data-icon="diagonal" aria-label="View all mentions" title="View all mentions"></button></div>
+          <div id="mix"></div>
+        </section>
+      </div>
+      <section id="explorer" class="panel" aria-labelledby="signals">
+        <div class="heading row">
+          <h2 id="signals">Signal explorer <span id="count"></span></h2>
+          <div class="tools row">
+            <label class="control"><span data-icon="search"></span><input type="search" placeholder="Signal or account" id="find" aria-label="Search by signal or account"></label>
+            <label class="control"><span data-icon="filter"></span><select id="scope" aria-label="Filter signal table">
+              <option value="all">All signals</option><option value="agenda">On agenda</option><option value="follow_up">Follow-up</option><option value="monitor">Monitor</option><option value="reopened">Reopened</option>
+            </select><span data-icon="down"></span></label>
+          </div>
+        </div>
+        <table>
+          <thead><tr><th scope="col">Product signal</th><th scope="col">Weekly change</th><th scope="col">Accounts</th><th scope="col">Pipeline</th><th scope="col">Product guidance</th><th scope="col" aria-label="Details"></th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+        <div id="empty" hidden></div>
+      </section>
+      <footer>Totals cover all visible signals. Each open opportunity counts once across signals. Linked pipeline is not a revenue forecast.</footer>
+    </div>
+    </div>
+    <div id="evaluation" hidden>
+      <div class="mast">
+        <div><h1>AI evaluation</h1><div id="task"></div></div>
+        <div class="row actions">
+          <button id="methodology" class="outline" data-icon="info">Method</button>
+          <button id="exportRun" class="solid" data-icon="export">Export results</button>
+        </div>
+      </div>
+      <div id="benchNav" role="group" aria-label="Evaluation tasks"></div>
+      <div class="evalContext row"><div id="scopeInfo" aria-live="polite"></div><div id="options" class="row"></div></div>
+      <div id="scores"></div>
+      <footer id="provenance"></footer>
+    </div>
+    <div id="assistant" hidden>
+      <div class="mast">
+        <div><h1>Product assistant</h1><p id="chatIntro"></p></div>
+        <div class="row actions">
+          <label class="control"><span data-icon="calendar"></span><select id="chatWeek" aria-label="Assistant review date" disabled></select><span data-icon="down"></span></label>
+          <button id="newChat" class="solid" data-icon="plus">New chat</button>
+        </div>
+      </div>
+      <div class="chatGrid">
+        <section id="conversation" class="panel" aria-label="Conversation">
+          <div id="thread" tabindex="0" role="log" aria-label="Messages" aria-live="polite"></div>
+          <div class="compose">
+            <div id="follow"></div>
+            <form id="composer">
+              <textarea id="ask" maxlength="280" rows="1" aria-label="Ask ProductSignal" placeholder="Ask about feedback, a signal or linked pipeline…" required></textarea>
+              <div class="row composerTools">
+                <button type="button" id="prompts" data-icon="message">Questions</button>
+                <span id="focusTopic" hidden></span>
+                <button type="submit" id="send" class="solid" data-icon="up" aria-label="Send question" title="Send question"></button>
+              </div>
+            </form>
+            <div class="chatFoot"><span id="chatMode"></span><button id="chatHelp" data-icon="info">How it works</button></div>
+          </div>
+        </section>
+        <section id="sources" class="panel" aria-label="Evidence for latest answer">
+          <div class="row heading"><h2>Evidence</h2><span id="sourceCount"></span></div>
+          <div id="sourceList"></div>
+        </section>
+      </div>
+    </div>
+    <div id="enterprise" hidden>
+      <div class="mast">
+        <div><h1 id="msTitle">Enterprise data</h1><p id="enterpriseIntro">Meridian Systems · Independent source dataset</p></div>
+        <div class="row actions">
+          <label class="control"><span data-icon="calendar"></span><select id="enterpriseDay" aria-label="Enterprise cutoff" disabled></select><span data-icon="down"></span></label>
+          <button id="scaleSwitch" class="solid" disabled>AI discovery</button>
+          <button id="quality" class="outline" data-icon="check" disabled>Data quality</button>
+        </div>
+      </div>
+      <div id="scaleBody" hidden></div>
+      <div id="enterpriseBody" hidden>
+        <section id="enterpriseMetrics" class="labTiles" aria-label="Visible totals"></section>
+        <div class="enterpriseSplit">
+          <section class="panel labCard" id="historyChart" aria-label="Weekly feedback"></section>
+          <section class="panel labCard" id="featured" aria-label="Customer stories"></section>
+        </div>
+        <section id="sourceExplorer" class="panel" aria-label="Browse records">
+          <div id="dataTabs" role="group" aria-label="Record types"></div>
+          <div class="row" id="dataTools">
+            <span id="results" aria-live="polite"></span>
+            <label class="control"><span data-icon="search"></span><input id="enterpriseFind" type="search" placeholder="Account, ID or keywords" aria-label="Find enterprise records"></label>
+            <label class="control" id="filterControl"><span data-icon="filter"></span><select id="dataFilter" aria-label="Filter enterprise records"></select><span data-icon="down"></span></label>
+          </div>
+          <div id="dataRows"></div>
+          <div id="dataPager" class="row"></div>
+        </section>
+        <footer>Separate Meridian dataset · Source records only. Linked pipeline counts each open opportunity once. Review decisions use the smaller pilot.</footer>
+      </div>
+    </div>
+  </main>
+</div>
+<dialog id="panel" aria-labelledby="title">
+  <div class="dialogHead row">
+    <button id="back" data-icon="back" aria-label="Back" hidden></button>
+    <span id="context"></span>
+    <button id="close" data-icon="close" aria-label="Close panel" autofocus></button>
+  </div>
+  <div id="detail"></div>
+</dialog>
+<noscript>Enable JavaScript to explore the weekly review.</noscript>
+<script>/* dashboard.js */</script>
+<script>/* evaluation.js */</script>
+<script>/* assistant.js */</script>
+<script>/* enterprise.js */</script>
+<script>/* quality.js */</script>
+<script>/* scaled.js */</script>
+</body>
+</html>

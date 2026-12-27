@@ -1,0 +1,359 @@
+{
+  "startup_ms": 1119.29,
+  "records": [
+    {
+      "id": "A01",
+      "score": 0.443518,
+      "rule": false,
+      "before": "exclude",
+      "after": "exclude",
+      "reason": "Lesson 5 made a decision. The model was bypassed.",
+      "attempted": false,
+      "answer": null,
+      "tokens": null,
+      "elapsed_ms": 0.0,
+      "raw": null
+    },
+    {
+      "id": "A02",
+      "score": 0.430144,
+      "rule": false,
+      "before": "review",
+      "after": "include",
+      "reason": "Qwen identified an outbound request and the quote names the workbook format.",
+      "attempted": true,
+      "answer": {
+        "intent": "export",
+        "quote": "Can I use our Excel workbook to populate the initial vendor register?"
+      },
+      "tokens": 242,
+      "elapsed_ms": 2674.84,
+      "raw": "{\"intent\": \"export\", \"quote\": \"Can I use our Excel workbook to populate the initial vendor register?\"}"
+    },
+    {
+      "id": "A03",
+      "score": 0.430448,
+      "rule": false,
+      "before": "include",
+      "after": "include",
+      "reason": "Lesson 5 made a decision. The model was bypassed.",
+      "attempted": false,
+      "answer": null,
+      "tokens": null,
+      "elapsed_ms": 0.0,
+      "raw": null
+    },
+    {
+      "id": "A04",
+      "score": 0.51445,
+      "rule": true,
+      "before": "review",
+      "after": "review",
+      "reason": "The quote lacks a clear cue for this alternative intent.",
+      "attempted": true,
+      "answer": {
+        "intent": "feedback",
+        "quote": "How many divisions still rely on the Excel download?"
+      },
+      "tokens": 243,
+      "elapsed_ms": 1178.66,
+      "raw": "{\"intent\": \"feedback\", \"quote\": \"How many divisions still rely on the Excel download?\"}"
+    },
+    {
+      "id": "A05",
+      "score": 0.494657,
+      "rule": false,
+      "before": "review",
+      "after": "include",
+      "reason": "Qwen identified an outbound request and the quote names the workbook format.",
+      "attempted": true,
+      "answer": {
+        "intent": "export",
+        "quote": "A native Excel workbook of the safety figures would be a welcome addition."
+      },
+      "tokens": 244,
+      "elapsed_ms": 1305.35,
+      "raw": "{\"intent\": \"export\", \"quote\": \"A native Excel workbook of the safety figures would be a welcome addition.\"}"
+    },
+    {
+      "id": "A06",
+      "score": 0.626627,
+      "rule": false,
+      "before": "review",
+      "after": "include",
+      "reason": "Qwen identified an outbound request and the quote names the workbook format.",
+      "attempted": true,
+      "answer": {
+        "intent": "export",
+        "quote": "We need the delivery report in CSV only. Excel workbooks get rejected by our system."
+      },
+      "tokens": 252,
+      "elapsed_ms": 1523.96,
+      "raw": "{\"intent\": \"export\", \"quote\": \"We need the delivery report in CSV only. Excel workbooks get rejected by our system.\"}"
+    },
+    {
+      "id": "A07",
+      "score": 0.488715,
+      "rule": false,
+      "before": "review",
+      "after": "include",
+      "reason": "Qwen identified an outbound request and the quote names the workbook format.",
+      "attempted": true,
+      "answer": {
+        "intent": "export",
+        "quote": "I want to export headcount to Excel even though we upload corrections from Excel too."
+      },
+      "tokens": 250,
+      "elapsed_ms": 1487.25,
+      "raw": "{\"intent\": \"export\", \"quote\": \"I want to export headcount to Excel even though we upload corrections from Excel too.\"}"
+    },
+    {
+      "id": "A08",
+      "score": 0.50887,
+      "rule": false,
+      "before": "review",
+      "after": "exclude",
+      "reason": "The quoted wording supports a different intent from a new Excel export.",
+      "attempted": true,
+      "answer": {
+        "intent": "feedback",
+        "quote": "Your Excel file export works beautifully as is."
+      },
+      "tokens": 234,
+      "elapsed_ms": 1077.05,
+      "raw": "{\"intent\": \"feedback\", \"quote\": \"Your Excel file export works beautifully as is.\"}"
+    },
+    {
+      "id": "A09",
+      "score": 0.524399,
+      "rule": false,
+      "before": "include",
+      "after": "include",
+      "reason": "Lesson 5 made a decision. The model was bypassed.",
+      "attempted": false,
+      "answer": null,
+      "tokens": null,
+      "elapsed_ms": 0.0,
+      "raw": null
+    },
+    {
+      "id": "A10",
+      "score": 0.586304,
+      "rule": false,
+      "before": "review",
+      "after": "review",
+      "reason": "The quote lacks a clear cue for this alternative intent.",
+      "attempted": true,
+      "answer": {
+        "intent": "feedback",
+        "quote": "The spreadsheet that we download from the dashboard must be readable in Google Sheets. Excel is optional."
+      },
+      "tokens": 254,
+      "elapsed_ms": 1636.62,
+      "raw": "{\"intent\": \"feedback\", \"quote\": \"The spreadsheet that we download from the dashboard must be readable in Google Sheets. Excel is optional.\"}"
+    },
+    {
+      "id": "A11",
+      "score": 0.569057,
+      "rule": false,
+      "before": "include",
+      "after": "include",
+      "reason": "Lesson 5 made a decision. The model was bypassed.",
+      "attempted": false,
+      "answer": null,
+      "tokens": null,
+      "elapsed_ms": 0.0,
+      "raw": null
+    },
+    {
+      "id": "A12",
+      "score": 0.436032,
+      "rule": true,
+      "before": "review",
+      "after": "review",
+      "reason": "The quote lacks a clear cue for this alternative intent.",
+      "attempted": true,
+      "answer": {
+        "intent": "feedback",
+        "quote": "Each XLSX export is missing totals after the patch. Can support fix the calculations?"
+      },
+      "tokens": 252,
+      "elapsed_ms": 1575.24,
+      "raw": "{\"intent\": \"feedback\", \"quote\": \"Each XLSX export is missing totals after the patch. Can support fix the calculations?\"}"
+    },
+    {
+      "id": "A13",
+      "score": 0.539669,
+      "rule": false,
+      "before": "review",
+      "after": "include",
+      "reason": "Qwen identified an outbound request and the quote names the workbook format.",
+      "attempted": true,
+      "answer": {
+        "intent": "export",
+        "quote": "I want an editable Microsoft Excel workbook containing our weekly lead counts."
+      },
+      "tokens": 242,
+      "elapsed_ms": 1286.4,
+      "raw": "{\"intent\": \"export\", \"quote\": \"I want an editable Microsoft Excel workbook containing our weekly lead counts.\"}"
+    },
+    {
+      "id": "A14",
+      "score": 0.06823,
+      "rule": false,
+      "before": "skip",
+      "after": "skip",
+      "reason": "Lesson 5 made a decision. The model was bypassed.",
+      "attempted": false,
+      "answer": null,
+      "tokens": null,
+      "elapsed_ms": 0.0,
+      "raw": null
+    },
+    {
+      "id": "A15",
+      "score": 0.607368,
+      "rule": false,
+      "before": "review",
+      "after": "review",
+      "reason": "A current request could not be established.",
+      "attempted": true,
+      "answer": {
+        "intent": "export",
+        "quote": "We'd like the territory report as an Excel attachment in addition to today's PDF."
+      },
+      "tokens": 250,
+      "elapsed_ms": 1492.26,
+      "raw": "{\"intent\": \"export\", \"quote\": \"We'd like the territory report as an Excel attachment in addition to today's PDF.\"}"
+    },
+    {
+      "id": "A16",
+      "score": 0.511646,
+      "rule": false,
+      "before": "exclude",
+      "after": "exclude",
+      "reason": "Lesson 5 made a decision. The model was bypassed.",
+      "attempted": false,
+      "answer": null,
+      "tokens": null,
+      "elapsed_ms": 0.0,
+      "raw": null
+    },
+    {
+      "id": "A17",
+      "score": 0.610804,
+      "rule": false,
+      "before": "review",
+      "after": "include",
+      "reason": "Qwen identified an outbound request and the quote names the workbook format.",
+      "attempted": true,
+      "answer": {
+        "intent": "export",
+        "quote": "The Excel integration is fine. Is there any way to get our annual audit out as XLSX too?"
+      },
+      "tokens": 260,
+      "elapsed_ms": 1755.83,
+      "raw": "{\"intent\": \"export\", \"quote\": \"The Excel integration is fine. Is there any way to get our annual audit out as XLSX too?\"}"
+    },
+    {
+      "id": "A18",
+      "score": 0.445224,
+      "rule": false,
+      "before": "exclude",
+      "after": "exclude",
+      "reason": "Lesson 5 made a decision. The model was bypassed.",
+      "attempted": false,
+      "answer": null,
+      "tokens": null,
+      "elapsed_ms": 0.0,
+      "raw": null
+    },
+    {
+      "id": "A19",
+      "score": 0.461056,
+      "rule": false,
+      "before": "review",
+      "after": "include",
+      "reason": "Qwen identified an outbound request and the quote names the workbook format.",
+      "attempted": true,
+      "answer": {
+        "intent": "export",
+        "quote": "Could we have an XLSX copy of these equipment inspection scores?"
+      },
+      "tokens": 244,
+      "elapsed_ms": 1407.15,
+      "raw": "{\"intent\": \"export\", \"quote\": \"Could we have an XLSX copy of these equipment inspection scores?\"}"
+    },
+    {
+      "id": "A20",
+      "score": 0.439069,
+      "rule": true,
+      "before": "review",
+      "after": "exclude",
+      "reason": "The quoted wording supports a different intent from a new Excel export.",
+      "attempted": true,
+      "answer": {
+        "intent": "feedback",
+        "quote": "Our Excel workbook download is great."
+      },
+      "tokens": 237,
+      "elapsed_ms": 1084.08,
+      "raw": "{\"intent\": \"feedback\", \"quote\": \"Our Excel workbook download is great.\"}"
+    },
+    {
+      "id": "A21",
+      "score": 0.491335,
+      "rule": true,
+      "before": "include",
+      "after": "include",
+      "reason": "Lesson 5 made a decision. The model was bypassed.",
+      "attempted": false,
+      "answer": null,
+      "tokens": null,
+      "elapsed_ms": 0.0,
+      "raw": null
+    },
+    {
+      "id": "A22",
+      "score": 0.533179,
+      "rule": false,
+      "before": "exclude",
+      "after": "exclude",
+      "reason": "Lesson 5 made a decision. The model was bypassed.",
+      "attempted": false,
+      "answer": null,
+      "tokens": null,
+      "elapsed_ms": 0.0,
+      "raw": null
+    },
+    {
+      "id": "A23",
+      "score": 0.466034,
+      "rule": false,
+      "before": "include",
+      "after": "include",
+      "reason": "Lesson 5 made a decision. The model was bypassed.",
+      "attempted": false,
+      "answer": null,
+      "tokens": null,
+      "elapsed_ms": 0.0,
+      "raw": null
+    },
+    {
+      "id": "A24",
+      "score": 0.565428,
+      "rule": true,
+      "before": "review",
+      "after": "review",
+      "reason": "The quote lacks a clear cue for this alternative intent.",
+      "attempted": true,
+      "answer": {
+        "intent": "feedback",
+        "quote": "Is the Excel export available on your base plan? I am checking licensing terms only."
+      },
+      "tokens": 250,
+      "elapsed_ms": 1559.93,
+      "raw": "{\"intent\": \"feedback\", \"quote\": \"Is the Excel export available on your base plan? I am checking licensing terms only.\"}"
+    }
+  ]
+}

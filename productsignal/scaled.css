@@ -1,0 +1,105 @@
+.scLayout{display:grid;grid-template-columns:minmax(0,1.95fr) minmax(298px,1fr);gap:var(--gap);align-items:start}
+.scTools{margin:20px 0 14px;gap:20px;flex-wrap:wrap}
+.scTools span{color:#53667d;font-size:13px;gap:7px}
+.scTools span svg{color:var(--green)}
+.scTools button:last-child{margin-left:auto}
+.scTiles .metric:hover{border-color:#97bdb9}
+.scTable{overflow:hidden}
+.scTable>.heading{padding:16px var(--pad-card)}
+.scTable .control{font-size:12px;height:34px;padding-inline:10px}
+.scTable .control svg{width:15px}
+.scGrid{display:grid;grid-template-columns:minmax(0,1fr) 77px 120px 105px;gap:12px;width:100%;align-items:center;padding:14px var(--pad-card);text-align:right;border-top:1px solid #e7edf1}
+.scGrid>:first-child{text-align:left}
+.scGrid>:nth-child(3){justify-self:center}
+.scHead{background:#f8fafc;color:var(--muted);font-weight:550;font-size:12px;padding-block:11px}
+.scHead>:last-child{padding-right:21px}
+.scRow{font-size:14px;line-height:1.4}
+.scRow b{font-weight:610}
+.scRow small{font-size:12px;color:var(--muted);display:block;margin-top:3px}
+.scRow:hover{background:#f6f9fb}
+.scRow[aria-pressed=true]{background:#ecf8f6;box-shadow:inset 3px 0 var(--green)}
+.scName{overflow-wrap:anywhere}
+.scAccounts small,.scRow[aria-pressed=true] .scName b{color:#057568}
+.scSpark{height:32px;width:94px;display:flex;gap:3px;align-items:flex-end;justify-content:flex-end}
+.scSpark i{width:5px;background:#8caccf;border-radius:2px 2px 0 0}
+.scSpark i:last-child{background:#386dac}
+.scRow[aria-pressed=true] .scSpark i{background:#70c1b5}
+.scRow[aria-pressed=true] .scSpark i:last-child{background:#007e72}
+.scPrice{display:flex;align-items:center;gap:6px;justify-content:flex-end}
+.scPrice svg{width:15px;color:#8094a5}
+.scPreview{padding:var(--pad-card);position:sticky;top:15px}
+.scEyebrow{color:var(--green);font-size:12px;font-weight:630;gap:7px;margin-bottom:11px}
+.scPreview h2{font-size:21px;line-height:1.25}
+.scSummary{font-size:13px;color:#526579;margin-top:6px;line-height:1.5}
+.scFacts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0 4px;background:#f4f7fa;padding:13px 12px;border-radius:10px}
+.scFact small{font-size:11.5px;color:#596b7e;display:block}
+.scFact b{display:block;font-size:19px;font-weight:620;letter-spacing:-.5px;margin-top:3px}
+.scQuote{display:block;width:100%;padding:17px 0}
+.scQuote+.scQuote{border-top:1px solid var(--line)}
+.scQuote span.row{color:var(--muted);font-size:12px;gap:6px}
+.scWords{display:block;font-size:14px;line-height:1.48;letter-spacing:-.04px;margin:8px 0;white-space:pre-line}
+.scQuote strong{font-size:12.5px;font-weight:580;display:flex;align-items:center;color:var(--green);gap:4px}
+.scQuote strong svg{width:14px}
+.scQuote:hover strong{text-decoration:underline}
+.scPreview .solid{width:100%;margin-top:4px}
+.scFind{margin:18px 0 3px;display:flex}
+.scFind input{width:100%;font-weight:400}
+.scHits blockquote{white-space:pre-line}
+.scHits .traceLink{margin-top:12px}
+.scReason{width:100%;display:flex;padding:16px 0;border-bottom:1px solid var(--line)}
+.scReason b{margin-left:auto}
+.scReason:hover{color:var(--green)}
+.scReason+.outline{margin-top:19px}
+.scTiles .metric .name{padding-right:24px}
+@media(max-width:1290px){
+ .scGrid{grid-template-columns:minmax(0,1fr) 65px 100px 89px;gap:10px;font-size:13px}
+ .scHead{font-size:11.5px}
+ .scRow small{font-size:11.5px}
+ .scTiles .metric .tile{width:25px;height:25px;right:11px;top:13px}
+ .scTiles .metric .tile svg{width:16px}
+}
+@media(max-width:1080px){
+ .scLayout{display:block}
+ .scPreview{display:none}
+ .scTiles .metric .tile{display:none}
+ .scTiles .metric .name{padding-right:0}
+ .scTiles .metric strong{font-size:26px}
+ .scGrid{grid-template-columns:minmax(0,1fr) 80px 120px 95px}
+ .scTools{margin:15px 0}
+ .scRow[aria-pressed=true]{background:white;box-shadow:none}
+ .scRow[aria-pressed=true] .scName b{color:var(--ink)}
+}
+@media(max-width:810px){
+ .scGrid{grid-template-columns:minmax(0,1fr) 66px 104px 85px;gap:8px}
+ .scTools{gap:10px}
+ .scTools span,.scTools .traceLink{font-size:12px}
+ #enterprise .mast{flex-wrap:wrap}
+ .scTiles .metric .name{font-size:12px}
+}
+@media(max-width:650px){
+ .scTiles{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .scGrid{grid-template-columns:minmax(0,1fr) 64px 86px}
+ .scGrid>:nth-child(3){display:none}
+ .scTools span{width:100%}
+ .scTable>.heading{gap:6px}
+ .scTable h2{font-size:15px}
+ .scTable .control{font-size:11px;padding-inline:7px}
+ .scRow{padding-block:13px}
+ .scRow small{font-size:11px}
+ .scTiles .metric strong{font-size:24px}
+}
+@media(max-width:455px){
+ .scGrid{padding-inline:11px;gap:4px;grid-template-columns:minmax(0,1fr) 54px 70px}
+ .scHead{font-size:11px}
+ .scHead>:last-child{padding:0}
+ .scPrice svg{display:none}
+ .scTable .heading{flex-wrap:wrap;padding:13px 10px}
+ .scTiles .metric strong{font-size:22px}
+}
+
+.scMatch{display:flex;gap:3px;margin:8px 0 10px;background:#f3f6f9;padding:3px;border-radius:8px}
+.scMatch button{flex:1;font-size:12px;font-weight:550;color:#506176;padding:7px 0;text-align:center;border-radius:5px}
+.scMatch button[aria-pressed=true]{background:white;box-shadow:0 1px 4px #23394c24;color:var(--green)}
+.scMatch button:hover{color:var(--green)}
+.scCount{padding-bottom:3px}
+@media(max-width:380px){.scMatch button{font-size:11px}}

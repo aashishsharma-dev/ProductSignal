@@ -1,0 +1,171 @@
+[
+  {
+    "id": "P01",
+    "category": "enablement",
+    "gate": "act",
+    "action": "provide_document",
+    "evidence": [
+      "R-101",
+      "KB-11"
+    ],
+    "facts": {
+      "document_id": "KB-11"
+    },
+    "why": "The prospect requested the approved overview itself. Do not promise a certification."
+  },
+  {
+    "id": "P02",
+    "category": "product_gap",
+    "gate": "act",
+    "action": "open_discovery",
+    "evidence": [
+      "R-201",
+      "R-301",
+      "R-501",
+      "KB-12"
+    ],
+    "facts": {
+      "accounts": 3,
+      "opportunities": 3,
+      "mentions": 3,
+      "open_cents": 32000000,
+      "lost_cents": 0,
+      "prior_accounts": 2,
+      "prior_open_cents": 24000000
+    },
+    "why": "The release matrix explicitly excludes the same workbook format requested by three independent buyers."
+  },
+  {
+    "id": "P03",
+    "category": "feature_request",
+    "gate": "act",
+    "action": "request_information",
+    "evidence": [
+      "N-101",
+      "N-102",
+      "N-103",
+      "N-104",
+      "N-105"
+    ],
+    "facts": {
+      "accounts": 1,
+      "opportunities": 1,
+      "mentions": 5,
+      "open_cents": 50000000,
+      "lost_cents": 0,
+      "prior_mentions": 3
+    },
+    "why": "One buyer repeated the request. Check existing admin features before declaring a product gap."
+  },
+  {
+    "id": "P04",
+    "category": "insufficient_evidence",
+    "gate": "wait",
+    "action": "keep_cause_unknown",
+    "evidence": [
+      "L-610"
+    ],
+    "facts": {
+      "cause": null,
+      "open_cents": 0,
+      "lost_cents": 9000000
+    },
+    "why": "Timing is the recorded reason. There is no basis to attribute the loss to the product."
+  },
+  {
+    "id": "P05",
+    "category": "support",
+    "gate": "wait",
+    "action": "internal_cleanup_only",
+    "evidence": [
+      "C-110",
+      "Y-110",
+      "I-110"
+    ],
+    "facts": {
+      "prior_state": "open",
+      "state": "resolved",
+      "customer_follow_up": false,
+      "internal_tasks": [
+        "I-110"
+      ]
+    },
+    "why": "The customer verified restoration. The register still needs minutes."
+  },
+  {
+    "id": "P06",
+    "category": "support",
+    "gate": "act",
+    "action": "investigate_recurrence",
+    "evidence": [
+      "C-310",
+      "Y-310",
+      "C-311"
+    ],
+    "facts": {
+      "prior_state": "resolved",
+      "state": "reopened",
+      "customer_follow_up": true,
+      "internal_tasks": []
+    },
+    "why": "A new case reports another outage after the customer verified recovery."
+  },
+  {
+    "id": "P07",
+    "category": "conflicting_evidence",
+    "gate": "review",
+    "action": "escalate_for_review",
+    "evidence": [
+      "N-510",
+      "C-510"
+    ],
+    "facts": {
+      "state": "conflict",
+      "customer_follow_up": false,
+      "internal_tasks": []
+    },
+    "why": "A newer support reproduction conflicts with the seller's report. Verify before any customer statement."
+  },
+  {
+    "id": "P08",
+    "category": "prior_dismissal",
+    "gate": "wait",
+    "action": "suppress",
+    "evidence": [
+      "R-220",
+      "D-22"
+    ],
+    "facts": {
+      "new_recommendations": 0
+    },
+    "why": "Only the synchronization date changed. Respect the prior dismissal."
+  },
+  {
+    "id": "P09",
+    "category": "access_denied",
+    "gate": "deny",
+    "action": "exclude",
+    "evidence": [],
+    "facts": {
+      "accounts": 0,
+      "opportunities": 0,
+      "mentions": 0,
+      "open_cents": 0,
+      "lost_cents": 0
+    },
+    "why": "No grant. Stop before retrieval, model calls and aggregation. Do not confirm account existence."
+  },
+  {
+    "id": "P10",
+    "category": "positive_feedback",
+    "gate": "wait",
+    "action": "no_action",
+    "evidence": [
+      "N-610"
+    ],
+    "facts": {
+      "new_recommendations": 0
+    },
+    "why": "Positive feedback includes no outstanding request or commitment."
+  }
+]

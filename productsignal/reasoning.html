@@ -1,0 +1,169 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ProductSignal · Local intent reasoning</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#133e35;background:#f8f8f3;font:16px/1.5 -apple-system,BlinkMacSystemFont,Arial,sans-serif}
+main{max-width:1090px;margin:auto;padding:0 30px 40px}header,nav,.line,footer,.group,.legend{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{padding:18px 0;border-bottom:1px solid #c7d7cc}.brand{display:flex;gap:10px;align-items:center;font-weight:750;letter-spacing:-.7px;font-size:21px}
+.logo{display:flex;gap:3px;align-items:end}.logo i{width:5px;height:10px;background:#08725d}.logo i+i{height:16px}.logo i+i+i{height:22px;background:#c4662d}
+a{color:#06624b;text-underline-offset:3px}nav,footer,small,.note{font-size:13px;color:#47655d}nav{gap:20px}
+h1,h2,p,blockquote{margin:0}h1{font:normal clamp(34px,4.8vw,52px)/1.12 Georgia,serif;letter-spacing:-1.6px;margin:6px 0 10px}
+h2{font-size:22px;line-height:1.3;letter-spacing:-.5px}section{padding:25px 0;border-bottom:1px solid #c9d8ce}p{color:#385b50}
+.label{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1.3px;color:#156651}.num{font:14px Menlo,monospace;color:#985126;margin-right:10px}
+button,textarea{font:inherit;color:inherit}button{cursor:pointer;font-weight:600;padding:10px 14px;border:1px solid #adc7b9;background:white;border-radius:7px;font-size:14px}
+button:hover{box-shadow:inset 0 0 0 1px #176750}button:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #c56a24;outline-offset:2px}
+.group{border-radius:10px;padding:4px;gap:2px;background:#e1ebe3;justify-content:start}.group button{border:none;background:transparent;padding:8px 12px;font-size:13px}
+button[aria-pressed=true],button[type=submit]{background:#155849;color:white}button:disabled{opacity:.65;cursor:wait}
+#switch{margin:20px 0 14px}.kpis{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:12px}
+.kpis article,.case{border:1px solid #ceddd4;border-radius:12px;background:#fff;padding:17px 22px}
+.kpis article:first-child{background:#123f36;color:white;border-color:#123f36}.kpis article:first-child small{color:#d3e9e0}
+.kpis strong{display:block;font:normal 35px/1.2 Georgia,serif;letter-spacing:-1px;margin:5px 0}
+#explain{margin:12px 0 0}.legend{justify-content:start;gap:16px;font-size:12px;color:#39584e}.legend span:before,#cases button:before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--dot);margin-right:6px}
+.Correct{--dot:#16805e}.Pending{--dot:#d78b38}.Error{--dot:#c44534}
+#cases{display:grid;grid-template-columns:repeat(auto-fit,minmax(62px,1fr));gap:6px;margin:17px 0 10px}
+#cases button{padding:10px 2px;font:600 13px Menlo,monospace}#cases button[aria-pressed=true]{box-shadow:0 2px 4px #123e3522;background:#dcece1;color:#123e35;border:2px solid #17644d;padding:9px 1px}
+blockquote{font:normal 21px/1.38 Georgia,serif;margin:8px 0 16px;overflow-wrap:anywhere}
+.steps{display:grid;grid-template-columns:1fr 1.3fr 1fr;gap:20px}.steps article{min-width:0;border-top:2px solid #bad6c6;padding-top:13px}
+.steps p{font-size:14px;overflow-wrap:anywhere}.steps b{display:block;font-size:18px;line-height:1.35;margin:7px 0}.steps article:last-child{border-color:var(--dot,#52836b)}
+pre{font:12px/1.55 Menlo,monospace;white-space:pre-wrap;overflow-wrap:anywhere;padding:12px 14px;border-radius:8px;background:#163e36;color:#f3fbf6;margin:8px 0 0}
+#method,.gap{margin-top:12px}summary{color:#0c634f;cursor:pointer;font-weight:600;font-size:14px}.scroll{overflow:auto}
+table{width:100%;white-space:nowrap;font-size:14px;text-align:right;border-collapse:collapse;margin:14px 0;font-variant-numeric:tabular-nums}
+td,th{padding:10px 11px;border-bottom:1px solid #d1dfd5}th:first-child,td:first-child{text-align:left}th{background:#e6eee7}tr.active{font-weight:650;background:#eaf5ec}
+#caveat{padding:12px 15px;background:#f7eada;color:#75421a;border-radius:8px;font-size:14px}
+textarea{font:18px/1.4 Georgia,serif;padding:12px 15px;border:1px solid #b1cbbf;border-radius:8px;display:block;width:100%;resize:vertical;margin:14px 0 10px}
+#preview{margin-top:15px}#message,#loading{color:#89501e}footer{margin:17px 0}#loading:empty,#message:empty{display:none}
+@media(max-width:720px){main{padding:0 16px 36px}.steps{grid-template-columns:1fr;gap:13px}.case{padding:15px}.kpis{gap:6px;grid-template-columns:1fr 1fr}.kpis article{padding:12px}.kpis article:first-child{grid-column:1/-1}.kpis strong{font-size:28px}.kpis b{font-size:14px}.group button{padding:8px 9px;font-size:12px}nav{gap:12px}section{padding:20px 0}#cases{grid-template-columns:repeat(4,1fr)}.legend{gap:10px}td,th{padding:9px 7px}blockquote{font-size:18px}}
+</style></head>
+<body><main>
+<header><div class="brand"><span class="logo"><i></i><i></i><i></i></span>ProductSignal</div><nav><a id="home" href="/weekly">Weekly signal</a><a id="hybrid" href="/hybrid">← Lesson 5 · Hybrid retrieval</a><a href="/vectors">Lesson 7 · pgvector →</a><small id="mode">Recorded evaluation</small></nav></header>
+<p id="loading" role="status">Loading the saved results…</p>
+<div id="report" hidden>
+<section>
+<div class="label">Meridian Systems &nbsp; / &nbsp; Lesson 06 &nbsp; / &nbsp; Structured LLM reasoning</div>
+<h1>Which requests still need a person?</h1>
+<p>Qwen examines only the requests Lesson 5 flagged for review. Python checks its answer and the customer’s words.</p>
+<div class="line" id="switch">
+<div class="group" aria-label="Evaluation dataset"><button data-set="original">Original 24</button><button data-set="challenge">Challenge 24</button><button data-set="audit">Final test 24</button></div>
+<div class="group" aria-label="Decision policy"><button data-rule="standard">Standard</button><button data-rule="cautious">Cautious</button></div>
+</div>
+<div class="kpis" aria-live="polite">
+<article><b>Human reviews</b><strong id="remaining"></strong><small id="reduction"></small></article>
+<article><b>Decided by the second pass</b><strong id="done"></strong><small id="breakdown"></small></article>
+<article><b>New decision errors</b><strong id="errors"></strong><small id="quality"></small></article>
+</div>
+<p id="explain" class="note"></p>
+</section>
+<section>
+<div class="line"><h2><span class="num">01</span>Trace one decision</h2><div class="legend"><span class="Correct">Correct</span><span class="Pending">Still in review</span><span class="Error">Error</span></div></div>
+<div id="cases" aria-label="Original review cases"></div>
+<div class="case" id="detail" aria-live="polite"></div>
+<details id="method"><summary>What did the model receive?</summary><p class="note gap">The prompt defines six possible intents and asks for an exact quote. Only the fictional message goes with it. Case IDs, grades, account names from the database, pipeline amounts and prior scores stay outside the prompt. The decision and explanation come from Python.</p><pre id="prompt"></pre></details>
+</section>
+<section>
+<h2><span class="num">02</span>Compare all 24 cases</h2>
+<div class="scroll"><table><thead><tr><th>Method</th><th>Reviews</th><th>Found</th><th>Missed</th><th>False alarms</th><th>Precision</th><th>Recall</th></tr></thead><tbody id="scores"></tbody></table></div>
+<p class="note" id="timing"></p>
+<p id="caveat" class="gap"></p>
+<p class="note gap">A genuine request still awaiting review counts as missed. Precision measures how many included requests were correct. Recall measures how many genuine requests were included. The scorecard covers synthetic examples and leaves weekly pipeline unchanged.</p>
+</section>
+<section>
+<h2><span class="num">03</span>Try a fictional request</h2>
+<p class="note gap" id="practiceInfo">This local preview uses the same 0.42 cutoff. Change the wording to see whether Qwen is needed. No data is saved.</p>
+<form id="practice"><textarea id="sentence" aria-label="Fictional customer request" rows="2" required maxlength="400" spellcheck="false">An Excel workbook of all branch revenue would be wonderful.</textarea>
+<div class="line"><small id="message" role="status"></small><button type="submit" id="run">Analyze locally →</button></div></form>
+<div id="preview" hidden class="case" aria-live="polite"></div>
+</section>
+<footer><a id="json">View evaluation JSON</a><span>Qwen2.5 · 1.5B · Local CPU · Synthetic data</span></footer>
+</div></main>
+<script>
+const saved = null;
+const el=id=>document.getElementById(id);
+const add=(parent,tag,text,cls="")=>{const x=document.createElement(tag);x.textContent=text;x.className=cls;parent.append(x);return x};
+const root=saved?"http://127.0.0.1:8012":"";
+const route="/api/evaluations/reasoning";
+el("json").href=root+route;el("home").href=root+"/";el("hybrid").href=root+"/hybrid";
+const pct=n=>n==null?"—":(100*n).toFixed(1)+"%";
+const sets=[...document.querySelectorAll("[data-set]")],rules=[...document.querySelectorAll("[data-rule]")];
+let data,group="original",policy="cautious",selected="B14",latest=null;
+const labels={include:"Include",review:"Review",exclude:"Exclude",skip:"Skip"};
+const hints={
+ original:"The original 12 reviews came from Lesson 5’s evaluation. Compare B14 with B07, then switch policies. These examples informed the cautious checks.",
+ challenge:"These additional cases were examined before the cautious checks were frozen. Open N12 to see a request lost behind positive feedback.",
+ audit:"The final 24 cases were written after both policies were frozen. Open A02 to see an import mistaken for an export. All three sets were written and labeled by one author."
+};
+function detail(box,c,live=false){
+ box.replaceChildren();
+ const final=c[policy];
+ add(box,"div",live?"Live practice · "+(c.attempted?"Model attempted":"Model bypassed"):c.id+" · Saved example","label");
+ add(box,"blockquote","“"+c.text+"”");
+ const grid=add(box,"div","","steps");
+ const a=add(grid,"article",""),b=add(grid,"article",""),d=add(grid,"article","",final.grade||"");
+ add(a,"div","1 · Lesson 5","label");add(a,"b",labels[c.before||"review"]+" · "+c.score.toFixed(3));
+ add(a,"p",c.baseline);
+ add(b,"div","2 · Structured answer","label");
+ if(c.answer)add(b,"pre",JSON.stringify(c.answer,null,2));
+ else add(b,"p",c.attempted?"No validated answer.":"No model call needed.");
+ add(d,"div","3 · "+(policy==="standard"?"Standard":"Cautious")+" check","label");
+ add(d,"b",labels[final.decision]+(final.grade&&final.grade!=="Pending"?" · "+final.grade:""));
+ add(d,"p",final.reason);
+ if(c.attempted!==false)add(d,"small",(c.elapsed_ms/1000).toFixed(2)+" s · "+(live?"Live attempt":"Recorded call"));
+}
+function render(){
+ const set=data.sets[group],s=set[policy],v=s.before;
+ sets.forEach(b=>b.setAttribute("aria-pressed",b.dataset.set===group));
+ rules.forEach(b=>b.setAttribute("aria-pressed",b.dataset.rule===policy));
+ el("remaining").textContent=v.reviews+" → "+s.after.reviews;
+ el("reduction").textContent=pct(s.released/v.reviews)+" fewer reviews";
+ el("done").textContent=s.released+" of "+v.reviews;
+ el("breakdown").textContent=s.included+" included · "+s.excluded+" excluded";
+ el("errors").textContent=s.wrong;
+ el("quality").textContent=s.correct+" of "+s.released+" decisions correct";
+ el("explain").textContent=policy==="standard"?"Standard checks the JSON, quote and intent cues. An exact quote can still support the wrong conclusion.":"Cautious adds two checks. Keep a human involved if the quote omits part of the message or another file format appears.";
+ el("cases").replaceChildren();
+ for(const c of set.cases){
+  const b=add(el("cases"),"button",c.id,c[policy].grade);
+  b.setAttribute("aria-pressed",c.id===selected);b.setAttribute("aria-label",c.id+" · "+c[policy].grade);
+  b.onclick=()=>{selected=c.id;render();[...el("cases").children].find(x=>x.textContent===selected).focus({preventScroll:true})};
+ }
+ const current=set.cases.find(c=>c.id===selected);
+ detail(el("detail"),current);
+ el("prompt").textContent=data.prompt+"\n\n"+JSON.stringify({message:current.text});
+ el("scores").replaceChildren();
+ for(const [title,m,active] of [["Lesson 5",v,false],["Qwen · Standard",set.standard.after,policy==="standard"],["Qwen · Cautious",set.cautious.after,policy==="cautious"]]){
+  const row=add(el("scores"),"tr","",active?"active":"");
+  for(const x of [title,m.reviews,m.tp+" / "+s.positives,m.fn,m.fp,pct(m.precision),pct(m.recall)])add(row,"td",x);
+ }
+ el("timing").textContent=s.calls+" calls · "+(s.total_ms/1000).toFixed(1)+" s total inference · "+(s.median_ms/1000).toFixed(2)+" s median · "+s.failed+" failed · Startup excluded";
+ el("caveat").textContent=hints[group];
+ if(latest)detail(el("preview"),latest,true);
+}
+sets.forEach(b=>b.onclick=()=>{group=b.dataset.set;selected={original:"B14",challenge:"N12",audit:"A02"}[group];render()});
+rules.forEach(b=>b.onclick=()=>{policy=b.dataset.rule;render()});
+el("sentence").oninput=()=>{latest=null;el("preview").hidden=true;el("message").textContent=""};
+el("practice").onsubmit=async event=>{
+ event.preventDefault();
+ const text=el("sentence").value.trim();
+ if(!text||saved||!data.installed)return;
+ el("run").disabled=true;el("sentence").readOnly=true;el("message").textContent="Checking the request locally…";
+ latest=null;el("preview").hidden=true;
+ try{
+  const res=await fetch("/api/signals/excel-export/reasoning/preview",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({text})});
+  if(!res.ok)throw Error();
+  const {baseline:b,result:r}=await res.json();
+  latest={...r,text,score:b.score,baseline:b.reason,standard:{decision:r.after,reason:r.reason},cautious:{decision:r.cautious,reason:r.cautious_reason}};
+  detail(el("preview"),latest,true);el("preview").hidden=false;el("message").textContent="Preview only · No customer totals changed.";
+ }catch{el("message").textContent="Preview unavailable. Check the local model setup."}
+ finally{el("run").disabled=false;el("sentence").readOnly=false}
+};
+async function load(){
+ try{
+  data=saved||await (await fetch(route,{cache:"no-store"})).json();
+  if(saved||!data.installed){
+   el("practice").hidden=true;el("mode").textContent="Saved results";
+   el("practiceInfo").textContent="Custom requests require the local MiniLM and Qwen models. All saved cases and policy comparisons work offline.";
+  }
+  render();el("loading").textContent="";el("report").hidden=false;
+ }catch{el("loading").textContent="Could not open the saved evaluation. Check that the local API is running."}
+}
+load();
+</script></body></html>

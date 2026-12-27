@@ -1,0 +1,73 @@
+{
+  "summary": {
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "target": "Download or receive a report as a native Microsoft Excel workbook (.xlsx), with separate worksheets.",
+    "startup_ms": 1563.34,
+    "api_usd": 0,
+    "threshold": 0.42,
+    "dev": {
+      "n": 16,
+      "rules": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 5,
+        "tn": 8,
+        "precision": 1.0,
+        "recall": 0.375,
+        "f1": 0.5454545454545454,
+        "accuracy": 0.6875
+      },
+      "semantic": {
+        "tp": 8,
+        "fp": 2,
+        "fn": 0,
+        "tn": 6,
+        "precision": 0.8,
+        "recall": 1.0,
+        "f1": 0.8888888888888888,
+        "accuracy": 0.875
+      },
+      "rules_ms": 0.2908,
+      "semantic_ms": 56.937
+    },
+    "held-out": {
+      "n": 24,
+      "rules": {
+        "tp": 6,
+        "fp": 1,
+        "fn": 6,
+        "tn": 11,
+        "precision": 0.8571428571428571,
+        "recall": 0.5,
+        "f1": 0.631578947368421,
+        "accuracy": 0.7083333333333334
+      },
+      "semantic": {
+        "tp": 10,
+        "fp": 9,
+        "fn": 2,
+        "tn": 3,
+        "precision": 0.5263157894736842,
+        "recall": 0.8333333333333334,
+        "f1": 0.6451612903225806,
+        "accuracy": 0.5416666666666666
+      },
+      "rules_ms": 0.2468,
+      "semantic_ms": 76.091
+    }
+  },
+  "scores": {
+    "426e59530325f97e1ace19a70c14d6e298ae0c8dac8ff372a453e0072d5389b1": 0.593557,
+    "6a9532c90cc80fb57ea5d16bded823db50e1dee40216b06363dde59e9166b85a": 0.689697,
+    "07a0e3f5f1241fb3e286182c3f0491db63aec62496a831401c04e3d14809cf63": 0.734157,
+    "3545d4f1274325769307331bdf2db88784722dc253a83d284e30ff6166876f35": -0.115531,
+    "e07104053070ef4289fda043c8db4a5ec2b51e4bc58074d4c6efd093bd2a82cc": 0.596817,
+    "0500eec6764b5b0aa296e32c16872f902f178bfef32133aed060474e24106950": 0.231828,
+    "ab3682922d315724c7d283fd8a6d4e8dcc158a689a086c6e0ac2d5bcd915966b": 0.603691,
+    "041aae72d06a3d01c9cfcfbd8ed46dfb8f71fae8dd0b49b75daeb787fcc22c3b": 0.423037,
+    "ddea37ee6ab85e435b4a2a600c768bb33f26672e5e8db7fc34e2ed2f670baa74": 0.108531,
+    "960d9648d92125494573e3f7a248f2fe0562647b5f8365d78dd045c777f819ed": 0.53494,
+    "341cb8e296310f1aaf2cbece414016f0018dd66ee3f0ee2575d97484fab09de1": 0.538413
+  }
+}

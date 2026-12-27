@@ -1,0 +1,11 @@
+* text=auto eol=lf
+*.png binary
+*.json -text
+*.jsonl -text
+*.csv -text
+docs/dashboard/index.html linguist-generated=true
+docs/demo/index.html linguist-generated=true
+productsignal/*_replay.json linguist-generated=true
+productsignal/*_scores.json linguist-generated=true
+productsignal/quality_report.json linguist-generated=true
+productsignal/scorecard.json linguist-generated=true

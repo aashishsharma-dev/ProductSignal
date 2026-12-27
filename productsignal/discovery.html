@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ProductSignal · Signal discovery</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f7f8f3;color:#153f35;font:15px/1.5 -apple-system,BlinkMacSystemFont,Arial,sans-serif}
+main{max-width:1110px;padding:0 30px 55px;margin:auto}
+header,.line,nav,.tabs,.brand,.markers,.tags{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,.line{justify-content:space-between}
+header{border-bottom:1px solid #cfdad1;padding:19px 0}
+.brand{font-weight:750;letter-spacing:-.7px;font-size:21px}
+.logo{display:flex;gap:3px;align-items:end}.logo i{width:5px;height:10px;background:#08725d}.logo i+i{height:16px}.logo i+i+i{height:22px;background:#c4662d}
+a{color:#07614c;text-underline-offset:3px}
+nav,small,.muted,footer{font-size:13px;color:#4b685e}
+h1,h2,p{margin:0}h1{font:normal clamp(34px,4.6vw,49px)/1.1 Georgia,serif;letter-spacing:-1.4px;margin:6px 0 9px}
+h2{font-size:21px;letter-spacing:-.45px;margin:22px 0 4px}p{color:#385b50}
+.eyebrow{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1.45px;color:#156651;margin-top:23px}
+.controls{margin:20px 0 16px}.tabs{border-radius:10px;padding:4px;gap:3px;background:#e1ebe3}
+button{font:600 14px/1.35 -apple-system,BlinkMacSystemFont,Arial,sans-serif;color:inherit;cursor:pointer;padding:9px 14px;border:none;background:none;border-radius:7px}
+button:hover{box-shadow:inset 0 0 0 1px #176750}button:focus-visible,summary:focus-visible{outline:3px solid #c56a24;outline-offset:2px}
+button[aria-pressed=true]{background:#155849;color:white}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);background:#123f36;color:white;border-radius:14px;padding:19px 0}
+.metrics div{padding:0 22px;border-left:1px solid #43685d;color:#dcebe4;font-size:14px}.metrics div:first-child{border:none}
+.metrics b{display:block;font:34px/1.12 Georgia,serif;color:white}.metrics div:last-child b{color:#ffc08d}
+summary{cursor:pointer;font-weight:600}summary:hover{color:#077858}
+details.compare{padding:13px 0;border-bottom:1px solid #cddad0}.compare p{margin:6px 0}
+.group{background:white;border:1px solid #cbdbd1;border-radius:12px;margin-top:12px}
+.group>summary{list-style:none;display:grid;grid-template-columns:1fr 165px;gap:20px;align-items:center;padding:17px 21px}
+.group>summary::-webkit-details-marker{display:none}
+.tags{gap:8px;font-size:12px;color:#527065;font-weight:500}
+.pill{color:#176447;background:#e1f2e6;padding:3px 9px;border-radius:5px;font-weight:650}
+.neutral{color:#3d596c;background:#e8f0f6}.warn{color:#894320;background:#fcebdc}
+.quote{display:block;font:20px/1.35 Georgia,serif;letter-spacing:-.2px;margin:8px 0}
+.markers{gap:7px;font-size:13px;font-weight:500;align-items:center}
+.markers i{display:inline-block;width:12px;height:12px;border-radius:50%;background:#26836b}
+.markers i.repeat{background:white;border:2px solid #26836b}
+.finance{font-weight:400;text-align:right;display:block}.finance b{font:25px Georgia,serif;display:block}
+.finance small,.finance strong{display:block}.finance strong{margin-top:9px;font-size:13px;color:#08654e}
+.finance strong:after{content:'View evidence  ＋'}.group[open] .finance strong:after{content:'Hide evidence  −'}
+.body{border-top:1px solid #d3e3d8;background:#fcfdf9;padding:15px 20px;border-radius:0 0 12px 12px}
+.row{padding:12px 0;border-bottom:1px solid #dee8df;overflow-wrap:anywhere}.row p{margin:4px 0}
+.row small{display:block}.row .warn{padding:4px 8px;width:fit-content}
+code{font:13px Menlo,monospace;color:#94471e}
+.pairs{margin-top:12px;font-size:13px}.pairs div{display:flex;align-items:center;gap:12px;margin-top:6px;flex-wrap:wrap}
+meter{width:130px;accent-color:#197259}
+footer{border-top:1px solid #cddad0;margin-top:25px;padding-top:12px}
+[hidden]{display:none!important}
+@media(max-width:700px){main{padding:0 16px 40px}.metrics{grid-template-columns:1fr 1fr;gap:14px 0}.metrics div:nth-child(odd){border:none}.metrics div{padding:0 13px}.group>summary{grid-template-columns:1fr;gap:10px;padding:15px}.finance{text-align:left;display:flex;gap:7px;align-items:center;flex-wrap:wrap}.finance b{font-size:20px}.finance strong{margin:0 0 0 auto}.body{padding:12px}.quote{font-size:18px}.markers{gap:5px}.tabs button{padding:9px 11px}}
+</style>
+</head><body><main>
+<header><div class="brand"><span class="logo"><i></i><i></i><i></i></span>ProductSignal</div>
+<nav><a href="/weekly">Weekly signal</a><a href="/vectors">← Lesson 7 · Stored search</a><a href="/feedback">Lesson 9 · Feedback</a><small id="mode"></small></nav></header>
+<div class="eyebrow">Lesson 8 &nbsp; / &nbsp; Meridian Systems &nbsp; / &nbsp; 15 Jan 2027</div>
+<h1>What keeps coming up?</h1>
+<p>Find recurring requests without choosing a topic first. Each group needs at least three distinct customer accounts.</p>
+<div class="line controls">
+<div class="tabs" role="group" aria-label="Request set"><button data-set="false">Original week</button><button data-set="true">Expanded demo</button></div>
+<div class="line"><b>Minimum similarity</b><div class="tabs" role="group" aria-label="Similarity floor"><button data-floor="0.3">0.30</button><button data-floor="0.36">0.36</button><button data-floor="0.5">0.50</button></div></div>
+</div>
+<div id="status" role="status">Comparing requests…</div><div id="report"></div>
+<footer>Synthetic data · Read-only exploration · Associated values can overlap across groups. Never sum them or assume a cause for a lost deal.</footer>
+</main><script>
+const saved = null;
+const $=id=>document.getElementById(id);
+const put=(node,tag,text,cls)=>{
+  const el=document.createElement(tag);
+  if(text!==undefined)el.textContent=text;
+  if(cls)el.className=cls;
+  node.append(el);return el;
+};
+const money=v=>(v/100).toLocaleString('en-US',{style:'currency',currency:'USD',maximumFractionDigits:2,minimumFractionDigits:0});
+const count=(n,label)=>n+' '+label+(n===1?'':'s');
+let expanded=true,floor=.36,version=0;
+if(saved)document.querySelectorAll('nav a').forEach(a=>a.hidden=true);
+function evidence(root,r,center){
+  const row=put(root,'div',undefined,'row');
+  const name=put(row,'div');
+  put(name,'code',r.record_id+'  ');
+  put(name,'b',r.account_name);
+  put(name,'small',(r.opportunity_id ? r.opportunity_id+' · '+r.stage.replace('_',' ')+' · '+money(r.amount_cents) : 'No linked opportunity')+(r.record_id===center?' · Representative request':''));
+  put(row,'p',r.body);
+  if(r.export_check)put(row,'small','Excel export check · '+r.export_check.decision+' — '+r.export_check.reason,r.export_check.decision==='include'?'':'warn');
+}
+function group(root,g,qualified){
+  const d=put(root,'details',undefined,'group'), s=put(d,'summary'), l=put(s,'span'), tags=put(l,'span',undefined,'tags');
+  const m=g.metrics, seen=new Set();
+  const warnings=g.evidence.filter(r=>r.export_check&&r.export_check.decision!=='include');
+  put(tags,'span',g.presets.length?'Preset overlap · '+g.presets.join(', '):'Outside presets','pill'+(g.presets.length?' neutral':''));
+  if(warnings.length)put(tags,'span','Check intent · '+warnings.map(r=>r.record_id).join(', '),'pill warn');
+  put(tags,'span','Weakest pair '+g.weakest.toFixed(3));
+  put(l,'span','“'+g.excerpt+'”','quote');
+  const markers=put(l,'span',undefined,'markers');
+  for(const r of g.evidence){
+    const dot=put(markers,'i',undefined,seen.has(r.account_id)?'repeat':'');
+    dot.title=r.record_id+' · '+r.account_name;seen.add(r.account_id);
+  }
+  put(markers,'span',count(m.accounts,'account')+' · '+count(m.mentions,'mention')+' · '+count(m.opportunities,'deal'));
+  const right=put(s,'span',undefined,'finance');
+  put(right,'b',money(m.open_cents));put(right,'small','Associated open pipeline');
+  if(m.lost_cents)put(right,'small',money(m.lost_cents)+' closed lost');
+  put(right,'strong');
+  const body=put(d,'div',undefined,'body');
+  put(body,'p',qualified?'Verify the customers share a need before opening discovery.':'Repeated requests here come from fewer than three accounts.');
+  if(warnings.length)put(body,'p','The export check flags a possible mismatch. Counts include the entire raw group so you can audit it.','warn');
+  for(const r of g.evidence)evidence(body,r,g.representative);
+  const links=put(body,'details',undefined,'pairs');
+  put(links,'summary','Inspect '+count(g.links.length,'pair')+' · weakest first');
+  for(const pair of g.links){
+    const line=put(links,'div');put(line,'code',pair.left+' ↔ '+pair.right);
+    const bar=put(line,'meter');bar.value=pair.score;bar.setAttribute('aria-label','Cosine similarity');
+    put(line,'span',pair.score.toFixed(4));
+  }
+}
+function render(r){
+  const root=$('report');root.replaceChildren();
+  $('mode').textContent=saved?'Offline snapshot':r.source==='pgvector'?'Live · pgvector':'Replay · SQLite';
+  const novel=r.signals.filter(g=>!g.presets.length).length;
+  const cards=put(root,'div',undefined,'metrics');
+  for(const [value,label] of [[r.requests,'Visible requests'],[r.comparisons,'Pairs compared'],[r.signals.length,'Candidate signals'],[novel,'Outside presets']]){
+    const cell=put(cards,'div');put(cell,'b',value);put(cell,'span',label);
+  }
+  const compare=put(root,'details',undefined,'compare');
+  put(compare,'summary','Compare with the three saved searches');
+  put(compare,'p','Stored search compares each request with a question. Here are the hits on these same requests at '+r.preset_cut+'.');
+  for(const [topic,ids] of Object.entries(r.preset_matches))put(compare,'div',topic+' · '+(ids.join(', ')||'No matches'));
+  put(compare,'p','Discovery compares requests with one another. Every pair in a group must score at least '+r.floor.toFixed(2)+'. “Outside presets” means no member matched any saved search. Similarity measures related wording, not confidence.');
+  put(root,'h2','Candidates for review');
+  put(root,'p','Each quote is the most representative request. A solid dot marks a distinct account and a ring marks another mention from that account.','muted');
+  for(const g of r.signals)group(root,g,true);
+  if(!r.signals.length)put(root,'p','No groups meet both thresholds.');
+  put(root,'h2','Below three accounts · '+r.below_minimum.length);
+  for(const g of r.below_minimum)group(root,g,false);
+  const alone=put(root,'details',undefined,'compare');
+  put(alone,'summary','Ungrouped requests · '+r.singletons.length);
+  for(const row of r.singletons)evidence(alone,row);
+}
+async function refresh(){
+  const token=++version;
+  document.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.set!==undefined?String(expanded)===b.dataset.set:floor===Number(b.dataset.floor))));
+  $('status').textContent='Comparing requests…';$('report').replaceChildren();
+  try{
+    let r;
+    if(saved)r=saved[expanded+'/'+floor];
+    else{
+      const res=await fetch('/api/discovery?expanded='+expanded+'&floor='+floor);
+      if(!res.ok)throw Error('Unavailable');
+      r=await res.json();
+    }
+    if(token!==version)return;
+    render(r);$('status').textContent='';
+  }catch(e){
+    if(token===version){$('report').replaceChildren();$('status').textContent='Discovery unavailable. Refresh the local vectors or start the fixture API.';}
+  }
+}
+document.querySelectorAll('button').forEach(b=>b.onclick=()=>{
+  if(b.dataset.set!==undefined)expanded=b.dataset.set==='true';else floor=Number(b.dataset.floor);
+  refresh();
+});
+refresh();
+</script></body></html>

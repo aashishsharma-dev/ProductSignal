@@ -1,0 +1,180 @@
+{
+  "development": {
+    "excerpts": 22,
+    "verified_slices": 22,
+    "rule": {
+      "correct": 21,
+      "missed": 1,
+      "inappropriate": 0,
+      "reviews": 0,
+      "errors": [
+        {
+          "span": "MSG-25/S1",
+          "predicted": "context",
+          "expected": "request"
+        }
+      ]
+    },
+    "model": {
+      "correct": 20,
+      "missed": 0,
+      "inappropriate": 1,
+      "reviews": 0,
+      "errors": [
+        {
+          "span": "OPP-850/S1",
+          "predicted": "request",
+          "expected": "blocker"
+        },
+        {
+          "span": "MSG-26/S1",
+          "predicted": "request",
+          "expected": "withdrawn"
+        }
+      ]
+    },
+    "kind": {
+      "correct": 21,
+      "missed": 0,
+      "inappropriate": 0,
+      "reviews": 0,
+      "errors": [
+        {
+          "span": "OPP-850/S1",
+          "predicted": "request",
+          "expected": "blocker"
+        }
+      ]
+    }
+  },
+  "challenge": {
+    "excerpts": 14,
+    "verified_slices": 14,
+    "rule": {
+      "correct": 11,
+      "missed": 1,
+      "inappropriate": 0,
+      "reviews": 1,
+      "errors": [
+        {
+          "span": "H1/S1",
+          "predicted": "context",
+          "expected": "praise"
+        },
+        {
+          "span": "H2/S2",
+          "predicted": "context",
+          "expected": "question"
+        },
+        {
+          "span": "H5/S1",
+          "predicted": "context",
+          "expected": "resolved"
+        }
+      ]
+    },
+    "model": {
+      "correct": 11,
+      "missed": 0,
+      "inappropriate": 1,
+      "reviews": 1,
+      "errors": [
+        {
+          "span": "H2/S1",
+          "predicted": "request",
+          "expected": "withdrawn"
+        },
+        {
+          "span": "H4/S1",
+          "predicted": "problem",
+          "expected": "blocker"
+        },
+        {
+          "span": "H5/S1",
+          "predicted": "praise",
+          "expected": "resolved"
+        }
+      ]
+    },
+    "kind": {
+      "correct": 12,
+      "missed": 0,
+      "inappropriate": 0,
+      "reviews": 1,
+      "errors": [
+        {
+          "span": "H4/S1",
+          "predicted": "problem",
+          "expected": "blocker"
+        },
+        {
+          "span": "H5/S1",
+          "predicted": "praise",
+          "expected": "resolved"
+        }
+      ]
+    }
+  },
+  "grouping": {
+    "expected": 19,
+    "whole": {
+      "correct": 6,
+      "false": 4,
+      "missed": 13,
+      "precision": 0.6,
+      "recall": 0.316,
+      "incorrect_pairs": [
+        [
+          "CASE-26",
+          "IDEA-26"
+        ],
+        [
+          "IDEA-26",
+          "MSG-26"
+        ],
+        [
+          "IDEA-26",
+          "QBR-26"
+        ],
+        [
+          "MSG-26",
+          "QBR-26"
+        ]
+      ]
+    },
+    "rule": {
+      "correct": 10,
+      "false": 2,
+      "missed": 9,
+      "precision": 0.833,
+      "recall": 0.526,
+      "incorrect_pairs": [
+        [
+          "CASE-26",
+          "IDEA-26"
+        ],
+        [
+          "IDEA-26",
+          "QBR-26"
+        ]
+      ]
+    },
+    "guarded": {
+      "correct": 14,
+      "false": 2,
+      "missed": 5,
+      "precision": 0.875,
+      "recall": 0.737,
+      "incorrect_pairs": [
+        [
+          "CASE-26",
+          "IDEA-26"
+        ],
+        [
+          "IDEA-26",
+          "QBR-26"
+        ]
+      ]
+    }
+  }
+}

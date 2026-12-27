@@ -1,0 +1,251 @@
+Id,AccountId,CreatedDate,LastModifiedDate,Stage,Amount,CurrencyIsoCode,Description
+OP-0001,001-X-0001,2026-12-03T10:00:00Z,2026-12-03T10:00:00Z,open,850000.00,USD,Expansion · Microsoft 365 consolidation. Cross-tenant enterprise search is required before expanding to the acquired division.
+OP-0002,001-X-0002,2026-11-02T11:00:00Z,2026-11-02T11:00:00Z,open,500000.00,USD,Expansion · Monthly reporting. The finance workflow needs a native Excel export.
+OP-0003,001-X-0003,2027-01-01T12:00:00Z,2027-01-01T12:00:00Z,open,20000.00,USD,Expansion · Identity rollout. Users reported a redirect loop after signing in.
+OP-0004,001-X-0004,2026-12-01T13:00:00Z,2026-12-01T13:00:00Z,open,405000.00,USD,Expansion · Report subscriptions. A reporting lead asked about recurring PDF delivery.
+OP-0005,001-X-0005,2026-10-30T14:00:00Z,2026-10-30T14:00:00Z,open,165000.00,USD,Expansion · Pilot follow-up. The buyer did not give a reason for the pause.
+OP-0006,001-X-0006,2026-12-30T15:00:00Z,2026-12-30T15:00:00Z,open,475000.00,USD,Expansion · Access review. Administrators are checking which files each user can search.
+OP-0007,001-X-0007,2026-11-27T16:00:00Z,2026-11-27T16:00:00Z,open,150000.00,USD,Expansion · Microsoft 365 consolidation. Search stops at the original tenant boundary.
+OP-0008,001-X-0008,2026-10-29T09:00:00Z,2026-10-29T09:00:00Z,open,775000.00,USD,Expansion · Monthly reporting. The finance workflow needs a native Excel export.
+OP-0009,001-X-0009,2026-12-28T10:00:00Z,2026-12-28T10:00:00Z,open,295000.00,USD,Expansion · Inventory onboarding. The onboarding team imports a supplier spreadsheet.
+OP-0010,001-X-0010,2026-11-27T11:00:00Z,2026-11-27T11:00:00Z,open,90000.00,USD,Expansion · Field access. Remote teams need access to saved procedures without coverage.
+OP-0011,001-X-0011,2026-10-27T12:00:00Z,2026-10-27T12:00:00Z,open,865000.00,USD,Expansion · Microsoft 365 consolidation. Search stops at the original tenant boundary.
+OP-0012,001-X-0012,2026-12-25T13:00:00Z,2026-12-25T13:00:00Z,open,30000.00,USD,Expansion · Microsoft 365 consolidation. Search stops at the original tenant boundary.
+OP-0013,001-X-0013,2026-11-25T14:00:00Z,2026-11-25T14:00:00Z,open,25000.00,USD,Expansion · Monthly reporting. The finance workflow needs a native Excel export.
+OP-0014,001-X-0014,2026-10-23T15:00:00Z,2026-10-23T15:00:00Z,open,610000.00,USD,Expansion · Seat expansion. The per-seat model makes occasional access hard to justify.
+OP-0015,001-X-0015,2026-12-24T16:00:00Z,2026-12-24T16:00:00Z,open,85000.00,USD,Expansion · Search performance. Search results are slow at the start of a shift.
+OP-0016,001-X-0016,2026-11-23T09:00:00Z,2026-11-23T09:00:00Z,open,25000.00,USD,Expansion · Inventory onboarding. The onboarding team imports a supplier spreadsheet.
+OP-0017,001-X-0017,2026-10-23T10:00:00Z,2026-10-23T10:00:00Z,open,110000.00,USD,Expansion · Seat expansion. The per-seat model makes occasional access hard to justify.
+OP-0018,001-X-0018,2026-12-22T11:00:00Z,2026-12-22T11:00:00Z,open,530000.00,USD,Expansion · Field access. Remote teams need access to saved procedures without coverage.
+OP-0019,001-X-0019,2026-11-20T12:00:00Z,2026-11-20T12:00:00Z,open,15000.00,USD,Expansion · Field access. Remote teams need access to saved procedures without coverage.
+OP-0020,001-X-0020,2026-10-21T13:00:00Z,2026-10-21T13:00:00Z,open,65000.00,USD,Expansion · Search performance. Search results are slow at the start of a shift.
+OP-0021,001-X-0021,2026-12-18T14:00:00Z,2026-12-18T14:00:00Z,open,85000.00,USD,Expansion · Seat expansion. The per-seat model makes occasional access hard to justify.
+OP-0022,001-X-0022,2026-11-19T15:00:00Z,2026-11-19T15:00:00Z,open,210000.00,USD,Expansion · Workspace adoption. Team leads need a repeatable onboarding guide.
+OP-0023,001-X-0023,2026-10-19T16:00:00Z,2026-10-19T16:00:00Z,open,20000.00,USD,Expansion · Field access. Remote teams need access to saved procedures without coverage.
+OP-0024,001-X-0024,2026-12-18T09:00:00Z,2026-12-18T09:00:00Z,open,20000.00,USD,Expansion · Search performance. Search results are slow at the start of a shift.
+OP-0025,001-X-0025,2026-11-17T10:00:00Z,2026-11-17T10:00:00Z,open,175000.00,USD,Expansion · Data governance. The risk team wants written guidance on search log retention.
+OP-0026,001-X-0026,2026-10-16T11:00:00Z,2026-10-16T11:00:00Z,open,1215000.00,USD,Expansion · Inventory onboarding. The onboarding team imports a supplier spreadsheet.
+OP-0027,001-X-0027,2026-12-16T12:00:00Z,2026-12-16T12:00:00Z,open,40000.00,USD,Expansion · Search performance. Search results are slow at the start of a shift.
+OP-0028,001-X-0028,2026-11-13T13:00:00Z,2026-11-13T13:00:00Z,open,35000.00,USD,Expansion · Monthly reporting. The finance workflow needs a native Excel export.
+OP-0029,001-X-0029,2026-10-15T14:00:00Z,2026-10-15T14:00:00Z,open,20000.00,USD,Expansion · Seat expansion. The per-seat model makes occasional access hard to justify.
+OP-0030,001-X-0030,2026-12-14T15:00:00Z,2026-12-14T15:00:00Z,open,115000.00,USD,Expansion · Monthly reporting. The finance workflow needs a native Excel export.
+OP-0031,001-X-0031,2026-11-13T16:00:00Z,2026-11-13T16:00:00Z,open,280000.00,USD,Expansion · Field access. Remote teams need access to saved procedures without coverage.
+OP-0032,001-X-0032,2026-10-13T09:00:00Z,2026-10-13T09:00:00Z,open,160000.00,USD,Expansion · Data governance. The risk team wants written guidance on search log retention.
+OP-0033,001-X-0033,2026-12-11T10:00:00Z,2026-12-11T10:00:00Z,open,15000.00,USD,Expansion · Data governance. The risk team wants written guidance on search log retention.
+OP-0034,001-X-0034,2026-11-11T11:00:00Z,2026-11-11T11:00:00Z,open,55000.00,USD,Expansion · Field access. Remote teams need access to saved procedures without coverage.
+OP-0035,001-X-0035,2026-10-09T12:00:00Z,2026-10-09T12:00:00Z,open,1015000.00,USD,Expansion · Search performance. Search results are slow at the start of a shift.
+OP-0036,001-X-0036,2026-12-10T13:00:00Z,2026-12-10T13:00:00Z,open,90000.00,USD,Expansion · Seat expansion. The per-seat model makes occasional access hard to justify.
+OP-0037,001-X-0037,2026-11-09T14:00:00Z,2026-11-09T14:00:00Z,open,45000.00,USD,Expansion · Field access. Remote teams need access to saved procedures without coverage.
+OP-0038,001-X-0038,2026-10-09T15:00:00Z,2026-10-09T15:00:00Z,open,260000.00,USD,Expansion · Search performance. Search results are slow at the start of a shift.
+OP-0039,001-X-0039,2026-12-08T16:00:00Z,2026-12-08T16:00:00Z,open,15000.00,USD,Expansion · Monthly reporting. The finance workflow needs a native Excel export.
+OP-0040,001-X-0040,2026-11-06T09:00:00Z,2026-11-06T09:00:00Z,open,60000.00,USD,Expansion · Data governance. The risk team wants written guidance on search log retention.
+OP-0041,001-X-0041,2026-10-07T10:00:00Z,2026-10-07T10:00:00Z,open,380000.00,USD,Expansion · Microsoft 365 consolidation. Search stops at the original tenant boundary.
+OP-0042,001-X-0042,2026-12-04T11:00:00Z,2026-12-04T11:00:00Z,open,40000.00,USD,Expansion · Inventory onboarding. The onboarding team imports a supplier spreadsheet.
+OP-0043,001-X-0043,2026-11-05T12:00:00Z,2026-11-05T12:00:00Z,open,245000.00,USD,Expansion · Workspace adoption. Team leads need a repeatable onboarding guide.
+OP-0044,001-X-0044,2026-10-05T13:00:00Z,2026-10-05T13:00:00Z,open,60000.00,USD,Expansion · Field access. Remote teams need access to saved procedures without coverage.
+OP-0045,001-X-0045,2026-12-04T14:00:00Z,2026-12-04T14:00:00Z,open,25000.00,USD,Expansion · Field access. Remote teams need access to saved procedures without coverage.
+OP-0046,001-X-0046,2026-11-03T15:00:00Z,2026-11-03T15:00:00Z,open,65000.00,USD,Expansion · Monthly reporting. The finance workflow needs a native Excel export.
+OP-0047,001-X-0047,2027-01-01T16:00:00Z,2027-01-01T16:00:00Z,open,2680000.00,USD,Expansion · Inventory onboarding. The onboarding team imports a supplier spreadsheet.
+OP-0048,001-X-0048,2026-12-02T09:00:00Z,2026-12-02T09:00:00Z,open,2180000.00,USD,Expansion · Data governance. The risk team wants written guidance on search log retention.
+OP-0049,001-X-0049,2026-10-30T10:00:00Z,2026-10-30T10:00:00Z,open,80000.00,USD,Expansion · Inventory onboarding. The onboarding team imports a supplier spreadsheet.
+OP-0050,001-X-0050,2026-12-31T11:00:00Z,2026-12-31T11:00:00Z,open,70000.00,USD,Expansion · Data governance. The risk team wants written guidance on search log retention.
+OP-0051,001-X-0051,2026-11-30T12:00:00Z,2026-11-30T12:00:00Z,open,1200000.00,USD,Expansion · Seat expansion. The per-seat model makes occasional access hard to justify.
+OP-0052,001-X-0052,2026-10-30T13:00:00Z,2026-10-30T13:00:00Z,open,715000.00,USD,Expansion · Inventory onboarding. The onboarding team imports a supplier spreadsheet.
+OP-0053,001-X-0053,2026-12-29T14:00:00Z,2026-12-29T14:00:00Z,open,415000.00,USD,Expansion · Search performance. Search results are slow at the start of a shift.
+OP-0054,001-X-0054,2026-11-27T15:00:00Z,2026-11-27T15:00:00Z,open,650000.00,USD,Expansion · Field access. Remote teams need access to saved procedures without coverage.
+OP-0055,001-X-0055,2026-10-28T16:00:00Z,2026-10-28T16:00:00Z,open,55000.00,USD,Expansion · Workspace adoption. Team leads need a repeatable onboarding guide.
+OP-0056,001-X-0056,2026-12-25T09:00:00Z,2026-12-25T09:00:00Z,open,120000.00,USD,Expansion · Data governance. The risk team wants written guidance on search log retention.
+OP-0057,001-X-0057,2026-11-26T10:00:00Z,2026-11-26T10:00:00Z,open,25000.00,USD,Expansion · Seat expansion. The per-seat model makes occasional access hard to justify.
+OP-0058,001-X-0058,2026-10-26T11:00:00Z,2026-10-26T11:00:00Z,open,1715000.00,USD,Expansion · Access review. Administrators are checking which files each user can search.
+OP-0059,001-X-0059,2026-12-25T12:00:00Z,2026-12-25T12:00:00Z,open,20000.00,USD,Expansion · Field access. Remote teams need access to saved procedures without coverage.
+OP-0060,001-X-0060,2026-11-24T13:00:00Z,2026-11-24T13:00:00Z,open,165000.00,USD,Expansion · Inventory onboarding. The onboarding team imports a supplier spreadsheet.
+OP-0061,001-X-0061,2026-10-23T14:00:00Z,2026-10-23T14:00:00Z,open,145000.00,USD,Expansion · Monthly reporting. The finance workflow needs a native Excel export.
+OP-0062,001-X-0062,2026-12-23T15:00:00Z,2026-12-23T15:00:00Z,open,15000.00,USD,Expansion · Search performance. Search results are slow at the start of a shift.
+OP-0063,001-X-0063,2026-11-20T16:00:00Z,2026-11-20T16:00:00Z,open,45000.00,USD,Expansion · Data governance. The risk team wants written guidance on search log retention.
+OP-0064,001-X-0064,2026-10-22T09:00:00Z,2026-10-22T09:00:00Z,open,30000.00,USD,Expansion · Access review. Administrators are checking which files each user can search.
+OP-0065,001-X-0065,2026-12-21T10:00:00Z,2026-12-21T10:00:00Z,open,40000.00,USD,Expansion · Access review. Administrators are checking which files each user can search.
+OP-0066,001-X-0066,2026-11-20T11:00:00Z,2026-11-20T11:00:00Z,open,55000.00,USD,Expansion · Field access. Remote teams need access to saved procedures without coverage.
+OP-0067,001-X-0067,2026-10-20T12:00:00Z,2026-10-20T12:00:00Z,open,30000.00,USD,Expansion · Field access. Remote teams need access to saved procedures without coverage.
+OP-0068,001-X-0068,2026-12-18T13:00:00Z,2026-12-18T13:00:00Z,open,125000.00,USD,Expansion · Monthly reporting. The finance workflow needs a native Excel export.
+OP-0069,001-X-0069,2026-11-18T14:00:00Z,2026-11-18T14:00:00Z,open,25000.00,USD,Expansion · Search performance. Search results are slow at the start of a shift.
+OP-0070,001-X-0070,2026-10-16T15:00:00Z,2026-10-16T15:00:00Z,open,535000.00,USD,Expansion · Search performance. Search results are slow at the start of a shift.
+OP-0071,001-X-0071,2026-12-17T16:00:00Z,2026-12-17T16:00:00Z,open,40000.00,USD,Expansion · Monthly reporting. The finance workflow needs a native Excel export.
+OP-0072,001-X-0072,2026-11-16T09:00:00Z,2026-11-16T09:00:00Z,open,120000.00,USD,Expansion · Data governance. The risk team wants written guidance on search log retention.
+OP-0073,001-X-0073,2026-10-16T10:00:00Z,2026-10-16T10:00:00Z,open,85000.00,USD,Expansion · Field access. Remote teams need access to saved procedures without coverage.
+OP-0074,001-X-0074,2026-12-15T11:00:00Z,2026-12-15T11:00:00Z,open,140000.00,USD,Expansion · Access review. Administrators are checking which files each user can search.
+OP-0075,001-X-0075,2026-11-13T12:00:00Z,2026-11-13T12:00:00Z,open,60000.00,USD,Expansion · Field access. Remote teams need access to saved procedures without coverage.
+OP-0076,001-X-0076,2026-10-14T13:00:00Z,2026-10-14T13:00:00Z,open,15000.00,USD,Expansion · Access review. Administrators are checking which files each user can search.
+OP-0077,001-X-0077,2026-12-11T14:00:00Z,2026-12-11T14:00:00Z,open,2120000.00,USD,Expansion · Monthly reporting. The finance workflow needs a native Excel export.
+OP-0078,001-X-0078,2026-11-12T15:00:00Z,2026-11-12T15:00:00Z,open,1200000.00,USD,Expansion · Access review. Administrators are checking which files each user can search.
+OP-0079,001-X-0079,2026-10-12T16:00:00Z,2026-10-12T16:00:00Z,open,155000.00,USD,Expansion · Search performance. Search results are slow at the start of a shift.
+OP-0080,001-X-0080,2026-12-11T09:00:00Z,2026-12-11T09:00:00Z,open,15000.00,USD,Expansion · Access review. Administrators are checking which files each user can search.
+OP-0081,001-X-0081,2026-11-10T10:00:00Z,2026-11-10T10:00:00Z,open,255000.00,USD,Expansion · Access review. Administrators are checking which files each user can search.
+OP-0082,001-X-0082,2026-10-09T11:00:00Z,2026-10-09T11:00:00Z,open,75000.00,USD,Expansion · Microsoft 365 consolidation. Search stops at the original tenant boundary.
+OP-0083,001-X-0083,2026-12-09T12:00:00Z,2026-12-09T12:00:00Z,open,320000.00,USD,Expansion · Microsoft 365 consolidation. Search stops at the original tenant boundary.
+OP-0084,001-X-0084,2026-11-06T13:00:00Z,2026-11-06T13:00:00Z,open,265000.00,USD,Expansion · Workspace adoption. Team leads need a repeatable onboarding guide.
+OP-0085,001-X-0085,2026-10-08T14:00:00Z,2026-10-08T14:00:00Z,open,450000.00,USD,Expansion · Workspace adoption. Team leads need a repeatable onboarding guide.
+OP-0086,001-X-0086,2026-12-07T15:00:00Z,2026-12-07T15:00:00Z,open,45000.00,USD,Expansion · Data governance. The risk team wants written guidance on search log retention.
+OP-0087,001-X-0087,2026-11-06T16:00:00Z,2026-11-06T16:00:00Z,open,50000.00,USD,Expansion · Field access. Remote teams need access to saved procedures without coverage.
+OP-0088,001-X-0088,2026-10-06T09:00:00Z,2026-10-06T09:00:00Z,open,85000.00,USD,Expansion · Microsoft 365 consolidation. Search stops at the original tenant boundary.
+OP-0089,001-X-0089,2026-12-04T10:00:00Z,2026-12-04T10:00:00Z,open,80000.00,USD,Expansion · Field access. Remote teams need access to saved procedures without coverage.
+OP-0090,001-X-0090,2026-11-04T11:00:00Z,2026-11-04T11:00:00Z,open,1170000.00,USD,Expansion · Data governance. The risk team wants written guidance on search log retention.
+OP-0091,001-X-0091,2027-01-01T12:00:00Z,2027-01-01T12:00:00Z,open,505000.00,USD,Expansion · Inventory onboarding. The onboarding team imports a supplier spreadsheet.
+OP-0092,001-X-0092,2026-12-03T13:00:00Z,2026-12-03T13:00:00Z,open,20000.00,USD,Expansion · Field access. Remote teams need access to saved procedures without coverage.
+OP-0093,001-X-0093,2026-11-02T14:00:00Z,2026-11-02T14:00:00Z,open,35000.00,USD,Expansion · Monthly reporting. The finance workflow needs a native Excel export.
+OP-0094,001-X-0094,2027-01-01T15:00:00Z,2027-01-01T15:00:00Z,open,435000.00,USD,Expansion · Microsoft 365 consolidation. Search stops at the original tenant boundary.
+OP-0095,001-X-0095,2026-12-01T16:00:00Z,2026-12-01T16:00:00Z,open,110000.00,USD,Expansion · Search performance. Search results are slow at the start of a shift.
+OP-0096,001-X-0096,2026-10-30T09:00:00Z,2026-10-30T09:00:00Z,open,260000.00,USD,Expansion · Search performance. Search results are slow at the start of a shift.
+OP-0097,001-X-0097,2026-12-30T10:00:00Z,2026-12-30T10:00:00Z,open,750000.00,USD,Expansion · Access review. Administrators are checking which files each user can search.
+OP-0098,001-X-0098,2026-11-27T11:00:00Z,2026-11-27T11:00:00Z,open,40000.00,USD,Expansion · Search performance. Search results are slow at the start of a shift.
+OP-0099,001-X-0099,2026-10-29T12:00:00Z,2026-10-29T12:00:00Z,open,1395000.00,USD,Expansion · Access review. Administrators are checking which files each user can search.
+OP-0100,001-X-0100,2026-12-28T13:00:00Z,2026-12-28T13:00:00Z,open,195000.00,USD,Expansion · Seat expansion. The per-seat model makes occasional access hard to justify.
+OP-0101,001-X-0001,2027-03-01T08:00:00Z,2027-03-01T08:00:00Z,open,200000.00,USD,Renewal · Search performance. Search results are slow at the start of a shift.
+OP-0102,001-X-0002,2027-01-18T08:00:00Z,2027-01-18T08:00:00Z,open,27500.00,USD,Renewal · Access review. Administrators are checking which files each user can search.
+OP-0103,001-X-0003,2027-03-08T08:00:00Z,2027-03-08T08:00:00Z,open,20000.00,USD,Renewal · Seat expansion. The per-seat model makes occasional access hard to justify.
+OP-0104,001-X-0004,2027-02-01T08:00:00Z,2027-02-01T08:00:00Z,open,160000.00,USD,Renewal · Report subscriptions. A reporting lead asked about recurring PDF delivery.
+OP-0105,001-X-0005,2027-01-25T08:00:00Z,2027-01-25T08:00:00Z,open,740000.00,USD,New division · Search performance. Search results are slow at the start of a shift.
+OP-0106,001-X-0006,2027-02-08T08:00:00Z,2027-02-08T08:00:00Z,open,345000.00,USD,Renewal · Workspace adoption. Team leads need a repeatable onboarding guide.
+OP-0107,001-X-0007,2027-01-25T08:00:00Z,2027-01-25T08:00:00Z,open,77500.00,USD,Renewal · Data governance. The risk team wants written guidance on search log retention.
+OP-0108,001-X-0008,2027-03-08T08:00:00Z,2027-03-08T08:00:00Z,open,355000.00,USD,Renewal · Search performance. Search results are slow at the start of a shift.
+OP-0109,001-X-0009,2027-01-11T08:00:00Z,2027-01-11T08:00:00Z,open,82500.00,USD,New division · Report subscriptions. A reporting lead asked about recurring PDF delivery.
+OP-0110,001-X-0010,2027-01-25T08:00:00Z,2027-01-25T08:00:00Z,open,65000.00,USD,New division · Search performance. Search results are slow at the start of a shift.
+OP-0111,001-X-0011,2027-03-08T08:00:00Z,2027-03-08T08:00:00Z,open,335000.00,USD,Renewal · Report subscriptions. A reporting lead asked about recurring PDF delivery.
+OP-0112,001-X-0012,2027-01-11T08:00:00Z,2027-01-11T08:00:00Z,open,37500.00,USD,New division · Seat expansion. The per-seat model makes occasional access hard to justify.
+OP-0113,001-X-0013,2027-03-01T08:00:00Z,2027-03-01T08:00:00Z,open,20000.00,USD,Services · Workspace adoption. Team leads need a repeatable onboarding guide.
+OP-0114,001-X-0014,2027-02-01T08:00:00Z,2027-02-01T08:00:00Z,open,122500.00,USD,Services · Workspace adoption. Team leads need a repeatable onboarding guide.
+OP-0115,001-X-0015,2027-01-25T08:00:00Z,2027-01-25T08:00:00Z,open,52500.00,USD,Renewal · Access review. Administrators are checking which files each user can search.
+OP-0116,001-X-0016,2027-01-18T08:00:00Z,2027-01-18T08:00:00Z,open,10000.00,USD,New division · Data governance. The risk team wants written guidance on search log retention.
+OP-0117,001-X-0017,2027-02-15T08:00:00Z,2027-02-15T08:00:00Z,open,47500.00,USD,Services · Data governance. The risk team wants written guidance on search log retention.
+OP-0118,001-X-0018,2027-02-08T08:00:00Z,2027-02-08T08:00:00Z,open,197500.00,USD,New division · Search performance. Search results are slow at the start of a shift.
+OP-0119,001-X-0019,2027-02-01T08:00:00Z,2027-02-01T08:00:00Z,open,7500.00,USD,Renewal · Data governance. The risk team wants written guidance on search log retention.
+OP-0120,001-X-0020,2027-02-08T08:00:00Z,2027-02-08T08:00:00Z,open,32500.00,USD,Renewal · Search performance. Search results are slow at the start of a shift.
+OP-0121,001-X-0021,2027-02-15T08:00:00Z,2027-02-15T08:00:00Z,open,32500.00,USD,Renewal · Data governance. The risk team wants written guidance on search log retention.
+OP-0122,001-X-0022,2027-01-11T08:00:00Z,2027-01-11T08:00:00Z,open,52500.00,USD,Renewal · Seat expansion. The per-seat model makes occasional access hard to justify.
+OP-0123,001-X-0023,2027-01-18T08:00:00Z,2027-01-18T08:00:00Z,open,20000.00,USD,New division · Report subscriptions. A reporting lead asked about recurring PDF delivery.
+OP-0124,001-X-0024,2027-01-25T08:00:00Z,2027-01-25T08:00:00Z,open,40000.00,USD,Services · Report subscriptions. A reporting lead asked about recurring PDF delivery.
+OP-0125,001-X-0025,2027-01-18T08:00:00Z,2027-01-18T08:00:00Z,open,37500.00,USD,Renewal · Search performance. Search results are slow at the start of a shift.
+OP-0126,001-X-0026,2027-02-01T08:00:00Z,2027-02-01T08:00:00Z,open,207500.00,USD,New division · Seat expansion. The per-seat model makes occasional access hard to justify.
+OP-0127,001-X-0027,2027-02-01T08:00:00Z,2027-02-01T08:00:00Z,open,32500.00,USD,New division · Access review. Administrators are checking which files each user can search.
+OP-0128,001-X-0028,2027-01-25T08:00:00Z,2027-01-25T08:00:00Z,open,37500.00,USD,New division · Search performance. Search results are slow at the start of a shift.
+OP-0129,001-X-0029,2027-01-11T08:00:00Z,2027-01-11T08:00:00Z,open,20000.00,USD,New division · Seat expansion. The per-seat model makes occasional access hard to justify.
+OP-0130,001-X-0030,2027-02-08T08:00:00Z,2027-02-08T08:00:00Z,open,32500.00,USD,New division · Access review. Administrators are checking which files each user can search.
+OP-0131,001-X-0031,2027-03-08T08:00:00Z,2027-03-08T08:00:00Z,open,555000.00,USD,Renewal · Data governance. The risk team wants written guidance on search log retention.
+OP-0132,001-X-0032,2027-01-18T08:00:00Z,2027-01-18T08:00:00Z,open,25000.00,USD,New division · Workspace adoption. Team leads need a repeatable onboarding guide.
+OP-0133,001-X-0033,2027-03-08T08:00:00Z,2027-03-08T08:00:00Z,open,10000.00,USD,Renewal · Report subscriptions. A reporting lead asked about recurring PDF delivery.
+OP-0134,001-X-0034,2027-01-25T08:00:00Z,2027-01-25T08:00:00Z,open,12500.00,USD,New division · Seat expansion. The per-seat model makes occasional access hard to justify.
+OP-0135,001-X-0035,2027-03-08T08:00:00Z,2027-03-08T08:00:00Z,open,157500.00,USD,Renewal · Access review. Administrators are checking which files each user can search.
+OP-0136,001-X-0036,2027-01-11T08:00:00Z,2027-01-11T08:00:00Z,open,102500.00,USD,New division · Report subscriptions. A reporting lead asked about recurring PDF delivery.
+OP-0137,001-X-0037,2027-02-08T08:00:00Z,2027-02-08T08:00:00Z,open,10000.00,USD,Services · Data governance. The risk team wants written guidance on search log retention.
+OP-0138,001-X-0038,2027-03-01T08:00:00Z,2027-03-01T08:00:00Z,open,85000.00,USD,Renewal · Data governance. The risk team wants written guidance on search log retention.
+OP-0139,001-X-0039,2027-01-11T08:00:00Z,2027-01-11T08:00:00Z,open,15000.00,USD,Services · Access review. Administrators are checking which files each user can search.
+OP-0140,001-X-0040,2027-03-01T08:00:00Z,2027-03-01T08:00:00Z,open,7500.00,USD,Renewal · Data governance. The risk team wants written guidance on search log retention.
+OP-0141,001-X-0041,2027-01-18T08:00:00Z,2027-01-18T08:00:00Z,open,272500.00,USD,New division · Data governance. The risk team wants written guidance on search log retention.
+OP-0142,001-X-0042,2027-01-11T08:00:00Z,2027-01-11T08:00:00Z,open,15000.00,USD,New division · Report subscriptions. A reporting lead asked about recurring PDF delivery.
+OP-0143,001-X-0043,2027-03-08T08:00:00Z,2027-03-08T08:00:00Z,open,45000.00,USD,Renewal · Access review. Administrators are checking which files each user can search.
+OP-0144,001-X-0044,2027-02-22T08:00:00Z,2027-02-22T08:00:00Z,open,35000.00,USD,Services · Search performance. Search results are slow at the start of a shift.
+OP-0145,001-X-0045,2027-03-08T08:00:00Z,2027-03-08T08:00:00Z,open,12500.00,USD,New division · Access review. Administrators are checking which files each user can search.
+OP-0146,001-X-0046,2027-02-01T08:00:00Z,2027-02-01T08:00:00Z,open,92500.00,USD,Renewal · Seat expansion. The per-seat model makes occasional access hard to justify.
+OP-0147,001-X-0047,2027-01-25T08:00:00Z,2027-01-25T08:00:00Z,open,705000.00,USD,New division · Access review. Administrators are checking which files each user can search.
+OP-0148,001-X-0048,2027-03-08T08:00:00Z,2027-03-08T08:00:00Z,open,675000.00,USD,Renewal · Seat expansion. The per-seat model makes occasional access hard to justify.
+OP-0149,001-X-0049,2027-01-25T08:00:00Z,2027-01-25T08:00:00Z,open,25000.00,USD,Services · Workspace adoption. Team leads need a repeatable onboarding guide.
+OP-0150,001-X-0050,2027-02-15T08:00:00Z,2027-02-15T08:00:00Z,open,62500.00,USD,Renewal · Seat expansion. The per-seat model makes occasional access hard to justify.
+OP-0151,001-X-0051,2027-01-25T08:00:00Z,2027-01-25T08:00:00Z,open,632500.00,USD,Services · Search performance. Search results are slow at the start of a shift.
+OP-0152,001-X-0052,2027-03-08T08:00:00Z,2027-03-08T08:00:00Z,open,777500.00,USD,New division · Data governance. The risk team wants written guidance on search log retention.
+OP-0153,001-X-0053,2027-02-01T08:00:00Z,2027-02-01T08:00:00Z,open,675000.00,USD,Services · Search performance. Search results are slow at the start of a shift.
+OP-0154,001-X-0054,2027-02-08T08:00:00Z,2027-02-08T08:00:00Z,open,635000.00,USD,Services · Workspace adoption. Team leads need a repeatable onboarding guide.
+OP-0155,001-X-0055,2027-02-22T08:00:00Z,2027-02-22T08:00:00Z,open,12500.00,USD,Services · Report subscriptions. A reporting lead asked about recurring PDF delivery.
+OP-0156,001-X-0056,2027-02-01T08:00:00Z,2027-02-01T08:00:00Z,open,27500.00,USD,New division · Report subscriptions. A reporting lead asked about recurring PDF delivery.
+OP-0157,001-X-0057,2027-03-01T08:00:00Z,2027-03-01T08:00:00Z,open,25000.00,USD,New division · Access review. Administrators are checking which files each user can search.
+OP-0158,001-X-0058,2027-02-15T08:00:00Z,2027-02-15T08:00:00Z,open,807500.00,USD,New division · Data governance. The risk team wants written guidance on search log retention.
+OP-0159,001-X-0059,2027-03-01T08:00:00Z,2027-03-01T08:00:00Z,open,25000.00,USD,Renewal · Access review. Administrators are checking which files each user can search.
+OP-0160,001-X-0060,2027-02-08T08:00:00Z,2027-02-08T08:00:00Z,open,40000.00,USD,Services · Seat expansion. The per-seat model makes occasional access hard to justify.
+OP-0161,001-X-0061,2027-02-22T08:00:00Z,2027-02-22T08:00:00Z,open,107500.00,USD,Renewal · Seat expansion. The per-seat model makes occasional access hard to justify.
+OP-0162,001-X-0062,2027-02-22T08:00:00Z,2027-02-22T08:00:00Z,open,15000.00,USD,Renewal · Workspace adoption. Team leads need a repeatable onboarding guide.
+OP-0163,001-X-0063,2027-02-08T08:00:00Z,2027-02-08T08:00:00Z,open,22500.00,USD,Renewal · Access review. Administrators are checking which files each user can search.
+OP-0164,001-X-0064,2027-01-11T08:00:00Z,2027-01-11T08:00:00Z,open,15000.00,USD,New division · Workspace adoption. Team leads need a repeatable onboarding guide.
+OP-0165,001-X-0065,2027-01-25T08:00:00Z,2027-01-25T08:00:00Z,open,10000.00,USD,Services · Data governance. The risk team wants written guidance on search log retention.
+OP-0166,001-X-0066,2027-02-08T08:00:00Z,2027-02-08T08:00:00Z,open,12500.00,USD,Renewal · Search performance. Search results are slow at the start of a shift.
+OP-0167,001-X-0067,2027-02-15T08:00:00Z,2027-02-15T08:00:00Z,open,10000.00,USD,New division · Data governance. The risk team wants written guidance on search log retention.
+OP-0168,001-X-0068,2027-01-18T08:00:00Z,2027-01-18T08:00:00Z,open,57500.00,USD,Services · Access review. Administrators are checking which files each user can search.
+OP-0169,001-X-0069,2027-02-15T08:00:00Z,2027-02-15T08:00:00Z,open,12500.00,USD,Services · Workspace adoption. Team leads need a repeatable onboarding guide.
+OP-0170,001-X-0070,2027-02-08T08:00:00Z,2027-02-08T08:00:00Z,open,450000.00,USD,New division · Seat expansion. The per-seat model makes occasional access hard to justify.
+OP-0171,001-X-0071,2027-02-08T08:00:00Z,2027-02-08T08:00:00Z,open,7500.00,USD,Renewal · Workspace adoption. Team leads need a repeatable onboarding guide.
+OP-0172,001-X-0072,2027-03-08T08:00:00Z,2027-03-08T08:00:00Z,open,170000.00,USD,Services · Workspace adoption. Team leads need a repeatable onboarding guide.
+OP-0173,001-X-0073,2027-01-18T08:00:00Z,2027-01-18T08:00:00Z,open,55000.00,USD,Services · Access review. Administrators are checking which files each user can search.
+OP-0174,001-X-0074,2027-01-11T08:00:00Z,2027-01-11T08:00:00Z,open,57500.00,USD,Renewal · Data governance. The risk team wants written guidance on search log retention.
+OP-0175,001-X-0075,2027-01-25T08:00:00Z,2027-01-25T08:00:00Z,open,10000.00,USD,Services · Workspace adoption. Team leads need a repeatable onboarding guide.
+OP-0176,001-X-0076,2027-03-08T08:00:00Z,2027-03-08T08:00:00Z,open,25000.00,USD,New division · Access review. Administrators are checking which files each user can search.
+OP-0177,001-X-0077,2027-03-08T08:00:00Z,2027-03-08T08:00:00Z,open,830000.00,USD,Services · Report subscriptions. A reporting lead asked about recurring PDF delivery.
+OP-0178,001-X-0078,2027-02-08T08:00:00Z,2027-02-08T08:00:00Z,open,905000.00,USD,Renewal · Data governance. The risk team wants written guidance on search log retention.
+OP-0179,001-X-0079,2027-01-25T08:00:00Z,2027-01-25T08:00:00Z,open,77500.00,USD,Services · Search performance. Search results are slow at the start of a shift.
+OP-0180,001-X-0080,2027-01-11T08:00:00Z,2027-01-11T08:00:00Z,open,25000.00,USD,New division · Access review. Administrators are checking which files each user can search.
+OP-0181,001-X-0081,2027-03-01T08:00:00Z,2027-03-01T08:00:00Z,open,272500.00,USD,Services · Access review. Administrators are checking which files each user can search.
+OP-0182,001-X-0082,2027-02-01T08:00:00Z,2027-02-01T08:00:00Z,open,100000.00,USD,Services · Search performance. Search results are slow at the start of a shift.
+OP-0183,001-X-0083,2027-03-08T08:00:00Z,2027-03-08T08:00:00Z,open,320000.00,USD,Services · Search performance. Search results are slow at the start of a shift.
+OP-0184,001-X-0084,2027-02-15T08:00:00Z,2027-02-15T08:00:00Z,open,107500.00,USD,Services · Access review. Administrators are checking which files each user can search.
+OP-0185,001-X-0085,2027-01-11T08:00:00Z,2027-01-11T08:00:00Z,open,635000.00,USD,New division · Seat expansion. The per-seat model makes occasional access hard to justify.
+OP-0186,001-X-0086,2027-03-08T08:00:00Z,2027-03-08T08:00:00Z,open,30000.00,USD,Services · Data governance. The risk team wants written guidance on search log retention.
+OP-0187,001-X-0087,2027-03-01T08:00:00Z,2027-03-01T08:00:00Z,open,25000.00,USD,Renewal · Access review. Administrators are checking which files each user can search.
+OP-0188,001-X-0088,2027-02-22T08:00:00Z,2027-02-22T08:00:00Z,open,37500.00,USD,Renewal · Report subscriptions. A reporting lead asked about recurring PDF delivery.
+OP-0189,001-X-0089,2027-01-25T08:00:00Z,2027-01-25T08:00:00Z,open,27500.00,USD,Services · Report subscriptions. A reporting lead asked about recurring PDF delivery.
+OP-0190,001-X-0090,2027-03-08T08:00:00Z,2027-03-08T08:00:00Z,open,635000.00,USD,New division · Search performance. Search results are slow at the start of a shift.
+OP-0191,001-X-0091,2027-03-08T08:00:00Z,2027-03-08T08:00:00Z,open,165000.00,USD,Renewal · Seat expansion. The per-seat model makes occasional access hard to justify.
+OP-0192,001-X-0092,2027-01-11T08:00:00Z,2027-01-11T08:00:00Z,open,40000.00,USD,Renewal · Search performance. Search results are slow at the start of a shift.
+OP-0193,001-X-0093,2027-03-01T08:00:00Z,2027-03-01T08:00:00Z,open,15000.00,USD,New division · Report subscriptions. A reporting lead asked about recurring PDF delivery.
+OP-0194,001-X-0094,2027-02-08T08:00:00Z,2027-02-08T08:00:00Z,open,127500.00,USD,Services · Access review. Administrators are checking which files each user can search.
+OP-0195,001-X-0095,2027-02-01T08:00:00Z,2027-02-01T08:00:00Z,open,50000.00,USD,Renewal · Search performance. Search results are slow at the start of a shift.
+OP-0196,001-X-0096,2027-03-01T08:00:00Z,2027-03-01T08:00:00Z,open,307500.00,USD,New division · Workspace adoption. Team leads need a repeatable onboarding guide.
+OP-0197,001-X-0097,2027-03-08T08:00:00Z,2027-03-08T08:00:00Z,open,150000.00,USD,New division · Seat expansion. The per-seat model makes occasional access hard to justify.
+OP-0198,001-X-0098,2027-03-01T08:00:00Z,2027-03-01T08:00:00Z,open,22500.00,USD,New division · Access review. Administrators are checking which files each user can search.
+OP-0199,001-X-0099,2027-01-11T08:00:00Z,2027-01-11T08:00:00Z,open,350000.00,USD,Services · Data governance. The risk team wants written guidance on search log retention.
+OP-0200,001-X-0100,2027-02-01T08:00:00Z,2027-02-01T08:00:00Z,open,80000.00,USD,Renewal · Workspace adoption. Team leads need a repeatable onboarding guide.
+OP-0201,001-X-0001,2027-02-15T08:00:00Z,2027-02-15T08:00:00Z,open,220000.00,USD,Renewal · Search performance. Search results are slow at the start of a shift.
+OP-0202,001-X-0002,2027-03-08T08:00:00Z,2027-03-08T08:00:00Z,open,15000.00,USD,New division · Access review. Administrators are checking which files each user can search.
+OP-0203,001-X-0003,2027-01-18T08:00:00Z,2027-01-18T08:00:00Z,open,7500.00,USD,New division · Seat expansion. The per-seat model makes occasional access hard to justify.
+OP-0204,001-X-0004,2027-02-15T08:00:00Z,2027-02-15T08:00:00Z,open,97500.00,USD,Services · Report subscriptions. A reporting lead asked about recurring PDF delivery.
+OP-0205,001-X-0005,2027-03-08T08:00:00Z,2027-03-08T08:00:00Z,open,657500.00,USD,Services · Search performance. Search results are slow at the start of a shift.
+OP-0206,001-X-0006,2027-01-18T08:00:00Z,2027-01-18T08:00:00Z,open,357500.00,USD,Renewal · Workspace adoption. Team leads need a repeatable onboarding guide.
+OP-0207,001-X-0007,2027-01-18T08:00:00Z,2027-01-18T08:00:00Z,open,25000.00,USD,Services · Data governance. The risk team wants written guidance on search log retention.
+OP-0208,001-X-0008,2027-02-15T08:00:00Z,2027-02-15T08:00:00Z,open,372500.00,USD,Renewal · Search performance. Search results are slow at the start of a shift.
+OP-0209,001-X-0009,2027-03-08T08:00:00Z,2027-03-08T08:00:00Z,open,95000.00,USD,Services · Report subscriptions. A reporting lead asked about recurring PDF delivery.
+OP-0210,001-X-0010,2027-02-08T08:00:00Z,2027-02-08T08:00:00Z,open,67500.00,USD,Renewal · Search performance. Search results are slow at the start of a shift.
+OP-0211,001-X-0011,2027-02-22T08:00:00Z,2027-02-22T08:00:00Z,open,422500.00,USD,New division · Report subscriptions. A reporting lead asked about recurring PDF delivery.
+OP-0212,001-X-0012,2027-02-01T08:00:00Z,2027-02-01T08:00:00Z,open,55000.00,USD,Services · Seat expansion. The per-seat model makes occasional access hard to justify.
+OP-0213,001-X-0013,2027-01-25T08:00:00Z,2027-01-25T08:00:00Z,open,10000.00,USD,Renewal · Workspace adoption. Team leads need a repeatable onboarding guide.
+OP-0214,001-X-0014,2027-03-01T08:00:00Z,2027-03-01T08:00:00Z,open,352500.00,USD,Services · Workspace adoption. Team leads need a repeatable onboarding guide.
+OP-0215,001-X-0015,2027-01-18T08:00:00Z,2027-01-18T08:00:00Z,open,122500.00,USD,Services · Access review. Administrators are checking which files each user can search.
+OP-0216,001-X-0016,2027-02-08T08:00:00Z,2027-02-08T08:00:00Z,open,12500.00,USD,Renewal · Data governance. The risk team wants written guidance on search log retention.
+OP-0217,001-X-0017,2027-01-25T08:00:00Z,2027-01-25T08:00:00Z,open,62500.00,USD,New division · Data governance. The risk team wants written guidance on search log retention.
+OP-0218,001-X-0018,2027-02-01T08:00:00Z,2027-02-01T08:00:00Z,open,627500.00,USD,New division · Search performance. Search results are slow at the start of a shift.
+OP-0219,001-X-0019,2027-02-08T08:00:00Z,2027-02-08T08:00:00Z,open,12500.00,USD,Renewal · Data governance. The risk team wants written guidance on search log retention.
+OP-0220,001-X-0020,2027-03-01T08:00:00Z,2027-03-01T08:00:00Z,open,37500.00,USD,Services · Search performance. Search results are slow at the start of a shift.
+OP-0221,001-X-0021,2027-03-08T08:00:00Z,2027-03-08T08:00:00Z,open,22500.00,USD,New division · Data governance. The risk team wants written guidance on search log retention.
+OP-0222,001-X-0022,2027-02-22T08:00:00Z,2027-02-22T08:00:00Z,open,90000.00,USD,Services · Seat expansion. The per-seat model makes occasional access hard to justify.
+OP-0223,001-X-0023,2027-02-01T08:00:00Z,2027-02-01T08:00:00Z,open,20000.00,USD,Services · Report subscriptions. A reporting lead asked about recurring PDF delivery.
+OP-0224,001-X-0024,2027-02-22T08:00:00Z,2027-02-22T08:00:00Z,open,27500.00,USD,Services · Report subscriptions. A reporting lead asked about recurring PDF delivery.
+OP-0225,001-X-0025,2027-01-11T08:00:00Z,2027-01-11T08:00:00Z,open,105000.00,USD,New division · Search performance. Search results are slow at the start of a shift.
+OP-0226,001-X-0026,2027-02-15T08:00:00Z,2027-02-15T08:00:00Z,open,390000.00,USD,New division · Seat expansion. The per-seat model makes occasional access hard to justify.
+OP-0227,001-X-0027,2027-02-08T08:00:00Z,2027-02-08T08:00:00Z,open,77500.00,USD,Services · Access review. Administrators are checking which files each user can search.
+OP-0228,001-X-0028,2027-01-18T08:00:00Z,2027-01-18T08:00:00Z,open,17500.00,USD,Renewal · Search performance. Search results are slow at the start of a shift.
+OP-0229,001-X-0029,2027-02-01T08:00:00Z,2027-02-01T08:00:00Z,open,7500.00,USD,Renewal · Seat expansion. The per-seat model makes occasional access hard to justify.
+OP-0230,001-X-0030,2027-02-15T08:00:00Z,2027-02-15T08:00:00Z,open,55000.00,USD,Renewal · Access review. Administrators are checking which files each user can search.
+OP-0231,001-X-0031,2027-02-22T08:00:00Z,2027-02-22T08:00:00Z,open,660000.00,USD,Renewal · Data governance. The risk team wants written guidance on search log retention.
+OP-0232,001-X-0032,2027-01-18T08:00:00Z,2027-01-18T08:00:00Z,open,122500.00,USD,Services · Workspace adoption. Team leads need a repeatable onboarding guide.
+OP-0233,001-X-0033,2027-01-18T08:00:00Z,2027-01-18T08:00:00Z,open,7500.00,USD,New division · Report subscriptions. A reporting lead asked about recurring PDF delivery.
+OP-0234,001-X-0034,2027-01-11T08:00:00Z,2027-01-11T08:00:00Z,open,25000.00,USD,Services · Seat expansion. The per-seat model makes occasional access hard to justify.
+OP-0235,001-X-0035,2027-02-22T08:00:00Z,2027-02-22T08:00:00Z,open,682500.00,USD,New division · Access review. Administrators are checking which files each user can search.
+OP-0236,001-X-0036,2027-02-22T08:00:00Z,2027-02-22T08:00:00Z,open,132500.00,USD,New division · Report subscriptions. A reporting lead asked about recurring PDF delivery.
+OP-0237,001-X-0037,2027-02-22T08:00:00Z,2027-02-22T08:00:00Z,open,12500.00,USD,New division · Data governance. The risk team wants written guidance on search log retention.
+OP-0238,001-X-0038,2027-03-01T08:00:00Z,2027-03-01T08:00:00Z,open,102500.00,USD,New division · Data governance. The risk team wants written guidance on search log retention.
+OP-0239,001-X-0039,2027-02-01T08:00:00Z,2027-02-01T08:00:00Z,open,7500.00,USD,Renewal · Access review. Administrators are checking which files each user can search.
+OP-0240,001-X-0040,2027-03-08T08:00:00Z,2027-03-08T08:00:00Z,open,10000.00,USD,Services · Data governance. The risk team wants written guidance on search log retention.
+OP-0241,001-X-0041,2027-01-11T08:00:00Z,2027-01-11T08:00:00Z,open,342500.00,USD,Renewal · Data governance. The risk team wants written guidance on search log retention.
+OP-0242,001-X-0042,2027-03-01T08:00:00Z,2027-03-01T08:00:00Z,open,12500.00,USD,New division · Report subscriptions. A reporting lead asked about recurring PDF delivery.
+OP-0243,001-X-0043,2027-01-18T08:00:00Z,2027-01-18T08:00:00Z,open,25000.00,USD,New division · Access review. Administrators are checking which files each user can search.
+OP-0244,001-X-0044,2027-02-01T08:00:00Z,2027-02-01T08:00:00Z,open,12500.00,USD,New division · Search performance. Search results are slow at the start of a shift.
+OP-0245,001-X-0045,2027-01-18T08:00:00Z,2027-01-18T08:00:00Z,open,10000.00,USD,New division · Access review. Administrators are checking which files each user can search.
+OP-0246,001-X-0046,2027-02-15T08:00:00Z,2027-02-15T08:00:00Z,open,110000.00,USD,New division · Seat expansion. The per-seat model makes occasional access hard to justify.
+OP-0247,001-X-0047,2027-01-11T08:00:00Z,2027-01-11T08:00:00Z,open,1152500.00,USD,Renewal · Access review. Administrators are checking which files each user can search.
+OP-0248,001-X-0048,2027-03-01T08:00:00Z,2027-03-01T08:00:00Z,open,475000.00,USD,Services · Seat expansion. The per-seat model makes occasional access hard to justify.
+OP-0249,001-X-0049,2027-01-18T08:00:00Z,2027-01-18T08:00:00Z,open,17500.00,USD,New division · Workspace adoption. Team leads need a repeatable onboarding guide.
+OP-0250,001-X-0050,2027-01-25T08:00:00Z,2027-01-25T08:00:00Z,open,60000.00,USD,Services · Seat expansion. The per-seat model makes occasional access hard to justify.

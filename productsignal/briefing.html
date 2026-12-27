@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ProductSignal · Weekly executive briefing</title>
+<style>
+:root{--paper:#f7f8f4;--ink:#163f36;--green:#0c5746;--muted:#526962;--rule:#d6e0d8;--mint:#e4f0e8;--orange:#964b1b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{max-width:1180px;padding:0 36px 32px;margin:auto}
+a{color:var(--green);text-underline-offset:3px}a:hover{color:#954513}
+header,nav,.flex,.tabs,.toolbar,.meta,.key,.top{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+header,.top,.toolbar,.meta,.spread{justify-content:space-between}
+header{padding:18px 0;border-bottom:1px solid var(--rule)}
+.brand{font-size:21px;font-weight:730;letter-spacing:-.8px;display:flex;gap:9px;align-items:center}
+.brand span{display:flex;gap:3px;align-items:end}.brand i{width:5px;background:#067159;height:11px}.brand i+i{height:17px}.brand i+i+i{height:23px;background:#c4692c}
+nav,small,.small,footer,.key{font-size:13px;color:var(--muted)}
+nav a{text-decoration:none;font-weight:560}nav{gap:18px}
+h1,h2,h3,p,blockquote{margin:0}h1,h2,h3,.amount{font-family:Georgia,"Times New Roman",serif;font-weight:normal;line-height:1.14;letter-spacing:-.025em}
+h1{font-size:clamp(34px,4.2vw,51px);margin:5px 0 7px}h2{font-size:29px}h3{font-size:25px}
+.top{padding:26px 0 20px;align-items:flex-end}.label,.eyebrow{font-size:11px;letter-spacing:1.45px;text-transform:uppercase;font-weight:710}
+.eyebrow{color:#1c7058}.dates{color:var(--muted);font-size:14px}.tabs{gap:3px;padding:4px;border-radius:10px;background:#e5ece4}
+button,.jump{border:1px solid #bdcfc5;background:white;color:var(--ink);padding:9px 13px;font:600 13px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;cursor:pointer;border-radius:7px}
+button:hover,.jump:hover{border-color:#1a6756;background:#ecf4ed}
+button:disabled{cursor:default;opacity:.52}.primary,button.primary:hover,.tabs button[aria-pressed=true]{background:var(--green);color:white;border-color:var(--green)}
+.tabs button{background:transparent;border-color:transparent;padding:7px 13px}
+:focus-visible{outline:3px solid #cf8243;outline-offset:2px}
+.toolbar{padding:12px 0;border-top:1px solid var(--rule)}.tools{gap:7px}.busy{font-weight:590;color:#8c451c}
+#status:not(:empty){padding:12px 0;color:var(--orange)}
+.digest{display:grid;grid-template-columns:minmax(0,2.8fr) minmax(205px,1fr);background:#113f36;color:#fcfef8;border-radius:15px;overflow:hidden}
+.focus{padding:24px 28px}.digest .label{color:#a7d9c3}.digest .meta{margin-bottom:6px}
+.digest h2{font-size:27px}.summary{display:grid;grid-template-columns:31px 1fr;gap:8px;align-items:start;color:inherit;text-decoration:none;border-top:1px solid #ffffff2c;margin-top:13px;padding-top:13px}
+.summary:hover{color:#fce1b4}.summary strong{font-weight:600;font-size:16px;letter-spacing:-.13px}
+.summary span{display:block;font-size:14px;color:#c8e2d6;margin-top:3px}
+.summary .number{color:#ffc999;letter-spacing:1px;font:600 13px/1.8 ui-monospace,monospace}
+.metrics{border-left:1px solid #ffffff25;background:#0d372f;display:flex;flex-direction:column;justify-content:space-around;padding:14px 24px}
+.metric{padding:10px 0}.metric+.metric{border-top:1px solid #ffffff26}
+.amount{font-size:30px;color:#fffefa}.metrics small{color:#c2e4d4;display:block}.digest a.link{color:#d5ede1;font-size:12px}
+.info{padding:10px 0;font-size:13px;color:var(--muted)}
+summary{cursor:pointer;font-weight:600;font-size:13px;color:var(--green);text-underline-offset:3px}summary:hover{text-decoration:underline}
+.info[open],.note{background:#e7efe8;padding:13px 17px;border-radius:8px}.info p,.info ul{margin:8px 0}
+section{margin-top:25px}section h2{margin-bottom:13px}
+article{scroll-margin-top:12px;padding:22px 24px;background:white;border:1px solid var(--rule);border-radius:13px;margin-bottom:14px;overflow-wrap:anywhere}
+article:target{border-color:#44987b;box-shadow:0 0 0 2px #dcebe1}
+.pill{padding:4px 9px;font-weight:650;color:#16614c;background:var(--mint);border-radius:6px;font-size:12px}
+.warm{background:#ffebd8;color:#88461c}.muted{background:#edf1ed;color:#536760}
+.cardtitle{margin:9px 0 4px}.counts{color:var(--muted);font-size:14px;font-variant-numeric:tabular-nums}.counts b{color:var(--ink)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:17px 0}.cols p{margin:5px 0 12px}
+.cols p:last-child{margin-bottom:0}.cols .label{color:#47725f}.quote{border-left:3px solid #90b699;padding-left:14px;margin:7px 0 9px}
+blockquote{font:19px/1.35 Georgia,serif;letter-spacing:-.14px}
+.analysis{background:#f3f7f2;border-radius:9px;padding:14px 16px}.analysis .label{color:#28634e}
+code{color:#834418;font:12px ui-monospace,monospace}
+.source{display:grid;grid-template-columns:minmax(160px,1fr) 2fr;gap:15px;padding:12px 0;border-top:1px solid var(--rule);font-size:14px}
+.source small{display:block}.source b{font-size:14px}.source .pill{display:inline-block;margin-top:5px}
+.sources{border-top:1px solid var(--rule);padding-top:12px;margin-top:14px}.sources h4{margin:18px 0 7px}
+.cardfoot{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.cardfoot a{font-size:13px;font-weight:600}.sources[open] summary{margin-bottom:10px}
+.short{padding:17px 22px}.short p{margin:9px 0}.short h3{font-size:22px}
+#method{margin-top:20px}.line{max-width:810px;margin:9px 0 0;color:var(--muted)}
+footer{padding-top:14px;border-top:1px solid var(--rule);margin-top:18px}
+[hidden]{display:none!important}
+@media(max-width:810px){main{padding:0 18px 25px}.top{padding-top:18px}.toolbar,.tools{gap:8px}.cols{grid-template-columns:1fr;gap:15px}.digest{grid-template-columns:1fr}.metrics{flex-direction:row;gap:12px;padding:5px 15px;border:0;flex-wrap:wrap;justify-content:space-between}.metric+.metric{border:0}.amount{font-size:24px}.focus{padding:18px}.summary{grid-template-columns:24px 1fr}.source{grid-template-columns:1fr;gap:5px}article{padding:17px}nav{gap:12px}}
+@media(max-width:500px){.metric{flex:1 0 38%}.metrics .metric:last-child{flex-basis:100%;border-top:1px solid #ffffff35}.tabs{width:100%}.tabs button{flex:auto}.tools{gap:5px}button{padding:8px 9px}.top{padding-bottom:12px}.meta{gap:7px}.brand{font-size:19px}}
+@media print{body{background:white;color:black;font-size:11pt}main{padding:0}nav,.tabs,.toolbar,.cardfoot a,#status,#method,#money summary{display:none!important}.digest{background:white;color:black;border:1px solid #aaa}.digest *,.metrics small,.digest .label,.summary span,.summary .number{background:white;color:black}.focus{padding:12px}.summary{margin-top:4px;padding-top:4px}.metric{padding:6px}.amount{font-size:21px}article,.source,.digest{break-inside:avoid}.cols{grid-template-columns:1fr 1fr}article{padding:12px}.sources summary{font-size:10pt}.top{padding:10px 0}h1{font-size:26pt}}
+</style></head><body><main>
+<header><div class="brand"><span><i></i><i></i><i></i></span>ProductSignal</div>
+<nav><a href="/dashboard" id="overview">Dashboard</a><a href="/knowledge" id="library">Product knowledge</a><a href="/review" id="queue">Review queue ↗</a><span id="identity"></span></nav></header>
+<div class="top"><div><div class="eyebrow">Meridian Systems &nbsp; / &nbsp; Sales to product &nbsp; / &nbsp; Lesson 12</div>
+<h1>Weekly executive briefing</h1><p class="dates" id="dates"></p></div>
+<div id="weeks" class="tabs" role="group" aria-label="Review week">
+<button data-day="2027-01-26">26 Jan</button><button data-day="2027-02-02">2 Feb</button><button data-day="2027-02-09">9 Feb</button>
+</div></div>
+<div class="toolbar">
+<div class="flex"><div class="tabs" id="modes" role="group" aria-label="Briefing view"><button id="ai">AI brief</button><button id="facts">Facts only</button></div>
+<span class="small" id="run"></span></div>
+<div class="flex tools"><button id="refresh">Refresh</button><button id="print">Print / PDF</button><button id="generate" class="primary">Run local Qwen</button></div>
+</div>
+<p role="status" id="status"></p>
+<div id="report"></div>
+<details class="info" id="method"><summary>How the briefing was built</summary><div id="methodText"></div></details>
+<footer>Local demonstration · Synthetic customer feedback · Draft for PM review. No messages or CRM changes. Account counts describe the visible evidence, not market demand.</footer>
+</main><script>
+const saved = null;
+const $=id=>document.getElementById(id);
+const days=[...document.querySelectorAll('[data-day]')].map(b=>b.dataset.day);
+const param=new URLSearchParams(location.search).get('as_of');
+let day=days.includes(param)?param:days.at(-1), board=null, ai=true, busy=false;
+const fmt=(s,y=false)=>new Date(s.slice(0,10)+'T00:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:y?'numeric':undefined,timeZone:'UTC'});
+const usd=n=>(n/100).toLocaleString('en-US',{style:'currency',currency:'USD',minimumFractionDigits:n%100?2:0,maximumFractionDigits:2});
+const count=(n,noun)=>n+' '+noun+(n===1?'':'s');
+const changes={reopened:'Reopened',baseline:'First review',new:'New to review',changed:'Evidence changed',reviewed:'PM update',assigned:'Assigned',accepted:'Accepted',insufficient:'Insufficient evidence',unchanged:'No change'};
+const intent={request:'Capability request',question:'Information question',problem:'Reported problem',blocker:'Purchase condition'};
+const actions={accept:'Accepted',edit:'Next step edited',correct:'Intent corrected',exclude:'Excerpt excluded',split:'Group split',dismiss:'Dismissed',assign:'Assigned',reopen:'Returned to review',restore:'Restored'};
+function elem(p,t,v,cls){const e=document.createElement(t);if(v!==undefined)e.textContent=v;if(cls)e.className=cls;p.append(e);return e}
+function link(p,v,to,cls){const a=elem(p,'a',v,cls);a.href=to;return a}
+function label(p,v){elem(p,'div',v,'label')}
+function reviewUrl(s){return '/review?as_of='+day+(s?'&signal='+encodeURIComponent(s.id):'')}
+function badge(p,v,cls=''){elem(p,'span',v,'pill '+cls)}
+function metric(box,value,name){const b=elem(box,'div',undefined,'metric');elem(b,'div',value,'amount');elem(b,'small',name)}
+function evidence(box,items){
+ for(const r of items){
+  const row=elem(box,'div',undefined,'source'),left=elem(row,'div');
+  elem(left,'b',r.account_name);elem(left,'small',r.voice+' · '+fmt(r.updated_at));
+  elem(left,'code',r.id);const right=elem(row,'div');
+  elem(right,'p','“'+r.quote+'”');
+  elem(right,'small',intent[r.kind]+' · Characters '+r.start+'–'+r.end+(r.opportunity_id?' · '+r.opportunity_id:''));
+  if(r.new_account||r.new_fact)badge(right,r.new_account?'New to this group':'Changed evidence');
+ }
+}
+function citations(node,s){
+ const d=elem(node,'details',undefined,'sources');
+ elem(d,'summary',count(s.mentions,'source excerpt')+' · View evidence and history');
+ const items=[...s.evidence].sort((a,b)=>Number(b.new_account)-Number(a.new_account));
+ if(ai&&s.agenda_citation)elem(d,'p','Agenda source · '+s.agenda_citation,'small');
+ evidence(d,items);
+ if(s.prior){
+  const previous=elem(d,'details');elem(previous,'summary',fmt(board.prior_date)+' · '+count(s.prior.accounts,'account')+' · '+count(s.prior.mentions,'mention'));
+  evidence(previous,s.prior.evidence);
+ }
+ for(const deal of s.deals)elem(d,'p',deal.opportunity_id+' · '+deal.account_name+' · '+usd(deal.amount_cents)+' open · Salesforce updated '+fmt(deal.updated_at),'note small');
+ for(const h of s.decisions)elem(d,'p',fmt(h.week)+' · '+h.reviewer+' · Revision '+h.revision+' · '+actions[h.action],'line small');
+}
+function story(box,s,i){
+ const agenda=s.section==='agenda',draft=ai&&s.draft;
+ const article=elem(box,'article',undefined,agenda?'':'short');article.id='topic-'+i;
+ const head=elem(article,'div',undefined,'meta'),left=elem(head,'div',undefined,'key');
+ badge(left,changes[s.change],s.change==='reopened'?'warm':agenda?'':'muted');
+ if(s.mixed)badge(left,'Mixed intent','warm');
+ if(s.owner)elem(left,'b',s.owner);
+ if(!saved){
+  const links=elem(head,'div',undefined,'flex');
+  const topic=({workbooks:'export',retention:'retention',search:'search'})[s.id];
+  if(topic&&s.mentions&&(!s.mixed||topic!=='export')&&!(topic==='export'&&s.title==='Excel workbook imports'))
+   link(links,'Check product guidance ↗','/knowledge?as_of='+day+'&topic='+topic,'small');
+  link(links,'Review this signal ↗',reviewUrl(s),'small');
+ }
+ elem(article,'h3',s.title,'cardtitle');
+ const n=elem(article,'div',undefined,'counts');
+ elem(n,'b',(s.prior?s.prior.accounts+' → ':'')+count(s.accounts,'account'));
+ elem(n,'span','  ·  '+count(s.mentions,'mention')+'  ·  '+(s.deals.length?usd(s.open_cents)+' linked open pipeline  ·  '+s.deals.map(d=>d.opportunity_id).join(', '):'No linked open deal'));
+ if(agenda){
+  const cols=elem(article,'div',undefined,'cols'),facts=elem(cols,'div');
+  label(facts,board.prior_date?'What changed':'Evidence at baseline');
+  elem(facts,'p',s.readout);
+  const witness=s.evidence.find(r=>r.new_account)||s.evidence.find(r=>r.new_fact)||s.evidence[0];
+  if(witness){
+   const box=elem(facts,'div',undefined,'quote');elem(box,'blockquote','“'+witness.quote+'”');
+   elem(box,'small',witness.account_name+' · '+witness.native_id+' · '+fmt(witness.updated_at));
+  }
+  const blocker=s.evidence.find(r=>r.kind==='blocker');
+  if(blocker&&blocker!==witness)elem(facts,'p','Purchase condition · “'+blocker.quote+'” ['+blocker.native_id+']','small');
+  if(draft){
+   const box=elem(cols,'div',undefined,'analysis');
+   label(box,(s.mode==='live'?'Local Qwen':'Recorded Qwen')+' · '+draft.headline);
+   elem(box,'p',draft.question);
+   label(box,'Hypothesis to test');elem(box,'p',draft.hypothesis);
+   elem(box,'code',draft.citation);
+  }else{
+   const box=elem(cols,'div',undefined,'analysis');label(box,'Review context');
+   elem(box,'p',s.mixed?'Separate directions before treating the group as evidence of a shared request.':s.decisions.length?'Most recent action · '+actions[s.decisions[0].action]+' on '+fmt(s.decisions[0].week)+'.':'No PM decision recorded on this signal.');
+   if(ai&&!s.mixed)elem(box,'small',s.mode==='unrecorded'?'No matching saved draft. Run local Qwen to try this evidence.':s.mode==='unavailable'?'Local model unavailable.':s.mode==='rejected'?'Draft failed validation. Only checked evidence is shown.':'Evidence only.');
+  }
+ }
+ if(s.decisions.length&&agenda){
+  const h=s.decisions[0];elem(article,'p','Last PM action · '+actions[h.action]+' on '+fmt(h.week)+' by '+h.reviewer+' · Revision '+h.revision,'small');
+ }
+ if(agenda||s.section==='follow_up'||!s.mentions){
+  const row=elem(article,'div',undefined,'line');
+  elem(row,'b',s.edited&&s.mentions?'PM proposal · ':s.status==='accepted'?'Accepted next step · ':'Suggested next step · ');
+  elem(row,'span',s.recommendation);
+ }
+ citations(article,s);
+}
+function render(){
+ const out=$('report');out.replaceChildren();
+ const t=board.totals,g=board.generation;
+ const aiLines=ai&&['live','replay','partial'].includes(g.summary_mode);
+ $('ai').setAttribute('aria-pressed',String(ai));$('facts').setAttribute('aria-pressed',String(!ai));
+ $('dates').textContent='Week ending '+fmt(day,true)+(board.prior_date?'  ·  Compared with '+fmt(board.prior_date,true):'  ·  First review, no earlier comparison');
+ $('overview').href='/dashboard?as_of='+day;
+ $('library').href='/knowledge?as_of='+day;$('queue').href=reviewUrl();$('identity').textContent=saved?'Read-only example':board.reviewer+' · '+board.storage;
+ $('run').textContent=!ai?'Model wording hidden':!t.agenda?'No new agenda':!g.generated&&!aiLines?'Evidence only':(g.mode==='live'?'Live Qwen':'Recorded Qwen')+' · '+count(g.generated,'draft');
+ $('generate').disabled=!g.installed||!board.signals.some(s=>s.mode!=='rules')||busy;
+ $('generate').title=!g.installed?'Local Qwen is unavailable':!t.agenda?'No new agenda items':'Generate locally from current evidence';
+ const digest=elem(out,'div',undefined,'digest'),focus=elem(digest,'div',undefined,'focus');
+ const meta=elem(focus,'div',undefined,'meta');
+ label(meta,aiLines?'AI meeting agenda':'Meeting agenda');
+ label(meta,board.prior_date?'Since '+fmt(board.prior_date):'Initial review');
+ const agenda=board.signals.filter(s=>s.section==='agenda');
+ if(!agenda.length){
+  elem(focus,'h2',board.prior_date?'No new decisions to raise':'No signals to review').style.marginTop='22px';
+  elem(focus,'p',board.signals.length?'Check existing follow-ups and open items below. No model call is needed.':'No active items in this view.').style.marginTop='10px';
+ }
+ agenda.forEach((s,i)=>{
+  const row=link(focus,undefined,'#topic-'+board.signals.indexOf(s),'summary');
+  elem(row,'div',String(i+1).padStart(2,'0'),'number');
+  const text=elem(row,'div');
+  elem(text,'strong',s.title+(s.change==='reopened'?'  ·  Reopened':s.mixed?'  ·  Mixed intent':''));
+  elem(text,'span',s.readout+' '+(aiLines&&s.agenda_line?s.agenda_line:s.recommendation));
+  if(aiLines&&!s.agenda_line)elem(text,'span','From the review queue').style.fontSize='12px';
+ });
+ const metrics=elem(digest,'div',undefined,'metrics');
+ metric(metrics,t.agenda,'On the agenda · '+t.reopened+' reopened');
+ metric(metrics,t.accounts,'Distinct accounts · '+count(t.mentions,'mention'));
+ metric(metrics,t.deals.length?usd(t.open_cents):'—',t.deals.length?'Linked open pipeline · '+count(t.deals.length,'deal'):'No linked open deal');
+ const explain=elem(out,'details',undefined,'info');explain.id='money';
+ elem(explain,'summary','How the totals work · Shared deals count once. Pipeline reflects linked deals only.');
+ elem(explain,'p','Counts cover all topics shown, including follow-ups and unchanged items. A buyer can appear in more than one topic. Only linked open Salesforce opportunities supply amounts. A missing link leaves financial impact unknown.');
+ for(const d of t.deals){
+  const names=board.signals.filter(s=>s.deals.some(v=>v.opportunity_id===d.opportunity_id)).map(s=>s.title);
+  elem(explain,'p',d.opportunity_id+' · '+d.account_name+' · '+usd(d.amount_cents)+' · '+names.join(' / '));
+ }
+ for(const [section,title] of [['agenda','Decisions for the meeting'],['follow_up','Accepted and assigned follow-ups'],['monitor','Still open or awaiting evidence']]){
+  const signals=board.signals.filter(s=>s.section===section);if(!signals.length)continue;
+  const box=elem(out,'section');elem(box,'h2',title);signals.forEach(s=>story(box,s,board.signals.indexOf(s)));
+ }
+ const method=$('methodText');method.replaceChildren();
+ elem(method,'p','The report compares the same PM’s visible feedback and decisions at each cutoff. A timestamp refresh alone stays quiet. Reopened signals rank first, then purchase conditions and account reach. Unchanged dismissals are omitted.');
+ elem(method,'p','Python checks each excerpt, counts distinct accounts and deals, and applies PM edits. Qwen drafts meeting actions, selects supporting quotes, and writes headings and questions. The selected quote determines the suggested hypothesis. Facts only hides the editorial layer. Both views use the same saved extraction and grouping.');
+ elem(method,'p','Qwen2.5 1.5B · '+(g.mode==='live'?g.attempted+' local calls · '+(g.elapsed_ms/1000).toFixed(1)+' s · '+g.tokens+' tokens':'Saved drafts require an exact input match. No live inference on page load.')+' Agenda mode · '+g.summary_mode+'.');
+ if(ai&&['rejected','unavailable','unrecorded','partial'].includes(g.summary_mode))elem(method,'p','Where an agenda sentence is unavailable or fails validation, the PM queue supplies the next step.');
+ if(saved)elem(method,'p','This portable example replays simulated decisions in a temporary queue. It makes no requests to your database.');
+}
+function lock(value){
+ busy=value;
+ document.querySelectorAll('button').forEach(b=>b.disabled=value);
+ $('generate').textContent=value?'Please wait…':'Run local Qwen';
+}
+async function load(live=false){
+ if(busy)return;lock(true);
+ document.querySelectorAll('[data-day]').forEach(b=>b.setAttribute('aria-pressed',String(day===b.dataset.day)));
+ $('status').textContent=live?'Generating locally from the current review. This can take a minute…':'Reading the review queue…';
+ $('report').replaceChildren();$('method').hidden=true;
+ try{
+  if(saved)board=saved[day];
+  else{
+   const res=await fetch(live?'/api/briefing/generate':'/api/briefing?as_of='+day,live?
+    {method:'POST',headers:{'Content-Type':'application/json','X-ProductSignal-Briefing':'1'},body:JSON.stringify({as_of:day})}:{cache:'no-store'});
+   if(!res.ok)throw new Error(res.status===403?'This briefing is available to the product manager only.':res.status===409?'Evidence changed or needs review. Refresh and check the queue.':'Could not load the briefing. Check the local server and refresh.');
+   board=await res.json();
+  }
+  if(live)ai=true;
+  lock(false);render();$('method').hidden=false;
+  const g=board.generation;
+  $('status').textContent=live?'Local run · '+(g.elapsed_ms/1000).toFixed(1)+' s · '+count(g.attempted,'call')+' · '+g.tokens+' tokens. '+(board.signals.some(s=>['unavailable','rejected'].includes(s.mode))||['unavailable','rejected','partial'].includes(g.summary_mode)?'Some drafts were unavailable or failed validation. Review steps are shown instead.':''):'';
+ }catch(e){
+  board=null;lock(false);$('report').replaceChildren();$('dates').textContent='';
+  for(const id of ['generate','ai','facts','print'])$(id).disabled=true;
+  $('status').textContent=e.message;
+ }
+}
+if(saved){document.querySelectorAll('nav a,#generate,#refresh').forEach(e=>e.hidden=true)}
+for(const b of document.querySelectorAll('[data-day]'))b.onclick=()=>{day=b.dataset.day;load()};
+$('ai').onclick=()=>{ai=true;render()};$('facts').onclick=()=>{ai=false;render()};
+$('generate').onclick=()=>load(true);$('refresh').onclick=()=>load();$('print').onclick=()=>window.print();
+load();
+</script></body></html>

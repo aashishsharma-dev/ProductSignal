@@ -1,0 +1,10 @@
+{
+  "scope": "Keep Lesson 5 retrieval and intent at 0.42. Only its review rows receive a second pass. Count an include as true and other decisions as false for automatic metrics.",
+  "measure": "Compare reviews, correct and incorrect releases, remaining holds, positive requests in review, precision, recall, false alarms and missed requests. Timing includes warm and first inference. Server startup is separate.",
+  "baseline": "Reproduce the original 24 B examples and 12 manual cases unchanged. Any baseline drift stops the run. These examples have already been examined.",
+  "generalization": "One additional synthetic challenge set with disjoint inputs after freezing code and prompt. Same author. Labels are binary feature demand. They cannot tell whether manual review is intrinsically needed.",
+  "model": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+  "runtime": "llama.cpp b6500 macOS x64",
+  "temperature": 0,
+  "seed": 42
+}

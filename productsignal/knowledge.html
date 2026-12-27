@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ProductSignal · Product knowledge</title>
+<style>
+:root{--ink:#163e34;--green:#115a47;--muted:#516b62;--line:#d5e0d8;--mint:#e3f0e8;--paper:#f7f8f4;--warm:#924721}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{max-width:1140px;margin:auto;padding:0 34px 26px}a{color:var(--green);text-underline-offset:3px}a:hover{color:var(--warm)}
+header,.brand,nav,.row,.choices,.dates,.between,.actions,form,.ref,.trace,.sourcehead{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+header,.between,.sourcehead{justify-content:space-between}header{padding:17px 0;border-bottom:1px solid var(--line)}
+.brand{font-weight:730;letter-spacing:-.8px;font-size:21px;gap:9px}.brand span{display:flex;gap:3px;align-items:end}.brand i{height:11px;width:5px;background:#08735c}.brand i+i{height:17px}.brand i+i+i{height:23px;background:#c4662d}
+nav,.small,small,footer{font-size:13px;color:var(--muted)}nav{gap:19px}nav a{text-decoration:none;font-weight:590}
+h1,h2,h3,p,blockquote{margin:0}h1,h2,blockquote{font-family:Georgia,"Times New Roman",serif;font-weight:normal;line-height:1.16;letter-spacing:-.026em}
+h1{font-size:clamp(35px,4.6vw,49px);margin:5px 0 0}h2{font-size:23px}h3{font-size:16px}
+.label{font-weight:690;font-size:11px;letter-spacing:1.4px;text-transform:uppercase;color:#24684f}
+.hero{margin:24px 0 18px;align-items:flex-end}.dates{border-radius:10px;background:#e5ece5;padding:4px;gap:3px}
+button,input{font:600 13px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);border-radius:8px;border:1px solid #bfcdc4;padding:9px 13px;background:white}
+button,summary{cursor:pointer}button:hover{border-color:var(--green);background:#e5f3eb}button:disabled{cursor:default;opacity:.6}
+:focus-visible{outline:3px solid #d68b48;outline-offset:2px}button[aria-pressed=true],.primary{background:var(--green);color:white;border-color:var(--green)}
+.dates button{padding:7px 14px;border-color:transparent}.dates button:not([aria-pressed=true]){background:transparent}
+.choices{gap:7px;margin-bottom:10px}.choices button{background:transparent;border:1px solid var(--line);color:#3c6255;padding:7px 12px;border-radius:20px}
+.choices button[aria-pressed=true]{background:#dcefe5;border-color:#86b39f;color:#0b513e}.choices button:hover{border-color:#498970}
+form{background:white;border:1px solid #b6cdc1;border-radius:12px;padding:6px 7px 6px 16px;gap:5px;box-shadow:0 2px 4px #153f3606}
+form svg{color:#567e6d;flex:none}input{font-size:16px;font-weight:450;flex:1;min-width:120px;padding:9px 5px;border:0;background:transparent}
+.primary{padding:10px 18px}.primary:hover{background:#174c40}
+.context{padding:10px 0 14px;min-height:44px;line-height:1.45}.context a{font-weight:600}
+.grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:14px;align-items:stretch}
+.answer,.source{border-radius:15px;padding:23px 24px;min-width:0;overflow-wrap:anywhere}
+.answer{background:#103e35;color:#fafdf8;display:flex;flex-direction:column;gap:15px}
+.answer .label{color:#b6e6d0}.answer .status{background:#d3f2de;color:#134f39;font-size:12px;font-weight:650;padding:4px 9px;border-radius:6px}
+.answer .status.warn{color:#79421e;background:#ffebd6}.answer blockquote{font-size:clamp(24px,2.62vw,32px);line-height:1.22;letter-spacing:-.022em}
+.answer blockquote.long{font-size:22px}.answer p{color:#d8ebe2;font-size:14px}.answer .ref{color:#ffd4aa;gap:6px;font:13px/1.5 ui-monospace,monospace}
+.answer .follow{padding-top:13px;border-top:1px solid #ffffff30;margin-top:auto}.follow p{margin-top:4px}
+.source{background:#fff;border:1px solid var(--line);display:flex;flex-direction:column;gap:12px}
+.sourcehead{border-bottom:1px solid var(--line);padding-bottom:12px}.source h2{font-size:23px;margin-bottom:4px}
+.code{font:12px/1.4 ui-monospace,monospace;color:var(--warm)}.source h3{margin:0 0 6px;font-size:14px}
+.passage{line-height:1.65;font-family:Georgia,"Times New Roman",serif;font-size:18px;color:#22493c}
+mark{background:#e4f2ca;color:inherit;box-decoration-break:clone;-webkit-box-decoration-break:clone;padding:2px}
+.source .foot{margin-top:auto;border-top:1px solid var(--line);padding-top:11px;font-size:13px;color:var(--muted)}
+#alert{font-size:14px;color:#864018;min-height:0}#alert:not(:empty){padding:12px 0}
+.trace{margin:14px 0;justify-content:space-between}.actions{gap:8px}.chip{color:#25714e;background:var(--mint);border-radius:6px;padding:5px 9px;font-size:12px;font-weight:650}
+.trace button{padding:7px 12px}.trace .small{max-width:680px}
+details{margin-top:12px;border:1px solid var(--line);background:#fff;border-radius:11px;padding:14px 17px}
+summary{font-weight:630;font-size:14px}summary small{font-weight:450;margin-left:7px}
+details p{font-size:14px;color:#405f53;margin:12px 0}
+.match{width:100%;text-align:left;display:grid;align-items:center;gap:12px;grid-template-columns:24px minmax(160px,1fr) repeat(3,74px);padding:12px;margin-top:6px;background:var(--paper);border:1px solid transparent}
+.match[aria-pressed=true]{background:#e9f3ec;color:var(--green);border-color:#79a590}.match span:not(:nth-child(2)){text-align:center;font-variant-numeric:tabular-nums}.match small{display:block;font-weight:450}
+#note{margin:10px 0 0;padding:13px;border-left:3px solid #57957c;background:#f6f9f4;color:#38584d}
+footer{margin-top:21px;padding-top:14px;border-top:1px solid var(--line)}[hidden]{display:none!important}
+@media(max-width:900px){main{padding:0 23px 24px}.answer,.source{padding:19px}.grid{gap:12px}.choices button{padding:7px 10px}.dates button{padding:7px 12px}}
+@media(max-width:720px){main{padding:0 15px 22px}.grid{grid-template-columns:1fr}.hero{margin:18px 0 14px}.choices{gap:6px}.choices button{padding:6px 10px}.dates{width:100%}.dates button{flex:auto}.match{grid-template-columns:17px 1fr 1fr 1fr;gap:5px}.match span:nth-child(2){grid-column:span 3}.match span:nth-child(3){grid-column:2}.match small{font-size:12px}nav{gap:12px}.trace{align-items:flex-start}form{padding:7px}form svg{display:none}form input{font-size:15px}.primary{padding:10px 13px}.source h2{font-size:21px}summary small{display:block;margin:6px 0 0}.answer blockquote{font-size:24px}}
+@media(max-width:500px){form input,form button{width:100%;flex:1 1 100%}form input{font-size:14px}.brand{font-size:20px}.context{padding-top:8px}.choices button{font-size:12px}}
+</style></head>
+<body><main>
+<header><div class="brand"><span><i></i><i></i><i></i></span>ProductSignal</div>
+<nav><a href="/dashboard" id="overview">Dashboard</a><a id="back" href="/briefing">Weekly briefing ↗</a><a id="review" href="/review">Review queue</a><span id="badge">Meridian Systems</span></nav></header>
+<div class="hero between"><div><div class="label">Meridian Systems &nbsp; / &nbsp; Retrieval-augmented generation</div><h1>Product knowledge</h1></div>
+<div class="dates" role="group" aria-label="Knowledge as of"><button data-day="2027-01-26">26 Jan</button><button data-day="2027-02-02">2 Feb</button><button data-day="2027-02-09">9 Feb</button></div></div>
+<div class="choices" role="group" aria-label="Example questions"><button data-topic="retention">Log retention</button><button data-topic="export">Excel export</button><button data-topic="search">Cross-tenant search</button><button data-topic="schedule">Scheduled reports</button><button data-topic="security">Cloud security</button></div>
+<form id="ask">
+<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15L21 21"/></svg>
+<input id="question" aria-label="Product question" type="text" maxlength="240" minlength="3" autocomplete="off" required placeholder="Ask one question about Meridian products">
+<button class="primary" id="submit">Find answer</button></form>
+<div id="alert" role="status"></div>
+<div id="report" hidden>
+<div class="context small" id="context"></div>
+<div class="grid"><section class="answer" id="answer" aria-label="Seller guidance"></section>
+<section class="source" id="source" aria-label="Supporting document"></section></div>
+<div class="trace"><div class="row"><span class="chip" id="mode"></span><span class="small" id="result"></span></div>
+<div class="actions"><button id="live">Run local Qwen</button></div></div>
+<details id="ranking"><summary>Inspect retrieval <small id="counts"></small></summary>
+<p>Each eligible section gets a score for shared words. When MiniLM is available, the combined score gives 70% weight to meaning and 30% to word overlap. These scores measure relevance. They cannot prove a capability.</p>
+<div id="matches"></div><p id="note"></p></details>
+<details><summary>How the answer was checked</summary><div id="method"></div></details>
+</div>
+<footer>Fictional Meridian Systems data · Draft for human review · No CRM writes or external model calls. <span id="privacy">Use synthetic questions only.</span></footer>
+</main>
+<script>
+const saved = null;
+const $=id=>document.getElementById(id);
+const query=new URLSearchParams(location.search);
+const days=[...document.querySelectorAll('[data-day]')],topics=[...document.querySelectorAll('[data-topic]')];
+let day=days.some(b=>b.dataset.day===query.get('as_of'))?query.get('as_of'):'2027-02-09';
+let topic=topics.some(b=>b.dataset.topic===query.get('topic'))?query.get('topic'):'retention';
+let custom=null, data, busy=false;
+const modes={replay:'Recorded Qwen',live:'Live Qwen',extract:'Direct excerpt',unavailable:'Direct excerpt',rejected:'Direct excerpt',abstained:'Answer withheld'};
+const search={pgvector:'MiniLM + pgvector',replay:'MiniLM replay',lexical:'Word overlap only',minilm:'Local MiniLM',blocked:'Input check'};
+const actions={guidance:'Seller enablement',capability:'Existing capability',limitation:'Documented limitation',review:'Needs verification'};
+const fmt=s=>new Date(s+'T00:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'});
+function el(p,t,v,cls){const node=document.createElement(t);if(v!==undefined)node.textContent=v;if(cls)node.className=cls;p.append(node);return node}
+function label(p,v){el(p,'div',v,'label')}
+function sourcePanel(s){
+ const box=$('source');box.replaceChildren();
+ if(!s){label(box,'Evidence required');el(box,'h2','No citable passage');el(box,'p','Only a matching, approved product statement can support an answer.','small');return}
+ const head=el(box,'div',undefined,'sourcehead');
+ label(head,data.source?'Cited document':'Closest match · context only');el(head,'span',s.ref,'code');
+ const title=el(box,'div');el(title,'h2',s.title);el(title,'small','Effective '+fmt(s.effective)+(s.until?' · Replaced '+fmt(s.until):''));
+ const doc=el(box,'div');el(doc,'h3',s.section);const p=el(doc,'p',undefined,'passage');
+ const pos=data.answer?s.text.indexOf(data.answer):-1;
+ if(pos===-1)p.textContent=s.text;
+ else{p.append(s.text.slice(0,pos));el(p,'mark',data.answer);p.append(s.text.slice(pos+data.answer.length))}
+ el(box,'div','Approved for customers · Published '+fmt(s.published),'foot');
+}
+function render(){
+ const d=data, hit=d.hits.find(r=>r.ref===d.source), ctx=$('context'), a=$('answer');
+ $('question').value=d.query;ctx.replaceChildren();a.replaceChildren();
+ $('overview').href='/dashboard?as_of='+day;
+ $('back').href='/briefing?as_of='+day;$('review').href='/review?as_of='+day;
+ el(ctx,'span','As of '+fmt(day)+'  ·  ');
+ if(d.context){
+  const c=d.context;
+  const link=el(ctx,saved?'span':'a',c.accounts+(c.accounts===1?' account':' accounts')+' in this signal');
+  if(!saved)link.href='/review?as_of='+day+'&signal='+encodeURIComponent(c.signal);
+  el(ctx,'span','  ·  '+c.account+'  ['+c.source+']');
+ }else el(ctx,'span','Approved product library');
+ const head=el(a,'div',undefined,'between');label(head,d.answer?'Seller response':'Evidence check');
+ el(head,'span',actions[d.action],'status'+(['review','limitation'].includes(d.action)?' warn':''));
+ const body=d.answer||'Insufficient evidence';
+ el(a,'blockquote',body,body.length>105?'long':'');
+ if(hit)el(a,'div',hit.ref+'  ·  '+fmt(hit.effective),'ref');
+ else el(a,'p',d.reason);
+ const f=el(a,'div',undefined,'follow');
+ label(f,d.follow_up?'Suggested follow-up':'Next step');
+ let advice={guidance:'Share the cited guidance and confirm that it covers the buyer’s use case.',capability:'Show the supported workflow before opening a feature request.',limitation:'Check the documented alternatives with the buyer. Avoid promising a release.',review:'Ask a product specialist to verify the scope before making a commitment.'};
+ if(!custom&&topic==='search'&&!hit)advice.review='Confirm whether one assistant must span several tenants. The single-tenant guide leaves that question open.';
+ el(f,'p',d.follow_up||advice[d.action]);
+ sourcePanel(hit||d.hits[0]);
+ $('mode').textContent=modes[d.mode];
+ $('result').textContent=search[d.engine]+(d.elapsed_ms!=null?'  ·  '+(d.elapsed_ms/1000).toFixed(1)+' s':'')+(d.mode==='rejected'?'  ·  Model answer rejected':d.mode==='unavailable'?'  ·  Model unavailable':'');
+ $('live').hidden=!!saved||!d.installed||!hit;
+ $('counts').textContent=d.hits.length+' shown from '+d.eligible+' eligible passages';
+ const matches=$('matches');matches.replaceChildren();
+ function inspect(i){
+  const r=d.hits[i];
+  [...matches.children].forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));
+  $('note').textContent=r.ref+'  ·  '+r.title+'  ·  '+fmt(r.effective)+' — '+r.text;
+ }
+ for(const [i,r] of d.hits.entries()){
+  const b=el(matches,'button',undefined,'match');b.onclick=()=>inspect(i);
+  el(b,'span',String(i+1));const title=el(b,'span',r.section);el(title,'small',r.ref+(r.ref===d.source?' · Cited':''));
+  for(const [name,value] of [['Words',r.lexical],['Meaning',r.similarity],['Combined',r.rank_score]]){
+   const score=el(b,'span',value==null?'—':value.toFixed(3));el(score,'small',name);
+  }
+ }
+ $('note').hidden=!d.hits.length;if(d.hits.length)inspect(Math.max(0,d.hits.indexOf(hit)));
+ const m=$('method');m.replaceChildren();
+ if(d.context)el(m,'p','Customer evidence · “'+d.context.excerpt+'” ['+d.context.source+']. This explains the need. Only the product library can establish the answer.');
+ el(m,'p','1. Check date and approval. Exclude drafts, internal guidance and versions outside the selected week.');
+ el(m,'p','2. Rank related passages. Check that one active passage covers the product and the exact question. If it is missing, ambiguous or below the cutoff, hold the answer for review.');
+ el(m,'p','3. Check the citation and wording. Qwen receives only the question and shortlisted passages. Its factual answer must match the approved wording. A failed generation falls back to the verified excerpt. A follow-up is a suggestion for the seller.');
+ el(m,'p',saved?'This offline example uses a separate fictional queue and recorded model results.':'A recorded result requires the same input and model version. Choose Run local Qwen for fresh generation when available.');
+ $('report').hidden=false;
+}
+function lock(flag){
+ busy=flag;document.querySelectorAll('button').forEach(b=>b.disabled=flag);
+ $('question').readOnly=flag||!!saved;
+}
+async function load(live=false){
+ if(busy)return;lock(true);
+ $('report').hidden=true;
+ for(const b of days)b.setAttribute('aria-pressed',String(b.dataset.day===day));
+ for(const b of topics)b.setAttribute('aria-pressed',String(!custom&&b.dataset.topic===topic));
+ $('alert').textContent=live?'Qwen is reading the shortlisted passages on this Mac…':'Checking approved passages…';
+ try{
+  if(saved)data=saved[day][topic];
+  else{
+   const usePost=!!custom||live;
+   const res=await fetch(usePost?'/api/knowledge':'/api/knowledge?as_of='+day+'&topic='+topic,usePost?
+    {method:'POST',headers:{'Content-Type':'application/json','X-ProductSignal-Knowledge':'1'},body:JSON.stringify({as_of:day,topic,query:custom,live})}:{cache:'no-store'});
+   if(!res.ok)throw new Error(({403:'Product knowledge requires the local PM view.',409:'The evidence changed. Please try again.',422:'Use one short question in plain text.'})[res.status]||'Check the local server and try again.');
+   data=await res.json();
+  }
+  $('alert').textContent='';render();
+ }catch(e){$('alert').textContent=e.message}finally{lock(false)}
+}
+for(const b of days)b.onclick=()=>{day=b.dataset.day;load()};
+for(const b of topics)b.onclick=()=>{topic=b.dataset.topic;custom=null;load()};
+$('ask').onsubmit=e=>{e.preventDefault();if(saved)return;custom=$('question').value.trim();load()};
+$('question').oninput=()=>{if(!saved){$('report').hidden=true;$('alert').textContent='Press Enter to check this question.'}};
+$('live').onclick=()=>load(true);
+if(saved){document.querySelectorAll('nav a,#submit').forEach(b=>b.hidden=true);$('badge').textContent='Interactive example';$('privacy').textContent='Choose a question and a date to explore.'}
+load();
+</script></body></html>

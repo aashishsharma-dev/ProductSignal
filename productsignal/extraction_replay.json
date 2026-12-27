@@ -1,0 +1,105 @@
+{
+  "004563a9a08388477f24457d363c28718a6ac503ed11d9e2be106a621a463817": {
+    "labels": {
+      "S1": "resolved",
+      "S2": "request",
+      "S3": "question"
+    },
+    "ms": 1809,
+    "tokens": 273
+  },
+  "0336f924e7512022432918737de7f2c6c7c2d7af9366d1e3c36648e1036b9e99": {
+    "labels": {
+      "S1": "request"
+    },
+    "ms": 640,
+    "tokens": 225
+  },
+  "19ca0f018d334930bfdc7d2721d9caaab7f2d42bf1ae22c541978332acd54ef6": {
+    "labels": {
+      "S1": "problem"
+    },
+    "ms": 576,
+    "tokens": 221
+  },
+  "4ebcd391e9fd4e162838da6eef20076b60d6082ac3131337d79be7d4a5a0f403": {
+    "labels": {
+      "S1": "request",
+      "S2": "question"
+    },
+    "ms": 1325,
+    "tokens": 249
+  },
+  "5af63a3cf45a45c5f408d1c727dc91bd25c4c154590dd6493af5a7059a312ede": {
+    "labels": {
+      "S1": "praise",
+      "S2": "problem",
+      "S3": "question",
+      "S4": "milestone"
+    },
+    "ms": 2426,
+    "tokens": 292
+  },
+  "86e492ddecbe9f924c6b1ef997c0e5684f39fc884cb712c538b275107d0c3fec": {
+    "labels": {
+      "S1": "request"
+    },
+    "ms": 672,
+    "tokens": 230
+  },
+  "87781b07d4ac315a4a2efa2849ec74df0ebb1e7930b3b31f33f6d6bd7406d702": {
+    "labels": {
+      "S1": "praise",
+      "S2": "request"
+    },
+    "ms": 4891,
+    "tokens": 245
+  },
+  "90254510d718b9d8d03441ce788054b4da21287778ad1e47f3311b00a2a31d2d": {
+    "labels": {
+      "S1": "withdrawn",
+      "S2": "request"
+    },
+    "ms": 1305,
+    "tokens": 250
+  },
+  "939c42341715f80e800395e573ed06980f09958081426322bcddc760641cf081": {
+    "labels": {
+      "S1": "problem"
+    },
+    "ms": 840,
+    "tokens": 236
+  },
+  "a214c4026fd8e3887295fc9064169e9fcc1d8dcac0266f132f36f14924ae806f": {
+    "labels": {
+      "S1": "request"
+    },
+    "ms": 767,
+    "tokens": 238
+  },
+  "b46f5da1a4fe6486b25420dd2fe689aa53a19295c757d379b5e8d276ac12b773": {
+    "labels": {
+      "S1": "problem",
+      "S2": "context"
+    },
+    "ms": 1310,
+    "tokens": 246
+  },
+  "bd447a869a96b09ed43ca345f6d65cadfc726166159f01c705464e9fc6c37bd6": {
+    "labels": {
+      "S1": "request",
+      "S2": "request"
+    },
+    "ms": 1458,
+    "tokens": 255
+  },
+  "e0285b715499a8abce2849bdd9145a5107f770b6e4987542e2f271c46c807632": {
+    "labels": {
+      "S1": "context",
+      "S2": "context",
+      "S3": "context"
+    },
+    "ms": 1855,
+    "tokens": 265
+  }
+}

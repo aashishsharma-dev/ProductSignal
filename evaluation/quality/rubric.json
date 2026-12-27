@@ -1,0 +1,25 @@
+{
+  "investigate": [
+    "webhook",
+    "export",
+    "import",
+    "offline",
+    "pdf",
+    "federation"
+  ],
+  "topics": {
+    "access": "Search permissions",
+    "export": "Excel report downloads",
+    "federation": "Search across organizations",
+    "import": "Spreadsheet imports",
+    "latency": "Slow search results",
+    "login": "Sign-in failures",
+    "none": "Outside recurring needs",
+    "offline": "Offline field access",
+    "pdf": "Scheduled PDF delivery",
+    "price": "Occasional user pricing",
+    "retention": "Query retention policy",
+    "training": "Workspace onboarding",
+    "webhook": "Approval webhooks"
+  }
+}

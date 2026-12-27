@@ -1,0 +1,67 @@
+{
+  "accounts": [
+    {
+      "account_id": "A-101",
+      "name": "City of Springfield, IL"
+    },
+    {
+      "account_id": "A-102",
+      "name": "Springfield Transit Authority"
+    },
+    {
+      "account_id": "A-103",
+      "name": "Northlake University"
+    },
+    {
+      "account_id": "A-105",
+      "name": "Harborline Foods"
+    },
+    {
+      "account_id": "A-106",
+      "name": "Alder County Libraries"
+    },
+    {
+      "account_id": "A-201",
+      "name": "City of Springfield, MO"
+    }
+  ],
+  "grants": {
+    "pm-1": [
+      "A-101",
+      "A-102",
+      "A-103",
+      "A-105",
+      "A-106"
+    ],
+    "seller-1": [
+      "A-101",
+      "A-102"
+    ],
+    "seller-2": [
+      "A-201"
+    ]
+  },
+  "documents": [
+    {
+      "document_id": "KB-11",
+      "title": "Meridian Cloud security overview",
+      "status": "approved",
+      "published_on": "2026-12-01",
+      "body": "Approved for prospects. Meridian Cloud encrypts stored files and connections. Administrators assign access by role and can review sign-in history. This overview makes no certification claims."
+    },
+    {
+      "document_id": "KB-12",
+      "title": "Meridian Reports • January release",
+      "status": "approved",
+      "published_on": "2027-01-04",
+      "body": "The January release exports reports as CSV or PDF only. Native Excel workbooks (.xlsx, Office Open XML spreadsheet files) are unsupported. Changing a file extension does not convert a CSV file."
+    },
+    {
+      "document_id": "KB-13",
+      "title": "Spreadsheet exporter concept",
+      "status": "draft",
+      "published_on": "2027-01-05",
+      "body": "An experimental build writes Excel files. Internal concept only. No release date."
+    }
+  ]
+}

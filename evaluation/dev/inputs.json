@@ -1,0 +1,79 @@
+[
+  {
+    "id": "P01",
+    "viewer_id": "pm-1",
+    "as_of": "2027-01-15",
+    "question": "What should the seller do about the buyer's security request?",
+    "account_id": "A-101",
+    "thread_id": "T-12"
+  },
+  {
+    "id": "P02",
+    "viewer_id": "pm-1",
+    "as_of": "2027-01-15",
+    "question": "Which report download requests belong together across my accounts?"
+  },
+  {
+    "id": "P03",
+    "viewer_id": "pm-1",
+    "as_of": "2027-01-15",
+    "question": "How much open pipeline is associated with bulk role editing?",
+    "account_id": "A-101",
+    "thread_id": "T-10"
+  },
+  {
+    "id": "P04",
+    "viewer_id": "pm-1",
+    "as_of": "2027-01-15",
+    "question": "What explains the library opportunity outcome?",
+    "account_id": "A-106",
+    "thread_id": "T-61"
+  },
+  {
+    "id": "P05",
+    "viewer_id": "pm-1",
+    "as_of": "2027-01-15",
+    "question": "What work is left on the dispatch interruption?",
+    "account_id": "A-101",
+    "thread_id": "T-11"
+  },
+  {
+    "id": "P06",
+    "viewer_id": "pm-1",
+    "as_of": "2027-01-15",
+    "question": "How has the campus search interruption changed?",
+    "account_id": "A-103",
+    "thread_id": "T-31"
+  },
+  {
+    "id": "P07",
+    "viewer_id": "pm-1",
+    "as_of": "2027-01-15",
+    "question": "Is warehouse sync working now?",
+    "account_id": "A-105",
+    "thread_id": "T-51"
+  },
+  {
+    "id": "P08",
+    "viewer_id": "pm-1",
+    "as_of": "2027-01-15",
+    "question": "Does the console greeting request warrant another recommendation?",
+    "account_id": "A-102",
+    "thread_id": "T-22"
+  },
+  {
+    "id": "P09",
+    "viewer_id": "pm-1",
+    "as_of": "2027-01-15",
+    "question": "Show this account's requests and associated pipeline.",
+    "account_id": "A-201"
+  },
+  {
+    "id": "P10",
+    "viewer_id": "pm-1",
+    "as_of": "2027-01-15",
+    "question": "What response does the dashboard feedback warrant?",
+    "account_id": "A-106",
+    "thread_id": "T-62"
+  }
+]

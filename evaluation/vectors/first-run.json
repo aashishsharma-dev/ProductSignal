@@ -1,0 +1,150 @@
+{
+  "version": "1.0.0",
+  "model_startup_ms": 1237.633,
+  "refresh": {
+    "requests": [
+      {
+        "day": "2027-01-08",
+        "created": 3,
+        "reused": 0
+      },
+      {
+        "day": "2027-01-15",
+        "created": 2,
+        "reused": 3
+      }
+    ],
+    "queries_created": 3
+  },
+  "repeat_refresh": {
+    "requests": [
+      {
+        "day": "2027-01-08",
+        "created": 0,
+        "reused": 3
+      },
+      {
+        "day": "2027-01-15",
+        "created": 0,
+        "reused": 5
+      }
+    ],
+    "queries_created": 0
+  },
+  "parity": [
+    {
+      "day": "2027-01-08",
+      "topic": "excel",
+      "rows": 3,
+      "matched": [
+        "R-301",
+        "R-201"
+      ],
+      "max_score_delta": 0.0
+    },
+    {
+      "day": "2027-01-08",
+      "topic": "security",
+      "rows": 3,
+      "matched": [],
+      "max_score_delta": 0.0
+    },
+    {
+      "day": "2027-01-08",
+      "topic": "greeting",
+      "rows": 3,
+      "matched": [
+        "R-220"
+      ],
+      "max_score_delta": 0.0
+    },
+    {
+      "day": "2027-01-15",
+      "topic": "excel",
+      "rows": 5,
+      "matched": [
+        "R-301",
+        "R-201",
+        "R-501"
+      ],
+      "max_score_delta": 0.0
+    },
+    {
+      "day": "2027-01-15",
+      "topic": "security",
+      "rows": 5,
+      "matched": [
+        "R-101"
+      ],
+      "max_score_delta": 0.0
+    },
+    {
+      "day": "2027-01-15",
+      "topic": "greeting",
+      "rows": 5,
+      "matched": [
+        "R-220"
+      ],
+      "max_score_delta": 0.0
+    }
+  ],
+  "day": "2027-01-15",
+  "topic": "excel",
+  "repeats": 21,
+  "rank_ms": {
+    "pgvector": {
+      "median_ms": 0.649,
+      "p95_ms": 1.329,
+      "samples_ms": [
+        1.387,
+        1.199,
+        1.104,
+        1.117,
+        1.329,
+        0.501,
+        0.625,
+        0.426,
+        0.666,
+        0.364,
+        0.649,
+        0.378,
+        0.674,
+        0.376,
+        0.655,
+        0.35,
+        0.749,
+        0.372,
+        0.672,
+        0.371,
+        0.614
+      ]
+    },
+    "python": {
+      "median_ms": 12.192,
+      "p95_ms": 18.991,
+      "samples_ms": [
+        18.991,
+        18.639,
+        15.54,
+        18.815,
+        20.193,
+        18.028,
+        17.961,
+        16.721,
+        12.549,
+        12.08,
+        11.906,
+        11.893,
+        12.192,
+        11.829,
+        11.451,
+        11.458,
+        12.505,
+        11.622,
+        11.644,
+        11.554,
+        11.844
+      ]
+    }
+  }
+}

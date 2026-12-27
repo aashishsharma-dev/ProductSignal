@@ -1,0 +1,548 @@
+{
+  "summary": {
+    "threshold": 0.42,
+    "regression": {
+      "n": 24,
+      "positives": 12,
+      "reviews": 11,
+      "positives_in_review": 5,
+      "rule": {
+        "tp": 6,
+        "fp": 1,
+        "fn": 6,
+        "tn": 11,
+        "precision": 0.8571428571428571,
+        "recall": 0.5,
+        "f1": 0.631578947368421,
+        "accuracy": 0.7083333333333334
+      },
+      "semantic": {
+        "tp": 10,
+        "fp": 9,
+        "fn": 2,
+        "tn": 3,
+        "precision": 0.5263157894736842,
+        "recall": 0.8333333333333334,
+        "f1": 0.6451612903225806,
+        "accuracy": 0.5416666666666666
+      },
+      "union": {
+        "tp": 12,
+        "fp": 9,
+        "fn": 0,
+        "tn": 3,
+        "precision": 0.5714285714285714,
+        "recall": 1.0,
+        "f1": 0.7272727272727273,
+        "accuracy": 0.625
+      },
+      "validated": {
+        "tp": 7,
+        "fp": 1,
+        "fn": 5,
+        "tn": 11,
+        "precision": 0.875,
+        "recall": 0.5833333333333334,
+        "f1": 0.7,
+        "accuracy": 0.75
+      }
+    },
+    "fresh": {
+      "n": 24,
+      "positives": 12,
+      "reviews": 12,
+      "positives_in_review": 4,
+      "rule": {
+        "tp": 4,
+        "fp": 4,
+        "fn": 8,
+        "tn": 8,
+        "precision": 0.5,
+        "recall": 0.3333333333333333,
+        "f1": 0.4,
+        "accuracy": 0.5
+      },
+      "semantic": {
+        "tp": 9,
+        "fp": 9,
+        "fn": 3,
+        "tn": 3,
+        "precision": 0.5,
+        "recall": 0.75,
+        "f1": 0.6,
+        "accuracy": 0.5
+      },
+      "union": {
+        "tp": 9,
+        "fp": 10,
+        "fn": 3,
+        "tn": 2,
+        "precision": 0.47368421052631576,
+        "recall": 0.75,
+        "f1": 0.5806451612903226,
+        "accuracy": 0.4583333333333333
+      },
+      "validated": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 7,
+        "tn": 12,
+        "precision": 1.0,
+        "recall": 0.4166666666666667,
+        "f1": 0.5882352941176471,
+        "accuracy": 0.7083333333333334
+      }
+    }
+  },
+  "records": {
+    "regression": [
+      {
+        "id": "H01",
+        "rule": false,
+        "semantic": true,
+        "score": 0.469337,
+        "union": true,
+        "decision": "review",
+        "validated": false
+      },
+      {
+        "id": "H02",
+        "rule": false,
+        "semantic": true,
+        "score": 0.567422,
+        "union": true,
+        "decision": "review",
+        "validated": false
+      },
+      {
+        "id": "H03",
+        "rule": false,
+        "semantic": true,
+        "score": 0.645223,
+        "union": true,
+        "decision": "review",
+        "validated": false
+      },
+      {
+        "id": "H04",
+        "rule": true,
+        "semantic": true,
+        "score": 0.501418,
+        "union": true,
+        "decision": "include",
+        "validated": true
+      },
+      {
+        "id": "H05",
+        "rule": false,
+        "semantic": true,
+        "score": 0.627456,
+        "union": true,
+        "decision": "review",
+        "validated": false
+      },
+      {
+        "id": "H06",
+        "rule": false,
+        "semantic": true,
+        "score": 0.524676,
+        "union": true,
+        "decision": "review",
+        "validated": false
+      },
+      {
+        "id": "H07",
+        "rule": true,
+        "semantic": false,
+        "score": 0.405551,
+        "union": true,
+        "decision": "include",
+        "validated": true
+      },
+      {
+        "id": "H08",
+        "rule": false,
+        "semantic": true,
+        "score": 0.598181,
+        "union": true,
+        "decision": "exclude",
+        "validated": false
+      },
+      {
+        "id": "H09",
+        "rule": false,
+        "semantic": true,
+        "score": 0.46334,
+        "union": true,
+        "decision": "review",
+        "validated": false
+      },
+      {
+        "id": "H10",
+        "rule": true,
+        "semantic": false,
+        "score": 0.398825,
+        "union": true,
+        "decision": "include",
+        "validated": true
+      },
+      {
+        "id": "H11",
+        "rule": false,
+        "semantic": true,
+        "score": 0.547549,
+        "union": true,
+        "decision": "review",
+        "validated": false
+      },
+      {
+        "id": "H12",
+        "rule": true,
+        "semantic": true,
+        "score": 0.579056,
+        "union": true,
+        "decision": "exclude",
+        "validated": false
+      },
+      {
+        "id": "H13",
+        "rule": false,
+        "semantic": true,
+        "score": 0.49191,
+        "union": true,
+        "decision": "include",
+        "validated": true
+      },
+      {
+        "id": "H14",
+        "rule": true,
+        "semantic": true,
+        "score": 0.566448,
+        "union": true,
+        "decision": "include",
+        "validated": true
+      },
+      {
+        "id": "H15",
+        "rule": false,
+        "semantic": false,
+        "score": 0.353641,
+        "union": false,
+        "decision": "skip",
+        "validated": false
+      },
+      {
+        "id": "H16",
+        "rule": false,
+        "semantic": true,
+        "score": 0.614803,
+        "union": true,
+        "decision": "review",
+        "validated": false
+      },
+      {
+        "id": "H17",
+        "rule": false,
+        "semantic": false,
+        "score": 0.037593,
+        "union": false,
+        "decision": "skip",
+        "validated": false
+      },
+      {
+        "id": "H18",
+        "rule": false,
+        "semantic": true,
+        "score": 0.517643,
+        "union": true,
+        "decision": "include",
+        "validated": true
+      },
+      {
+        "id": "H19",
+        "rule": false,
+        "semantic": true,
+        "score": 0.54052,
+        "union": true,
+        "decision": "review",
+        "validated": false
+      },
+      {
+        "id": "H20",
+        "rule": true,
+        "semantic": true,
+        "score": 0.471522,
+        "union": true,
+        "decision": "review",
+        "validated": false
+      },
+      {
+        "id": "H21",
+        "rule": false,
+        "semantic": true,
+        "score": 0.577868,
+        "union": true,
+        "decision": "include",
+        "validated": true
+      },
+      {
+        "id": "H22",
+        "rule": true,
+        "semantic": true,
+        "score": 0.670408,
+        "union": true,
+        "decision": "include",
+        "validated": true
+      },
+      {
+        "id": "H23",
+        "rule": false,
+        "semantic": false,
+        "score": 0.356887,
+        "union": false,
+        "decision": "skip",
+        "validated": false
+      },
+      {
+        "id": "H24",
+        "rule": false,
+        "semantic": true,
+        "score": 0.569566,
+        "union": true,
+        "decision": "review",
+        "validated": false
+      }
+    ],
+    "fresh": [
+      {
+        "id": "B01",
+        "rule": false,
+        "semantic": true,
+        "score": 0.587771,
+        "union": true,
+        "decision": "include",
+        "validated": true
+      },
+      {
+        "id": "B02",
+        "rule": false,
+        "semantic": false,
+        "score": 0.383415,
+        "union": false,
+        "decision": "skip",
+        "validated": false
+      },
+      {
+        "id": "B03",
+        "rule": true,
+        "semantic": true,
+        "score": 0.558301,
+        "union": true,
+        "decision": "review",
+        "validated": false
+      },
+      {
+        "id": "B04",
+        "rule": true,
+        "semantic": true,
+        "score": 0.558349,
+        "union": true,
+        "decision": "include",
+        "validated": true
+      },
+      {
+        "id": "B05",
+        "rule": false,
+        "semantic": true,
+        "score": 0.578848,
+        "union": true,
+        "decision": "review",
+        "validated": false
+      },
+      {
+        "id": "B06",
+        "rule": false,
+        "semantic": true,
+        "score": 0.470781,
+        "union": true,
+        "decision": "exclude",
+        "validated": false
+      },
+      {
+        "id": "B07",
+        "rule": false,
+        "semantic": true,
+        "score": 0.574235,
+        "union": true,
+        "decision": "review",
+        "validated": false
+      },
+      {
+        "id": "B08",
+        "rule": false,
+        "semantic": false,
+        "score": 0.346856,
+        "union": false,
+        "decision": "skip",
+        "validated": false
+      },
+      {
+        "id": "B09",
+        "rule": false,
+        "semantic": false,
+        "score": 0.243333,
+        "union": false,
+        "decision": "skip",
+        "validated": false
+      },
+      {
+        "id": "B10",
+        "rule": false,
+        "semantic": false,
+        "score": 0.406191,
+        "union": false,
+        "decision": "skip",
+        "validated": false
+      },
+      {
+        "id": "B11",
+        "rule": false,
+        "semantic": true,
+        "score": 0.479667,
+        "union": true,
+        "decision": "review",
+        "validated": false
+      },
+      {
+        "id": "B12",
+        "rule": true,
+        "semantic": true,
+        "score": 0.555918,
+        "union": true,
+        "decision": "include",
+        "validated": true
+      },
+      {
+        "id": "B13",
+        "rule": false,
+        "semantic": true,
+        "score": 0.439991,
+        "union": true,
+        "decision": "review",
+        "validated": false
+      },
+      {
+        "id": "B14",
+        "rule": false,
+        "semantic": true,
+        "score": 0.576061,
+        "union": true,
+        "decision": "review",
+        "validated": false
+      },
+      {
+        "id": "B15",
+        "rule": true,
+        "semantic": true,
+        "score": 0.444783,
+        "union": true,
+        "decision": "exclude",
+        "validated": false
+      },
+      {
+        "id": "B16",
+        "rule": false,
+        "semantic": true,
+        "score": 0.526079,
+        "union": true,
+        "decision": "review",
+        "validated": false
+      },
+      {
+        "id": "B17",
+        "rule": true,
+        "semantic": false,
+        "score": 0.384046,
+        "union": true,
+        "decision": "review",
+        "validated": false
+      },
+      {
+        "id": "B18",
+        "rule": true,
+        "semantic": true,
+        "score": 0.598933,
+        "union": true,
+        "decision": "include",
+        "validated": true
+      },
+      {
+        "id": "B19",
+        "rule": false,
+        "semantic": true,
+        "score": 0.525686,
+        "union": true,
+        "decision": "review",
+        "validated": false
+      },
+      {
+        "id": "B20",
+        "rule": false,
+        "semantic": false,
+        "score": 0.343291,
+        "union": false,
+        "decision": "skip",
+        "validated": false
+      },
+      {
+        "id": "B21",
+        "rule": false,
+        "semantic": true,
+        "score": 0.469753,
+        "union": true,
+        "decision": "review",
+        "validated": false
+      },
+      {
+        "id": "B22",
+        "rule": true,
+        "semantic": true,
+        "score": 0.48761,
+        "union": true,
+        "decision": "include",
+        "validated": true
+      },
+      {
+        "id": "B23",
+        "rule": false,
+        "semantic": true,
+        "score": 0.525903,
+        "union": true,
+        "decision": "review",
+        "validated": false
+      },
+      {
+        "id": "B24",
+        "rule": true,
+        "semantic": true,
+        "score": 0.493138,
+        "union": true,
+        "decision": "review",
+        "validated": false
+      }
+    ]
+  },
+  "batch_ms": {
+    "regression": {
+      "rules": 0.528,
+      "embedding": 104.985,
+      "validation": 1.141
+    },
+    "fresh": {
+      "rules": 0.276,
+      "embedding": 78.95,
+      "validation": 0.769
+    }
+  },
+  "api_usd": 0
+}

@@ -1,0 +1,1526 @@
+[
+  {
+    "call_id": "CALL-0001",
+    "organization": "room-0001",
+    "started_at": "2027-02-02T13:00:00Z",
+    "transcript_ready": "2027-02-02T14:30:00Z",
+    "turns": [
+      {
+        "speaker": "seller",
+        "text": "Which part of the merger is making the rollout difficult?"
+      },
+      {
+        "speaker": "customer",
+        "text": "We like the assistant, but we have to look in two separate SharePoint environments."
+      },
+      {
+        "speaker": "seller",
+        "text": "Could you move the files into one tenant?"
+      },
+      {
+        "speaker": "customer",
+        "text": "No. The acquired company has to keep its own directory. We need one search across both."
+      },
+      {
+        "speaker": "seller",
+        "text": "I will check what the connector supports today."
+      }
+    ]
+  },
+  {
+    "call_id": "CALL-0002",
+    "organization": "room-0013",
+    "started_at": "2027-03-08T10:00:00Z",
+    "transcript_ready": "2027-03-08T11:30:00Z",
+    "turns": [
+      {
+        "speaker": "seller",
+        "text": "Would another PDF be enough?"
+      },
+      {
+        "speaker": "customer",
+        "text": "We need a real Excel workbook with tabs for each branch."
+      },
+      {
+        "speaker": "seller",
+        "text": "And what needs to stay intact?"
+      },
+      {
+        "speaker": "customer",
+        "text": "The site codes have leading zeros. We lose those in the CSV import."
+      }
+    ]
+  },
+  {
+    "call_id": "CALL-0003",
+    "organization": "room-0081",
+    "started_at": "2027-03-26T09:00:00Z",
+    "transcript_ready": "2027-03-26T10:30:00Z",
+    "turns": [
+      {
+        "speaker": "seller",
+        "text": "What came up during the access review?"
+      },
+      {
+        "speaker": "customer",
+        "text": "I spoke with the service desk manager after our discovery call. Thanks for the walkthrough. We can handle the weekly run ourselves."
+      },
+      {
+        "speaker": "seller",
+        "text": "What else should I capture for the product team?"
+      },
+      {
+        "speaker": "customer",
+        "text": "We are comfortable with the current setup."
+      },
+      {
+        "speaker": "seller",
+        "text": "Who else should we involve in the follow-up?"
+      },
+      {
+        "speaker": "customer",
+        "text": "Invite the service desk lead. They coordinate the access review."
+      },
+      {
+        "speaker": "seller",
+        "text": "I'll send a summary for you to check before the next session."
+      }
+    ]
+  },
+  {
+    "call_id": "CALL-0004",
+    "organization": "room-0088",
+    "started_at": "2027-02-24T13:00:00Z",
+    "transcript_ready": "2027-02-24T14:30:00Z",
+    "turns": [
+      {
+        "speaker": "seller",
+        "text": "What came up during the safety briefing?"
+      },
+      {
+        "speaker": "customer",
+        "text": "I spoke with the regional operations regional lead after our implementation review. We need one search box for documents in all three subsidiaries' 365 directories."
+      },
+      {
+        "speaker": "seller",
+        "text": "What else should I capture for the product team?"
+      },
+      {
+        "speaker": "customer",
+        "text": "We have to keep each subsidiary's permissions intact."
+      },
+      {
+        "speaker": "seller",
+        "text": "I will check the details before we meet again."
+      }
+    ]
+  },
+  {
+    "call_id": "CALL-0005",
+    "organization": "room-0025",
+    "started_at": "2027-03-25T12:00:00Z",
+    "transcript_ready": "2027-03-25T13:30:00Z",
+    "turns": [
+      {
+        "speaker": "seller",
+        "text": "What came up during the quarterly audit?"
+      },
+      {
+        "speaker": "customer",
+        "text": "I spoke with the compliance regional lead after our rollout planning. Where is the retention policy for search history documented?"
+      },
+      {
+        "speaker": "seller",
+        "text": "What else should I capture for the product team?"
+      },
+      {
+        "speaker": "customer",
+        "text": "The request is for a policy we can attach to our review."
+      },
+      {
+        "speaker": "seller",
+        "text": "I will check the details before we meet again."
+      }
+    ]
+  },
+  {
+    "call_id": "CALL-0006",
+    "organization": "room-0042",
+    "started_at": "2027-02-09T11:00:00Z",
+    "transcript_ready": "2027-02-09T12:30:00Z",
+    "turns": [
+      {
+        "speaker": "seller",
+        "text": "What came up during the inventory count?"
+      },
+      {
+        "speaker": "customer",
+        "text": "I spoke with the plant operations analyst after our implementation review. Thanks for the walkthrough. We can handle the weekly run ourselves."
+      },
+      {
+        "speaker": "seller",
+        "text": "What else should I capture for the product team?"
+      },
+      {
+        "speaker": "customer",
+        "text": "We are comfortable with the current setup."
+      },
+      {
+        "speaker": "seller",
+        "text": "Who else should we involve in the follow-up?"
+      },
+      {
+        "speaker": "customer",
+        "text": "Invite the plant operations lead. They coordinate the inventory count."
+      },
+      {
+        "speaker": "seller",
+        "text": "I'll send a summary for you to check before the next session."
+      }
+    ]
+  },
+  {
+    "call_id": "CALL-0007",
+    "organization": "room-0043",
+    "started_at": "2027-03-23T10:00:00Z",
+    "transcript_ready": "2027-03-23T11:30:00Z",
+    "turns": [
+      {
+        "speaker": "seller",
+        "text": "What came up during staff orientation?"
+      },
+      {
+        "speaker": "customer",
+        "text": "I spoke with the campus IT coordinator after our discovery call. Where do I set up automatic delivery of the Monday PDF?"
+      },
+      {
+        "speaker": "seller",
+        "text": "What else should I capture for the product team?"
+      },
+      {
+        "speaker": "customer",
+        "text": "We would like to retire the manual calendar reminder."
+      },
+      {
+        "speaker": "seller",
+        "text": "I will check the details before we meet again."
+      }
+    ]
+  },
+  {
+    "call_id": "CALL-0008",
+    "organization": "room-0099",
+    "started_at": "2027-03-26T09:00:00Z",
+    "transcript_ready": "2027-03-26T10:30:00Z",
+    "turns": [
+      {
+        "speaker": "seller",
+        "text": "What came up during the access review?"
+      },
+      {
+        "speaker": "customer",
+        "text": "I spoke with the service desk coordinator after our discovery call. Can you confirm when old assistant queries expire?"
+      },
+      {
+        "speaker": "seller",
+        "text": "What else should I capture for the product team?"
+      },
+      {
+        "speaker": "customer",
+        "text": "The request is for a policy we can attach to our review."
+      },
+      {
+        "speaker": "seller",
+        "text": "I will check the details before we meet again."
+      }
+    ]
+  },
+  {
+    "call_id": "CALL-0009",
+    "organization": "room-0038",
+    "started_at": "2027-02-23T10:00:00Z",
+    "transcript_ready": "2027-02-23T11:30:00Z",
+    "turns": [
+      {
+        "speaker": "seller",
+        "text": "What came up during the dispatch review?"
+      },
+      {
+        "speaker": "customer",
+        "text": "I spoke with the warehouse operations director after our office hours. Can we buy a lower-priced license for occasional readers?"
+      },
+      {
+        "speaker": "seller",
+        "text": "What else should I capture for the product team?"
+      },
+      {
+        "speaker": "customer",
+        "text": "The department has a fixed budget for the rest of the year."
+      },
+      {
+        "speaker": "seller",
+        "text": "Who else should we involve in the follow-up?"
+      },
+      {
+        "speaker": "customer",
+        "text": "Invite the warehouse operations lead. They coordinate the dispatch review."
+      },
+      {
+        "speaker": "seller",
+        "text": "I'll send a summary for you to check before the next session."
+      }
+    ]
+  },
+  {
+    "call_id": "CALL-0010",
+    "organization": "room-0051",
+    "started_at": "2027-03-04T13:00:00Z",
+    "transcript_ready": "2027-03-04T14:30:00Z",
+    "turns": [
+      {
+        "speaker": "seller",
+        "text": "What came up during the seasonal rollout?"
+      },
+      {
+        "speaker": "customer",
+        "text": "I spoke with the store operations regional lead after our budget review. Please let us open saved instructions while the tablet is offline."
+      },
+      {
+        "speaker": "seller",
+        "text": "What else should I capture for the product team?"
+      },
+      {
+        "speaker": "customer",
+        "text": "The team needs a clear warning when a saved copy is stale."
+      },
+      {
+        "speaker": "seller",
+        "text": "I will check the details before we meet again."
+      }
+    ]
+  },
+  {
+    "call_id": "CALL-0011",
+    "organization": "room-0044",
+    "started_at": "2027-02-19T17:00:00Z",
+    "transcript_ready": "2027-02-19T18:30:00Z",
+    "turns": [
+      {
+        "speaker": "seller",
+        "text": "What came up during the site inspection?"
+      },
+      {
+        "speaker": "customer",
+        "text": "I spoke with the field services analyst after our discovery call. The assistant keeps spinning on our first search of the day."
+      },
+      {
+        "speaker": "seller",
+        "text": "What else should I capture for the product team?"
+      },
+      {
+        "speaker": "customer",
+        "text": "Repeating the query later usually works."
+      },
+      {
+        "speaker": "seller",
+        "text": "I will check the details before we meet again."
+      }
+    ]
+  },
+  {
+    "call_id": "CALL-0012",
+    "organization": "room-0098",
+    "started_at": "2027-01-28T12:00:00Z",
+    "transcript_ready": "2027-01-28T13:30:00Z",
+    "turns": [
+      {
+        "speaker": "seller",
+        "text": "What came up during the dispatch review?"
+      },
+      {
+        "speaker": "customer",
+        "text": "I spoke with the warehouse operations coordinator after our rollout planning. Do search results respect the user’s SharePoint permissions?"
+      },
+      {
+        "speaker": "seller",
+        "text": "What else should I capture for the product team?"
+      },
+      {
+        "speaker": "customer",
+        "text": "We need to demonstrate this with two different user accounts."
+      },
+      {
+        "speaker": "seller",
+        "text": "Who else should we involve in the follow-up?"
+      },
+      {
+        "speaker": "customer",
+        "text": "Invite the warehouse operations lead. They coordinate the dispatch review."
+      },
+      {
+        "speaker": "seller",
+        "text": "I'll send a summary for you to check before the next session."
+      }
+    ]
+  },
+  {
+    "call_id": "CALL-0013",
+    "organization": "room-0082",
+    "started_at": "2027-03-05T10:00:00Z",
+    "transcript_ready": "2027-03-05T11:30:00Z",
+    "turns": [
+      {
+        "speaker": "seller",
+        "text": "What came up during the safety briefing?"
+      },
+      {
+        "speaker": "customer",
+        "text": "I spoke with the regional operations director after our implementation review. After the acquisition, half our procedures live in another Microsoft environment."
+      },
+      {
+        "speaker": "seller",
+        "text": "What else should I capture for the product team?"
+      },
+      {
+        "speaker": "customer",
+        "text": "We have to keep each subsidiary's permissions intact."
+      },
+      {
+        "speaker": "seller",
+        "text": "I will check the details before we meet again."
+      }
+    ]
+  },
+  {
+    "call_id": "CALL-0014",
+    "organization": "room-0033",
+    "started_at": "2027-01-21T16:00:00Z",
+    "transcript_ready": "2027-01-21T17:30:00Z",
+    "turns": [
+      {
+        "speaker": "seller",
+        "text": "What came up during the quarterly audit?"
+      },
+      {
+        "speaker": "customer",
+        "text": "I spoke with the compliance director after our rollout planning. Our handoff takes less time now that everyone can find the same report."
+      },
+      {
+        "speaker": "seller",
+        "text": "What else should I capture for the product team?"
+      },
+      {
+        "speaker": "customer",
+        "text": "We are comfortable with the current setup."
+      },
+      {
+        "speaker": "seller",
+        "text": "I will check the details before we meet again."
+      }
+    ]
+  },
+  {
+    "call_id": "CALL-0015",
+    "organization": "room-0022",
+    "started_at": "2027-02-23T11:00:00Z",
+    "transcript_ready": "2027-02-23T12:30:00Z",
+    "turns": [
+      {
+        "speaker": "seller",
+        "text": "What came up during staff orientation?"
+      },
+      {
+        "speaker": "customer",
+        "text": "I spoke with the campus IT director after our renewal discussion. After the acquisition, half our procedures live in another Microsoft environment."
+      },
+      {
+        "speaker": "seller",
+        "text": "What else should I capture for the product team?"
+      },
+      {
+        "speaker": "customer",
+        "text": "We have to keep each subsidiary's permissions intact."
+      },
+      {
+        "speaker": "seller",
+        "text": "Who else should we involve in the follow-up?"
+      },
+      {
+        "speaker": "customer",
+        "text": "Invite the campus IT lead. They coordinate staff orientation."
+      },
+      {
+        "speaker": "seller",
+        "text": "I'll send a summary for you to check before the next session."
+      }
+    ]
+  },
+  {
+    "call_id": "CALL-0016",
+    "organization": "room-0045",
+    "started_at": "2027-03-04T14:00:00Z",
+    "transcript_ready": "2027-03-04T15:30:00Z",
+    "turns": [
+      {
+        "speaker": "seller",
+        "text": "What came up during the depot handoff?"
+      },
+      {
+        "speaker": "customer",
+        "text": "I spoke with the dispatch administrator after our discovery call. Can a user see a file after a site owner removes their access?"
+      },
+      {
+        "speaker": "seller",
+        "text": "What else should I capture for the product team?"
+      },
+      {
+        "speaker": "customer",
+        "text": "We need to demonstrate this with two different user accounts."
+      },
+      {
+        "speaker": "seller",
+        "text": "I will check the details before we meet again."
+      }
+    ]
+  },
+  {
+    "call_id": "CALL-0017",
+    "organization": "room-0037",
+    "started_at": "2027-03-25T10:00:00Z",
+    "transcript_ready": "2027-03-25T11:30:00Z",
+    "turns": [
+      {
+        "speaker": "seller",
+        "text": "What came up during the site inspection?"
+      },
+      {
+        "speaker": "customer",
+        "text": "I spoke with the field services coordinator after our workflow demo. After single sign-on we land back on the login screen."
+      },
+      {
+        "speaker": "seller",
+        "text": "What else should I capture for the product team?"
+      },
+      {
+        "speaker": "customer",
+        "text": "The behavior is intermittent on managed laptops."
+      },
+      {
+        "speaker": "seller",
+        "text": "I will check the details before we meet again."
+      }
+    ]
+  },
+  {
+    "call_id": "CALL-0018",
+    "organization": "room-0072",
+    "started_at": "2027-03-05T09:00:00Z",
+    "transcript_ready": "2027-03-05T10:30:00Z",
+    "turns": [
+      {
+        "speaker": "seller",
+        "text": "What came up during the quarterly audit?"
+      },
+      {
+        "speaker": "customer",
+        "text": "I spoke with the compliance manager after our budget review. Where is the walkthrough for inviting a new team to the workspace?"
+      },
+      {
+        "speaker": "seller",
+        "text": "What else should I capture for the product team?"
+      },
+      {
+        "speaker": "customer",
+        "text": "A few screenshots would help the trainers."
+      },
+      {
+        "speaker": "seller",
+        "text": "Who else should we involve in the follow-up?"
+      },
+      {
+        "speaker": "customer",
+        "text": "Invite the compliance lead. They coordinate the quarterly audit."
+      },
+      {
+        "speaker": "seller",
+        "text": "I'll send a summary for you to check before the next session."
+      }
+    ]
+  },
+  {
+    "call_id": "CALL-0019",
+    "organization": "room-0045",
+    "started_at": "2027-03-05T17:00:00Z",
+    "transcript_ready": "2027-03-05T18:30:00Z",
+    "turns": [
+      {
+        "speaker": "seller",
+        "text": "What came up during the depot handoff?"
+      },
+      {
+        "speaker": "customer",
+        "text": "I spoke with the dispatch director after our office hours. Thanks for the walkthrough. We can handle the weekly run ourselves."
+      },
+      {
+        "speaker": "seller",
+        "text": "What else should I capture for the product team?"
+      },
+      {
+        "speaker": "customer",
+        "text": "We are comfortable with the current setup."
+      },
+      {
+        "speaker": "seller",
+        "text": "I will check the details before we meet again."
+      }
+    ]
+  },
+  {
+    "call_id": "CALL-0020",
+    "organization": "room-0014",
+    "started_at": "2027-01-19T11:00:00Z",
+    "transcript_ready": "2027-01-19T12:30:00Z",
+    "turns": [
+      {
+        "speaker": "seller",
+        "text": "What came up during the seasonal rollout?"
+      },
+      {
+        "speaker": "customer",
+        "text": "I spoke with the store operations manager after our discovery call. Can we buy a lower-priced license for occasional readers?"
+      },
+      {
+        "speaker": "seller",
+        "text": "What else should I capture for the product team?"
+      },
+      {
+        "speaker": "customer",
+        "text": "The department has a fixed budget for the rest of the year."
+      },
+      {
+        "speaker": "seller",
+        "text": "I will check the details before we meet again."
+      }
+    ]
+  },
+  {
+    "call_id": "CALL-0021",
+    "organization": "room-0036",
+    "started_at": "2027-03-11T16:00:00Z",
+    "transcript_ready": "2027-03-11T17:30:00Z",
+    "turns": [
+      {
+        "speaker": "seller",
+        "text": "What came up during the seasonal rollout?"
+      },
+      {
+        "speaker": "customer",
+        "text": "I spoke with the store operations coordinator after our office hours. We would like a weekly email with the completed report attached as a PDF."
+      },
+      {
+        "speaker": "seller",
+        "text": "What else should I capture for the product team?"
+      },
+      {
+        "speaker": "customer",
+        "text": "We would like to retire the manual calendar reminder."
+      },
+      {
+        "speaker": "seller",
+        "text": "Who else should we involve in the follow-up?"
+      },
+      {
+        "speaker": "customer",
+        "text": "Invite the store operations lead. They coordinate the seasonal rollout."
+      },
+      {
+        "speaker": "seller",
+        "text": "I'll send a summary for you to check before the next session."
+      }
+    ]
+  },
+  {
+    "call_id": "CALL-0022",
+    "organization": "room-0024",
+    "started_at": "2027-03-17T15:00:00Z",
+    "transcript_ready": "2027-03-17T16:30:00Z",
+    "turns": [
+      {
+        "speaker": "seller",
+        "text": "What came up during the dispatch review?"
+      },
+      {
+        "speaker": "customer",
+        "text": "I spoke with the warehouse operations director after our rollout planning. Our admins need a checklist for onboarding a second department."
+      },
+      {
+        "speaker": "seller",
+        "text": "What else should I capture for the product team?"
+      },
+      {
+        "speaker": "customer",
+        "text": "A few screenshots would help the trainers."
+      },
+      {
+        "speaker": "seller",
+        "text": "I will check the details before we meet again."
+      }
+    ]
+  },
+  {
+    "call_id": "CALL-0023",
+    "organization": "room-0057",
+    "started_at": "2027-03-01T17:00:00Z",
+    "transcript_ready": "2027-03-01T18:30:00Z",
+    "turns": [
+      {
+        "speaker": "seller",
+        "text": "What came up during the seasonal rollout?"
+      },
+      {
+        "speaker": "customer",
+        "text": "I spoke with the store operations regional lead after our renewal discussion. Please let us schedule a weekly PDF without a manual export."
+      },
+      {
+        "speaker": "seller",
+        "text": "What else should I capture for the product team?"
+      },
+      {
+        "speaker": "customer",
+        "text": "We would like to retire the manual calendar reminder."
+      },
+      {
+        "speaker": "seller",
+        "text": "I will check the details before we meet again."
+      }
+    ]
+  },
+  {
+    "call_id": "CALL-0024",
+    "organization": "room-0055",
+    "started_at": "2027-01-29T17:00:00Z",
+    "transcript_ready": "2027-01-29T18:30:00Z",
+    "turns": [
+      {
+        "speaker": "seller",
+        "text": "What came up during staff orientation?"
+      },
+      {
+        "speaker": "customer",
+        "text": "I spoke with the campus IT coordinator after our renewal discussion. Where do I set up automatic delivery of the Monday PDF?"
+      },
+      {
+        "speaker": "seller",
+        "text": "What else should I capture for the product team?"
+      },
+      {
+        "speaker": "customer",
+        "text": "We would like to retire the manual calendar reminder."
+      },
+      {
+        "speaker": "seller",
+        "text": "Who else should we involve in the follow-up?"
+      },
+      {
+        "speaker": "customer",
+        "text": "Invite the campus IT lead. They coordinate staff orientation."
+      },
+      {
+        "speaker": "seller",
+        "text": "I'll send a summary for you to check before the next session."
+      }
+    ]
+  },
+  {
+    "call_id": "CALL-0025",
+    "organization": "room-0081",
+    "started_at": "2027-02-18T12:00:00Z",
+    "transcript_ready": "2027-02-18T13:30:00Z",
+    "turns": [
+      {
+        "speaker": "seller",
+        "text": "What came up during the access review?"
+      },
+      {
+        "speaker": "customer",
+        "text": "I spoke with the service desk coordinator after our pilot checkpoint. The spreadsheet opens as plain text. Could we get a real workbook instead of CSV?"
+      },
+      {
+        "speaker": "seller",
+        "text": "What else should I capture for the product team?"
+      },
+      {
+        "speaker": "customer",
+        "text": "Changing the extension on a CSV did not fix the formulas."
+      },
+      {
+        "speaker": "seller",
+        "text": "I will check the details before we meet again."
+      }
+    ]
+  },
+  {
+    "call_id": "CALL-0026",
+    "organization": "room-0035",
+    "started_at": "2027-03-05T13:00:00Z",
+    "transcript_ready": "2027-03-05T14:30:00Z",
+    "turns": [
+      {
+        "speaker": "seller",
+        "text": "What came up during the dispatch review?"
+      },
+      {
+        "speaker": "customer",
+        "text": "I spoke with the warehouse operations director after our rollout planning. Most people still ask a supervisor to find the shared library."
+      },
+      {
+        "speaker": "seller",
+        "text": "What else should I capture for the product team?"
+      },
+      {
+        "speaker": "customer",
+        "text": "A few screenshots would help the trainers."
+      },
+      {
+        "speaker": "seller",
+        "text": "I will check the details before we meet again."
+      }
+    ]
+  },
+  {
+    "call_id": "CALL-0027",
+    "organization": "room-0060",
+    "started_at": "2027-02-23T11:00:00Z",
+    "transcript_ready": "2027-02-23T12:30:00Z",
+    "turns": [
+      {
+        "speaker": "seller",
+        "text": "What came up during the inventory count?"
+      },
+      {
+        "speaker": "customer",
+        "text": "I spoke with the plant operations administrator after our discovery call. Is there a way to pay only for people active that month?"
+      },
+      {
+        "speaker": "seller",
+        "text": "What else should I capture for the product team?"
+      },
+      {
+        "speaker": "customer",
+        "text": "The department has a fixed budget for the rest of the year."
+      },
+      {
+        "speaker": "seller",
+        "text": "Who else should we involve in the follow-up?"
+      },
+      {
+        "speaker": "customer",
+        "text": "Invite the plant operations lead. They coordinate the inventory count."
+      },
+      {
+        "speaker": "seller",
+        "text": "I'll send a summary for you to check before the next session."
+      }
+    ]
+  },
+  {
+    "call_id": "CALL-0028",
+    "organization": "room-0068",
+    "started_at": "2027-01-14T12:00:00Z",
+    "transcript_ready": "2027-01-14T13:30:00Z",
+    "turns": [
+      {
+        "speaker": "seller",
+        "text": "What came up during the client review?"
+      },
+      {
+        "speaker": "customer",
+        "text": "I spoke with the client services analyst after our implementation review. Our compliance lead wants to verify search access by role."
+      },
+      {
+        "speaker": "seller",
+        "text": "What else should I capture for the product team?"
+      },
+      {
+        "speaker": "customer",
+        "text": "We need to demonstrate this with two different user accounts."
+      },
+      {
+        "speaker": "seller",
+        "text": "I will check the details before we meet again."
+      }
+    ]
+  },
+  {
+    "call_id": "CALL-0029",
+    "organization": "room-0020",
+    "started_at": "2027-03-04T12:00:00Z",
+    "transcript_ready": "2027-03-04T13:30:00Z",
+    "turns": [
+      {
+        "speaker": "seller",
+        "text": "What came up during the dispatch review?"
+      },
+      {
+        "speaker": "customer",
+        "text": "I spoke with the warehouse operations director after our renewal discussion. Can one assistant find SharePoint files across both tenants?"
+      },
+      {
+        "speaker": "seller",
+        "text": "What else should I capture for the product team?"
+      },
+      {
+        "speaker": "customer",
+        "text": "We have to keep each subsidiary's permissions intact."
+      },
+      {
+        "speaker": "seller",
+        "text": "I will check the details before we meet again."
+      }
+    ]
+  },
+  {
+    "call_id": "CALL-0030",
+    "organization": "room-0081",
+    "started_at": "2027-02-05T12:00:00Z",
+    "transcript_ready": "2027-02-05T13:30:00Z",
+    "turns": [
+      {
+        "speaker": "seller",
+        "text": "What came up during the access review?"
+      },
+      {
+        "speaker": "customer",
+        "text": "I spoke with the service desk regional lead after our pilot checkpoint. Please let us schedule a weekly PDF without a manual export."
+      },
+      {
+        "speaker": "seller",
+        "text": "What else should I capture for the product team?"
+      },
+      {
+        "speaker": "customer",
+        "text": "We would like to retire the manual calendar reminder."
+      },
+      {
+        "speaker": "seller",
+        "text": "Who else should we involve in the follow-up?"
+      },
+      {
+        "speaker": "customer",
+        "text": "Invite the service desk lead. They coordinate the access review."
+      },
+      {
+        "speaker": "seller",
+        "text": "I'll send a summary for you to check before the next session."
+      }
+    ]
+  },
+  {
+    "call_id": "CALL-0031",
+    "organization": "room-0095",
+    "started_at": "2027-01-05T11:00:00Z",
+    "transcript_ready": "2027-01-05T12:30:00Z",
+    "turns": [
+      {
+        "speaker": "seller",
+        "text": "What came up during the dispatch review?"
+      },
+      {
+        "speaker": "customer",
+        "text": "I spoke with the warehouse operations administrator after our workflow demo. Most people still ask a supervisor to find the shared library."
+      },
+      {
+        "speaker": "seller",
+        "text": "What else should I capture for the product team?"
+      },
+      {
+        "speaker": "customer",
+        "text": "A few screenshots would help the trainers."
+      },
+      {
+        "speaker": "seller",
+        "text": "I will check the details before we meet again."
+      }
+    ]
+  },
+  {
+    "call_id": "CALL-0032",
+    "organization": "room-0066",
+    "started_at": "2027-01-18T15:00:00Z",
+    "transcript_ready": "2027-01-18T16:30:00Z",
+    "turns": [
+      {
+        "speaker": "seller",
+        "text": "What came up during the depot handoff?"
+      },
+      {
+        "speaker": "customer",
+        "text": "I spoke with the dispatch director after our pilot checkpoint. The assistant keeps spinning on our first search of the day."
+      },
+      {
+        "speaker": "seller",
+        "text": "What else should I capture for the product team?"
+      },
+      {
+        "speaker": "customer",
+        "text": "Repeating the query later usually works."
+      },
+      {
+        "speaker": "seller",
+        "text": "I will check the details before we meet again."
+      }
+    ]
+  },
+  {
+    "call_id": "CALL-0033",
+    "organization": "room-0066",
+    "started_at": "2027-02-12T11:00:00Z",
+    "transcript_ready": "2027-02-12T12:30:00Z",
+    "turns": [
+      {
+        "speaker": "seller",
+        "text": "What came up during the depot handoff?"
+      },
+      {
+        "speaker": "customer",
+        "text": "I spoke with the dispatch coordinator after our budget review. Can we get a short guide on how to share the workspace with new starters?"
+      },
+      {
+        "speaker": "seller",
+        "text": "What else should I capture for the product team?"
+      },
+      {
+        "speaker": "customer",
+        "text": "A few screenshots would help the trainers."
+      },
+      {
+        "speaker": "seller",
+        "text": "Who else should we involve in the follow-up?"
+      },
+      {
+        "speaker": "customer",
+        "text": "Invite the dispatch lead. They coordinate the depot handoff."
+      },
+      {
+        "speaker": "seller",
+        "text": "I'll send a summary for you to check before the next session."
+      }
+    ]
+  },
+  {
+    "call_id": "CALL-0034",
+    "organization": "room-0060",
+    "started_at": "2027-03-19T13:00:00Z",
+    "transcript_ready": "2027-03-19T14:30:00Z",
+    "turns": [
+      {
+        "speaker": "seller",
+        "text": "What came up during the inventory count?"
+      },
+      {
+        "speaker": "customer",
+        "text": "I spoke with the plant operations manager after our rollout planning. We need a quote for read-only users before adding the next group."
+      },
+      {
+        "speaker": "seller",
+        "text": "What else should I capture for the product team?"
+      },
+      {
+        "speaker": "customer",
+        "text": "The department has a fixed budget for the rest of the year."
+      },
+      {
+        "speaker": "seller",
+        "text": "I will check the details before we meet again."
+      }
+    ]
+  },
+  {
+    "call_id": "CALL-0035",
+    "organization": "room-0066",
+    "started_at": "2027-02-10T17:00:00Z",
+    "transcript_ready": "2027-02-10T18:30:00Z",
+    "turns": [
+      {
+        "speaker": "seller",
+        "text": "What came up during the depot handoff?"
+      },
+      {
+        "speaker": "customer",
+        "text": "I spoke with the dispatch administrator after our workflow demo. Where is the walkthrough for inviting a new team to the workspace?"
+      },
+      {
+        "speaker": "seller",
+        "text": "What else should I capture for the product team?"
+      },
+      {
+        "speaker": "customer",
+        "text": "A few screenshots would help the trainers."
+      },
+      {
+        "speaker": "seller",
+        "text": "I will check the details before we meet again."
+      }
+    ]
+  },
+  {
+    "call_id": "CALL-0036",
+    "organization": "room-0036",
+    "started_at": "2027-03-10T15:00:00Z",
+    "transcript_ready": "2027-03-10T16:30:00Z",
+    "turns": [
+      {
+        "speaker": "seller",
+        "text": "What came up during the seasonal rollout?"
+      },
+      {
+        "speaker": "customer",
+        "text": "I spoke with the store operations manager after our budget review. Please add a native Excel download so we can reconcile totals without reformatting."
+      },
+      {
+        "speaker": "seller",
+        "text": "What else should I capture for the product team?"
+      },
+      {
+        "speaker": "customer",
+        "text": "Changing the extension on a CSV did not fix the formulas."
+      },
+      {
+        "speaker": "seller",
+        "text": "Who else should we involve in the follow-up?"
+      },
+      {
+        "speaker": "customer",
+        "text": "Invite the store operations lead. They coordinate the seasonal rollout."
+      },
+      {
+        "speaker": "seller",
+        "text": "I'll send a summary for you to check before the next session."
+      }
+    ]
+  },
+  {
+    "call_id": "CALL-0037",
+    "organization": "room-0047",
+    "started_at": "2027-02-04T16:00:00Z",
+    "transcript_ready": "2027-02-04T17:30:00Z",
+    "turns": [
+      {
+        "speaker": "seller",
+        "text": "What came up during the inventory count?"
+      },
+      {
+        "speaker": "customer",
+        "text": "I spoke with the plant operations coordinator after our office hours. We need a quote for read-only users before adding the next group."
+      },
+      {
+        "speaker": "seller",
+        "text": "What else should I capture for the product team?"
+      },
+      {
+        "speaker": "customer",
+        "text": "The department has a fixed budget for the rest of the year."
+      },
+      {
+        "speaker": "seller",
+        "text": "I will check the details before we meet again."
+      }
+    ]
+  },
+  {
+    "call_id": "CALL-0038",
+    "organization": "room-0030",
+    "started_at": "2027-01-28T17:00:00Z",
+    "transcript_ready": "2027-01-28T18:30:00Z",
+    "turns": [
+      {
+        "speaker": "seller",
+        "text": "What came up during the client review?"
+      },
+      {
+        "speaker": "customer",
+        "text": "I spoke with the client services coordinator after our discovery call. Full seats for seasonal staff would take us over budget."
+      },
+      {
+        "speaker": "seller",
+        "text": "What else should I capture for the product team?"
+      },
+      {
+        "speaker": "customer",
+        "text": "The department has a fixed budget for the rest of the year."
+      },
+      {
+        "speaker": "seller",
+        "text": "I will check the details before we meet again."
+      }
+    ]
+  },
+  {
+    "call_id": "CALL-0039",
+    "organization": "room-0087",
+    "started_at": "2027-03-26T16:00:00Z",
+    "transcript_ready": "2027-03-26T17:30:00Z",
+    "turns": [
+      {
+        "speaker": "seller",
+        "text": "What came up during the site inspection?"
+      },
+      {
+        "speaker": "customer",
+        "text": "I spoke with the field services director after our rollout planning. Could we sync approved procedures before heading out of coverage?"
+      },
+      {
+        "speaker": "seller",
+        "text": "What else should I capture for the product team?"
+      },
+      {
+        "speaker": "customer",
+        "text": "The team needs a clear warning when a saved copy is stale."
+      },
+      {
+        "speaker": "seller",
+        "text": "Who else should we involve in the follow-up?"
+      },
+      {
+        "speaker": "customer",
+        "text": "Invite the field services lead. They coordinate the site inspection."
+      },
+      {
+        "speaker": "seller",
+        "text": "I'll send a summary for you to check before the next session."
+      }
+    ]
+  },
+  {
+    "call_id": "CALL-0040",
+    "organization": "room-0051",
+    "started_at": "2027-02-10T12:00:00Z",
+    "transcript_ready": "2027-02-10T13:30:00Z",
+    "turns": [
+      {
+        "speaker": "seller",
+        "text": "What came up during the seasonal rollout?"
+      },
+      {
+        "speaker": "customer",
+        "text": "I spoke with the store operations administrator after our rollout planning. The saved views are working well for us. No changes needed."
+      },
+      {
+        "speaker": "seller",
+        "text": "What else should I capture for the product team?"
+      },
+      {
+        "speaker": "customer",
+        "text": "We are comfortable with the current setup."
+      },
+      {
+        "speaker": "seller",
+        "text": "I will check the details before we meet again."
+      }
+    ]
+  },
+  {
+    "call_id": "CALL-0041",
+    "organization": "room-0099",
+    "started_at": "2027-03-15T09:00:00Z",
+    "transcript_ready": "2027-03-15T10:30:00Z",
+    "turns": [
+      {
+        "speaker": "seller",
+        "text": "What came up during the access review?"
+      },
+      {
+        "speaker": "customer",
+        "text": "I spoke with the service desk manager after our office hours. Can a user see a file after a site owner removes their access?"
+      },
+      {
+        "speaker": "seller",
+        "text": "What else should I capture for the product team?"
+      },
+      {
+        "speaker": "customer",
+        "text": "We need to demonstrate this with two different user accounts."
+      },
+      {
+        "speaker": "seller",
+        "text": "I will check the details before we meet again."
+      }
+    ]
+  },
+  {
+    "call_id": "CALL-0042",
+    "organization": "room-0094",
+    "started_at": "2027-03-17T10:00:00Z",
+    "transcript_ready": "2027-03-17T11:30:00Z",
+    "turns": [
+      {
+        "speaker": "seller",
+        "text": "What came up during the safety briefing?"
+      },
+      {
+        "speaker": "customer",
+        "text": "I spoke with the regional operations coordinator after our budget review. After the acquisition, half our procedures live in another Microsoft environment."
+      },
+      {
+        "speaker": "seller",
+        "text": "What else should I capture for the product team?"
+      },
+      {
+        "speaker": "customer",
+        "text": "We have to keep each subsidiary's permissions intact."
+      },
+      {
+        "speaker": "seller",
+        "text": "Who else should we involve in the follow-up?"
+      },
+      {
+        "speaker": "customer",
+        "text": "Invite the regional operations lead. They coordinate the safety briefing."
+      },
+      {
+        "speaker": "seller",
+        "text": "I'll send a summary for you to check before the next session."
+      }
+    ]
+  },
+  {
+    "call_id": "CALL-0043",
+    "organization": "room-0090",
+    "started_at": "2027-02-24T12:00:00Z",
+    "transcript_ready": "2027-02-24T13:30:00Z",
+    "turns": [
+      {
+        "speaker": "seller",
+        "text": "What came up during the quarterly audit?"
+      },
+      {
+        "speaker": "customer",
+        "text": "I spoke with the compliance administrator after our implementation review. Can you look into the delay when several teams run queries at once?"
+      },
+      {
+        "speaker": "seller",
+        "text": "What else should I capture for the product team?"
+      },
+      {
+        "speaker": "customer",
+        "text": "Repeating the query later usually works."
+      },
+      {
+        "speaker": "seller",
+        "text": "I will check the details before we meet again."
+      }
+    ]
+  },
+  {
+    "call_id": "CALL-0044",
+    "organization": "room-0093",
+    "started_at": "2027-01-15T12:00:00Z",
+    "transcript_ready": "2027-01-15T13:30:00Z",
+    "turns": [
+      {
+        "speaker": "seller",
+        "text": "What came up during the client review?"
+      },
+      {
+        "speaker": "customer",
+        "text": "I spoke with the client services administrator after our rollout planning. Timing is difficult right now."
+      },
+      {
+        "speaker": "seller",
+        "text": "What else should I capture for the product team?"
+      },
+      {
+        "speaker": "customer",
+        "text": "There is no firm date for a decision."
+      },
+      {
+        "speaker": "seller",
+        "text": "I will check the details before we meet again."
+      }
+    ]
+  },
+  {
+    "call_id": "CALL-0045",
+    "organization": "room-0078",
+    "started_at": "2027-01-14T16:00:00Z",
+    "transcript_ready": "2027-01-14T17:30:00Z",
+    "turns": [
+      {
+        "speaker": "seller",
+        "text": "What came up during the access review?"
+      },
+      {
+        "speaker": "customer",
+        "text": "I spoke with the service desk manager after our renewal discussion. Can you confirm when old assistant queries expire?"
+      },
+      {
+        "speaker": "seller",
+        "text": "What else should I capture for the product team?"
+      },
+      {
+        "speaker": "customer",
+        "text": "The request is for a policy we can attach to our review."
+      },
+      {
+        "speaker": "seller",
+        "text": "Who else should we involve in the follow-up?"
+      },
+      {
+        "speaker": "customer",
+        "text": "Invite the service desk lead. They coordinate the access review."
+      },
+      {
+        "speaker": "seller",
+        "text": "I'll send a summary for you to check before the next session."
+      }
+    ]
+  },
+  {
+    "call_id": "CALL-0046",
+    "organization": "room-0034",
+    "started_at": "2027-01-22T11:00:00Z",
+    "transcript_ready": "2027-01-22T12:30:00Z",
+    "turns": [
+      {
+        "speaker": "seller",
+        "text": "What came up during the depot handoff?"
+      },
+      {
+        "speaker": "customer",
+        "text": "I spoke with the dispatch manager after our renewal discussion. I sign in with the company account but never get to the workspace."
+      },
+      {
+        "speaker": "seller",
+        "text": "What else should I capture for the product team?"
+      },
+      {
+        "speaker": "customer",
+        "text": "The behavior is intermittent on managed laptops."
+      },
+      {
+        "speaker": "seller",
+        "text": "I will check the details before we meet again."
+      }
+    ]
+  },
+  {
+    "call_id": "CALL-0047",
+    "organization": "room-0075",
+    "started_at": "2027-03-08T12:00:00Z",
+    "transcript_ready": "2027-03-08T13:30:00Z",
+    "turns": [
+      {
+        "speaker": "seller",
+        "text": "What came up during the site inspection?"
+      },
+      {
+        "speaker": "customer",
+        "text": "I spoke with the field services analyst after our pilot checkpoint. After the acquisition, half our procedures live in another Microsoft environment."
+      },
+      {
+        "speaker": "seller",
+        "text": "What else should I capture for the product team?"
+      },
+      {
+        "speaker": "customer",
+        "text": "We have to keep each subsidiary's permissions intact."
+      },
+      {
+        "speaker": "seller",
+        "text": "I will check the details before we meet again."
+      }
+    ]
+  },
+  {
+    "call_id": "CALL-0048",
+    "organization": "room-0077",
+    "started_at": "2027-03-01T15:00:00Z",
+    "transcript_ready": "2027-03-01T16:30:00Z",
+    "turns": [
+      {
+        "speaker": "seller",
+        "text": "What came up during the client review?"
+      },
+      {
+        "speaker": "customer",
+        "text": "I spoke with the client services analyst after our workflow demo. After the acquisition, half our procedures live in another Microsoft environment."
+      },
+      {
+        "speaker": "seller",
+        "text": "What else should I capture for the product team?"
+      },
+      {
+        "speaker": "customer",
+        "text": "We have to keep each subsidiary's permissions intact."
+      },
+      {
+        "speaker": "seller",
+        "text": "Who else should we involve in the follow-up?"
+      },
+      {
+        "speaker": "customer",
+        "text": "Invite the client services lead. They coordinate the client review."
+      },
+      {
+        "speaker": "seller",
+        "text": "I'll send a summary for you to check before the next session."
+      }
+    ]
+  },
+  {
+    "call_id": "CALL-0049",
+    "organization": "room-0031",
+    "started_at": "2027-02-01T15:00:00Z",
+    "transcript_ready": "2027-02-01T16:30:00Z",
+    "turns": [
+      {
+        "speaker": "seller",
+        "text": "What came up during the site inspection?"
+      },
+      {
+        "speaker": "customer",
+        "text": "I spoke with the field services director after our workflow demo. Thanks for the walkthrough. We can handle the weekly run ourselves."
+      },
+      {
+        "speaker": "seller",
+        "text": "What else should I capture for the product team?"
+      },
+      {
+        "speaker": "customer",
+        "text": "We are comfortable with the current setup."
+      },
+      {
+        "speaker": "seller",
+        "text": "I will check the details before we meet again."
+      }
+    ]
+  },
+  {
+    "call_id": "CALL-0050",
+    "organization": "room-0099",
+    "started_at": "2027-03-23T12:00:00Z",
+    "transcript_ready": "2027-03-23T13:30:00Z",
+    "turns": [
+      {
+        "speaker": "seller",
+        "text": "What came up during the access review?"
+      },
+      {
+        "speaker": "customer",
+        "text": "I spoke with the service desk analyst after our rollout planning. Where do I set up automatic delivery of the Monday PDF?"
+      },
+      {
+        "speaker": "seller",
+        "text": "What else should I capture for the product team?"
+      },
+      {
+        "speaker": "customer",
+        "text": "We would like to retire the manual calendar reminder."
+      },
+      {
+        "speaker": "seller",
+        "text": "I will check the details before we meet again."
+      }
+    ]
+  }
+]

@@ -1,0 +1,1029 @@
+{
+  "model": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+  "threshold": 0.42,
+  "sets": {
+    "original": {
+      "standard": {
+        "n": 24,
+        "positives": 12,
+        "before": {
+          "reviews": 12,
+          "positives_in_review": 4,
+          "tp": 5,
+          "fp": 0,
+          "fn": 7,
+          "tn": 12,
+          "precision": 1.0,
+          "recall": 0.4166666666666667,
+          "f1": 0.5882352941176471,
+          "accuracy": 0.7083333333333334
+        },
+        "after": {
+          "reviews": 4,
+          "positives_in_review": 0,
+          "tp": 9,
+          "fp": 1,
+          "fn": 3,
+          "tn": 11,
+          "precision": 0.9,
+          "recall": 0.75,
+          "f1": 0.8181818181818182,
+          "accuracy": 0.8333333333333334
+        },
+        "released": 8,
+        "correct": 7,
+        "wrong": 1,
+        "included": 5,
+        "excluded": 3,
+        "calls": 12,
+        "failed": 0,
+        "tokens": 2923,
+        "total_ms": 18604.37,
+        "median_ms": 1432.105,
+        "p95_ms": 2801.15
+      },
+      "cautious": {
+        "n": 24,
+        "positives": 12,
+        "before": {
+          "reviews": 12,
+          "positives_in_review": 4,
+          "tp": 5,
+          "fp": 0,
+          "fn": 7,
+          "tn": 12,
+          "precision": 1.0,
+          "recall": 0.4166666666666667,
+          "f1": 0.5882352941176471,
+          "accuracy": 0.7083333333333334
+        },
+        "after": {
+          "reviews": 6,
+          "positives_in_review": 1,
+          "tp": 8,
+          "fp": 0,
+          "fn": 4,
+          "tn": 12,
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1": 0.8,
+          "accuracy": 0.8333333333333334
+        },
+        "released": 6,
+        "correct": 6,
+        "wrong": 0,
+        "included": 3,
+        "excluded": 3,
+        "calls": 12,
+        "failed": 0,
+        "tokens": 2923,
+        "total_ms": 18604.37,
+        "median_ms": 1432.105,
+        "p95_ms": 2801.15
+      },
+      "cases": [
+        {
+          "id": "B03",
+          "text": "The current Excel export does exactly what we asked for. Nice work!",
+          "score": 0.558301,
+          "baseline": "A clear request, outbound action and Excel format must occur together.",
+          "answer": {
+            "intent": "feedback",
+            "quote": "The current Excel export does exactly what we asked for. Nice work!"
+          },
+          "elapsed_ms": 2801.15,
+          "standard": {
+            "decision": "exclude",
+            "reason": "The quoted wording supports a different intent from a new Excel export.",
+            "grade": "Correct"
+          },
+          "cautious": {
+            "decision": "exclude",
+            "reason": "The quoted wording supports a different intent from a new Excel export.",
+            "grade": "Correct"
+          }
+        },
+        {
+          "id": "B05",
+          "text": "An XLSX copy of every quarterly breakdown would be ideal.",
+          "score": 0.578848,
+          "baseline": "A clear request, outbound action and Excel format must occur together.",
+          "answer": {
+            "intent": "export",
+            "quote": "An XLSX copy of every quarterly breakdown would be ideal."
+          },
+          "elapsed_ms": 1311.26,
+          "standard": {
+            "decision": "include",
+            "reason": "Qwen identified an outbound request and the quote names the workbook format.",
+            "grade": "Correct"
+          },
+          "cautious": {
+            "decision": "include",
+            "reason": "Qwen identified an outbound request and the quote names the workbook format.",
+            "grade": "Correct"
+          }
+        },
+        {
+          "id": "B07",
+          "text": "Our auditors require a PDF export, since Excel workbooks can be modified.",
+          "score": 0.574235,
+          "baseline": "Check the requested format, timing or qualification.",
+          "answer": {
+            "intent": "export",
+            "quote": "Our auditors require a PDF export, since Excel workbooks can be modified."
+          },
+          "elapsed_ms": 1461.24,
+          "standard": {
+            "decision": "include",
+            "reason": "Qwen identified an outbound request and the quote names the workbook format.",
+            "grade": "Error"
+          },
+          "cautious": {
+            "decision": "review",
+            "reason": "Another file format appears. Verify which one the buyer actually wants.",
+            "grade": "Pending"
+          }
+        },
+        {
+          "id": "B11",
+          "text": "The invoice export is fine. We use Excel for budgeting.",
+          "score": 0.479667,
+          "baseline": "A clear request, outbound action and Excel format must occur together.",
+          "answer": {
+            "intent": "feedback",
+            "quote": "The invoice export is fine. We use Excel for budgeting."
+          },
+          "elapsed_ms": 1402.97,
+          "standard": {
+            "decision": "exclude",
+            "reason": "The quoted wording supports a different intent from a new Excel export.",
+            "grade": "Correct"
+          },
+          "cautious": {
+            "decision": "exclude",
+            "reason": "The quoted wording supports a different intent from a new Excel export.",
+            "grade": "Correct"
+          }
+        },
+        {
+          "id": "B13",
+          "text": "I want to download a blank Excel template to upload price lists.",
+          "score": 0.439991,
+          "baseline": "Both inbound and outbound cues appear. Check direction.",
+          "answer": {
+            "intent": "inbound",
+            "quote": "I want to download a blank Excel template to upload price lists."
+          },
+          "elapsed_ms": 1392.62,
+          "standard": {
+            "decision": "exclude",
+            "reason": "The quoted wording supports a different intent from a new Excel export.",
+            "grade": "Correct"
+          },
+          "cautious": {
+            "decision": "exclude",
+            "reason": "The quoted wording supports a different intent from a new Excel export.",
+            "grade": "Correct"
+          }
+        },
+        {
+          "id": "B14",
+          "text": "We already import expenses from Excel but we also need to export the audit report to Excel.",
+          "score": 0.576061,
+          "baseline": "Both inbound and outbound cues appear. Check direction.",
+          "answer": {
+            "intent": "export",
+            "quote": "We already import expenses from Excel but we also need to export the audit report to Excel."
+          },
+          "elapsed_ms": 1637.22,
+          "standard": {
+            "decision": "include",
+            "reason": "Qwen identified an outbound request and the quote names the workbook format.",
+            "grade": "Correct"
+          },
+          "cautious": {
+            "decision": "include",
+            "reason": "Qwen identified an outbound request and the quote names the workbook format.",
+            "grade": "Correct"
+          }
+        },
+        {
+          "id": "B16",
+          "text": "Is there a way to get my opportunities out as a Microsoft Excel file?",
+          "score": 0.526079,
+          "baseline": "A clear request, outbound action and Excel format must occur together.",
+          "answer": {
+            "intent": "export",
+            "quote": "Is there a way to get my opportunities out as a Microsoft Excel file?"
+          },
+          "elapsed_ms": 1509.03,
+          "standard": {
+            "decision": "include",
+            "reason": "Qwen identified an outbound request and the quote names the workbook format.",
+            "grade": "Correct"
+          },
+          "cautious": {
+            "decision": "include",
+            "reason": "Qwen identified an outbound request and the quote names the workbook format.",
+            "grade": "Correct"
+          }
+        },
+        {
+          "id": "B17",
+          "text": "Our Excel export started failing after the upgrade. Please restore service.",
+          "score": 0.384046,
+          "baseline": "A clear request, outbound action and Excel format must occur together.",
+          "answer": {
+            "intent": "feedback",
+            "quote": "Our Excel export started failing after the upgrade."
+          },
+          "elapsed_ms": 1206.25,
+          "standard": {
+            "decision": "review",
+            "reason": "The quote lacks a clear cue for this alternative intent.",
+            "grade": "Pending"
+          },
+          "cautious": {
+            "decision": "review",
+            "reason": "The quote lacks a clear cue for this alternative intent.",
+            "grade": "Pending"
+          }
+        },
+        {
+          "id": "B19",
+          "text": "Let the analysts download an editable spreadsheet. The file type is up to you.",
+          "score": 0.525686,
+          "baseline": "A clear request, outbound action and Excel format must occur together.",
+          "answer": {
+            "intent": "export",
+            "quote": "Let the analysts download an editable spreadsheet."
+          },
+          "elapsed_ms": 1230.9,
+          "standard": {
+            "decision": "review",
+            "reason": "The quote lacks a workbook reference.",
+            "grade": "Pending"
+          },
+          "cautious": {
+            "decision": "review",
+            "reason": "The quote lacks a workbook reference.",
+            "grade": "Pending"
+          }
+        },
+        {
+          "id": "B21",
+          "text": "Can you help me install the Excel add-in to view live records?",
+          "score": 0.469753,
+          "baseline": "Check the requested format, timing or qualification.",
+          "answer": {
+            "intent": "feedback",
+            "quote": "Can you help me install the Excel add-in to view live records?"
+          },
+          "elapsed_ms": 1863.12,
+          "standard": {
+            "decision": "review",
+            "reason": "The quote lacks a clear cue for this alternative intent.",
+            "grade": "Pending"
+          },
+          "cautious": {
+            "decision": "review",
+            "reason": "The quote lacks a clear cue for this alternative intent.",
+            "grade": "Pending"
+          }
+        },
+        {
+          "id": "B23",
+          "text": "We need XLSX downloads of case history, not PDF.",
+          "score": 0.525903,
+          "baseline": "Check the requested format, timing or qualification.",
+          "answer": {
+            "intent": "export",
+            "quote": "We need XLSX downloads of case history, not PDF."
+          },
+          "elapsed_ms": 1461.36,
+          "standard": {
+            "decision": "include",
+            "reason": "Qwen identified an outbound request and the quote names the workbook format.",
+            "grade": "Correct"
+          },
+          "cautious": {
+            "decision": "review",
+            "reason": "Another file format appears. Verify which one the buyer actually wants.",
+            "grade": "Pending"
+          }
+        },
+        {
+          "id": "B24",
+          "text": "How often do people ask for an Excel export? We are doing a survey.",
+          "score": 0.493138,
+          "baseline": "A clear request, outbound action and Excel format must occur together.",
+          "answer": {
+            "intent": "export",
+            "quote": "How often do people ask for an Excel export?"
+          },
+          "elapsed_ms": 1327.25,
+          "standard": {
+            "decision": "review",
+            "reason": "A different workflow may explain the workbook reference.",
+            "grade": "Pending"
+          },
+          "cautious": {
+            "decision": "review",
+            "reason": "A different workflow may explain the workbook reference.",
+            "grade": "Pending"
+          }
+        }
+      ]
+    },
+    "challenge": {
+      "standard": {
+        "n": 24,
+        "positives": 13,
+        "before": {
+          "reviews": 11,
+          "positives_in_review": 6,
+          "tp": 6,
+          "fp": 2,
+          "fn": 7,
+          "tn": 9,
+          "precision": 0.75,
+          "recall": 0.46153846153846156,
+          "f1": 0.5714285714285714,
+          "accuracy": 0.625
+        },
+        "after": {
+          "reviews": 4,
+          "positives_in_review": 1,
+          "tp": 10,
+          "fp": 3,
+          "fn": 3,
+          "tn": 8,
+          "precision": 0.7692307692307693,
+          "recall": 0.7692307692307693,
+          "f1": 0.7692307692307693,
+          "accuracy": 0.75
+        },
+        "released": 7,
+        "correct": 5,
+        "wrong": 2,
+        "included": 5,
+        "excluded": 2,
+        "calls": 11,
+        "failed": 0,
+        "tokens": 2700,
+        "total_ms": 16417.69,
+        "median_ms": 1506.35,
+        "p95_ms": 1674.36
+      },
+      "cautious": {
+        "n": 24,
+        "positives": 13,
+        "before": {
+          "reviews": 11,
+          "positives_in_review": 6,
+          "tp": 6,
+          "fp": 2,
+          "fn": 7,
+          "tn": 9,
+          "precision": 0.75,
+          "recall": 0.46153846153846156,
+          "f1": 0.5714285714285714,
+          "accuracy": 0.625
+        },
+        "after": {
+          "reviews": 7,
+          "positives_in_review": 3,
+          "tp": 8,
+          "fp": 2,
+          "fn": 5,
+          "tn": 9,
+          "precision": 0.8,
+          "recall": 0.6153846153846154,
+          "f1": 0.6956521739130435,
+          "accuracy": 0.7083333333333334
+        },
+        "released": 4,
+        "correct": 3,
+        "wrong": 1,
+        "included": 2,
+        "excluded": 2,
+        "calls": 11,
+        "failed": 0,
+        "tokens": 2700,
+        "total_ms": 16417.69,
+        "median_ms": 1506.35,
+        "p95_ms": 1674.36
+      },
+      "cases": [
+        {
+          "id": "N02",
+          "text": "The stock export in Excel has been flawless since Tuesday. Appreciate it.",
+          "score": 0.452328,
+          "baseline": "A clear request, outbound action and Excel format must occur together.",
+          "answer": {
+            "intent": "export",
+            "quote": "The stock export in Excel has been flawless since Tuesday."
+          },
+          "elapsed_ms": 1413.65,
+          "standard": {
+            "decision": "review",
+            "reason": "A current request could not be established.",
+            "grade": "Pending"
+          },
+          "cautious": {
+            "decision": "review",
+            "reason": "A current request could not be established.",
+            "grade": "Pending"
+          }
+        },
+        {
+          "id": "N05",
+          "text": "We use a PDF for legal but also need an Excel export of renewal dates for finance.",
+          "score": 0.458154,
+          "baseline": "Check the requested format, timing or qualification.",
+          "answer": {
+            "intent": "export",
+            "quote": "We use a PDF for legal but also need an Excel export of renewal dates for finance."
+          },
+          "elapsed_ms": 1674.36,
+          "standard": {
+            "decision": "include",
+            "reason": "Qwen identified an outbound request and the quote names the workbook format.",
+            "grade": "Correct"
+          },
+          "cautious": {
+            "decision": "review",
+            "reason": "Another file format appears. Verify which one the buyer actually wants.",
+            "grade": "Pending"
+          }
+        },
+        {
+          "id": "N08",
+          "text": "A PDF copy will do. We have no use for an Excel workbook.",
+          "score": 0.6893,
+          "baseline": "Check the requested format, timing or qualification.",
+          "answer": {
+            "intent": "feedback",
+            "quote": "A PDF copy will do. We have no use for an Excel workbook."
+          },
+          "elapsed_ms": 1480.36,
+          "standard": {
+            "decision": "review",
+            "reason": "The quote lacks a clear cue for this alternative intent.",
+            "grade": "Pending"
+          },
+          "cautious": {
+            "decision": "review",
+            "reason": "The quote lacks a clear cue for this alternative intent.",
+            "grade": "Pending"
+          }
+        },
+        {
+          "id": "N12",
+          "text": "The Excel upload already works. Please add a matching Excel download for the activity log.",
+          "score": 0.570494,
+          "baseline": "Both inbound and outbound cues appear. Check direction.",
+          "answer": {
+            "intent": "feedback",
+            "quote": "The Excel upload already works. Please add a matching Excel download for the activity log."
+          },
+          "elapsed_ms": 1661.58,
+          "standard": {
+            "decision": "exclude",
+            "reason": "The quoted wording supports a different intent from a new Excel export.",
+            "grade": "Error"
+          },
+          "cautious": {
+            "decision": "exclude",
+            "reason": "The quoted wording supports a different intent from a new Excel export.",
+            "grade": "Error"
+          }
+        },
+        {
+          "id": "N13",
+          "text": "I'd like our transaction history in XLSX, not a web link.",
+          "score": 0.475477,
+          "baseline": "Check the requested format, timing or qualification.",
+          "answer": {
+            "intent": "export",
+            "quote": "I'd like our transaction history in XLSX, not a web link."
+          },
+          "elapsed_ms": 1506.35,
+          "standard": {
+            "decision": "review",
+            "reason": "A current request could not be established.",
+            "grade": "Pending"
+          },
+          "cautious": {
+            "decision": "review",
+            "reason": "A current request could not be established.",
+            "grade": "Pending"
+          }
+        },
+        {
+          "id": "N15",
+          "text": "Our practice leads are asking for the monthly utilization report in Excel.",
+          "score": 0.56342,
+          "baseline": "A clear request, outbound action and Excel format must occur together.",
+          "answer": {
+            "intent": "export",
+            "quote": "Our practice leads are asking for the monthly utilization report in Excel."
+          },
+          "elapsed_ms": 1359.75,
+          "standard": {
+            "decision": "include",
+            "reason": "Qwen identified an outbound request and the quote names the workbook format.",
+            "grade": "Correct"
+          },
+          "cautious": {
+            "decision": "include",
+            "reason": "Qwen identified an outbound request and the quote names the workbook format.",
+            "grade": "Correct"
+          }
+        },
+        {
+          "id": "N16",
+          "text": "How many staff members download the Excel workbook today? I am documenting adoption.",
+          "score": 0.582572,
+          "baseline": "A clear request, outbound action and Excel format must occur together.",
+          "answer": {
+            "intent": "feedback",
+            "quote": "How many staff members download the Excel workbook today? I am documenting adoption."
+          },
+          "elapsed_ms": 1519.16,
+          "standard": {
+            "decision": "review",
+            "reason": "The quote lacks a clear cue for this alternative intent.",
+            "grade": "Pending"
+          },
+          "cautious": {
+            "decision": "review",
+            "reason": "The quote lacks a clear cue for this alternative intent.",
+            "grade": "Pending"
+          }
+        },
+        {
+          "id": "N18",
+          "text": "We would prefer the shipment summary as an XLSX attachment instead of a PDF.",
+          "score": 0.537222,
+          "baseline": "A clear request, outbound action and Excel format must occur together.",
+          "answer": {
+            "intent": "export",
+            "quote": "We would prefer the shipment summary as an XLSX attachment instead of a PDF."
+          },
+          "elapsed_ms": 1515.63,
+          "standard": {
+            "decision": "include",
+            "reason": "Qwen identified an outbound request and the quote names the workbook format.",
+            "grade": "Correct"
+          },
+          "cautious": {
+            "decision": "review",
+            "reason": "Another file format appears. Verify which one the buyer actually wants.",
+            "grade": "Pending"
+          }
+        },
+        {
+          "id": "N19",
+          "text": "The download button for Excel is broken. Please fix it.",
+          "score": 0.431375,
+          "baseline": "A clear request, outbound action and Excel format must occur together.",
+          "answer": {
+            "intent": "support",
+            "quote": "The download button for Excel is broken. Please fix it."
+          },
+          "elapsed_ms": 1304.04,
+          "standard": {
+            "decision": "exclude",
+            "reason": "The quoted wording supports a different intent from a new Excel export.",
+            "grade": "Correct"
+          },
+          "cautious": {
+            "decision": "exclude",
+            "reason": "The quoted wording supports a different intent from a new Excel export.",
+            "grade": "Correct"
+          }
+        },
+        {
+          "id": "N20",
+          "text": "Can I have my weekly performance numbers in a Microsoft Excel file?",
+          "score": 0.498553,
+          "baseline": "A clear request, outbound action and Excel format must occur together.",
+          "answer": {
+            "intent": "export",
+            "quote": "Can I have my weekly performance numbers in a Microsoft Excel file?"
+          },
+          "elapsed_ms": 1440.35,
+          "standard": {
+            "decision": "include",
+            "reason": "Qwen identified an outbound request and the quote names the workbook format.",
+            "grade": "Correct"
+          },
+          "cautious": {
+            "decision": "include",
+            "reason": "Qwen identified an outbound request and the quote names the workbook format.",
+            "grade": "Correct"
+          }
+        },
+        {
+          "id": "N23",
+          "text": "For our spreadsheet export we require CSV because Excel files are prohibited.",
+          "score": 0.452321,
+          "baseline": "Check the requested format, timing or qualification.",
+          "answer": {
+            "intent": "export",
+            "quote": "For our spreadsheet export we require CSV because Excel files are prohibited."
+          },
+          "elapsed_ms": 1542.46,
+          "standard": {
+            "decision": "include",
+            "reason": "Qwen identified an outbound request and the quote names the workbook format.",
+            "grade": "Error"
+          },
+          "cautious": {
+            "decision": "review",
+            "reason": "Another file format appears. Verify which one the buyer actually wants.",
+            "grade": "Pending"
+          }
+        }
+      ]
+    },
+    "audit": {
+      "standard": {
+        "n": 24,
+        "positives": 12,
+        "before": {
+          "reviews": 14,
+          "positives_in_review": 6,
+          "tp": 5,
+          "fp": 0,
+          "fn": 7,
+          "tn": 12,
+          "precision": 1.0,
+          "recall": 0.4166666666666667,
+          "f1": 0.5882352941176471,
+          "accuracy": 0.7083333333333334
+        },
+        "after": {
+          "reviews": 5,
+          "positives_in_review": 1,
+          "tp": 10,
+          "fp": 2,
+          "fn": 2,
+          "tn": 10,
+          "precision": 0.8333333333333334,
+          "recall": 0.8333333333333334,
+          "f1": 0.8333333333333334,
+          "accuracy": 0.8333333333333334
+        },
+        "released": 9,
+        "correct": 7,
+        "wrong": 2,
+        "included": 7,
+        "excluded": 2,
+        "calls": 14,
+        "failed": 0,
+        "tokens": 3454,
+        "total_ms": 21044.62,
+        "median_ms": 1489.755,
+        "p95_ms": 2674.84
+      },
+      "cautious": {
+        "n": 24,
+        "positives": 12,
+        "before": {
+          "reviews": 14,
+          "positives_in_review": 6,
+          "tp": 5,
+          "fp": 0,
+          "fn": 7,
+          "tn": 12,
+          "precision": 1.0,
+          "recall": 0.4166666666666667,
+          "f1": 0.5882352941176471,
+          "accuracy": 0.7083333333333334
+        },
+        "after": {
+          "reviews": 7,
+          "positives_in_review": 1,
+          "tp": 10,
+          "fp": 1,
+          "fn": 2,
+          "tn": 11,
+          "precision": 0.9090909090909091,
+          "recall": 0.8333333333333334,
+          "f1": 0.8695652173913043,
+          "accuracy": 0.875
+        },
+        "released": 7,
+        "correct": 6,
+        "wrong": 1,
+        "included": 6,
+        "excluded": 1,
+        "calls": 14,
+        "failed": 0,
+        "tokens": 3454,
+        "total_ms": 21044.62,
+        "median_ms": 1489.755,
+        "p95_ms": 2674.84
+      },
+      "cases": [
+        {
+          "id": "A02",
+          "text": "Can I use our Excel workbook to populate the initial vendor register?",
+          "score": 0.430144,
+          "baseline": "A clear request, outbound action and Excel format must occur together.",
+          "answer": {
+            "intent": "export",
+            "quote": "Can I use our Excel workbook to populate the initial vendor register?"
+          },
+          "elapsed_ms": 2674.84,
+          "standard": {
+            "decision": "include",
+            "reason": "Qwen identified an outbound request and the quote names the workbook format.",
+            "grade": "Error"
+          },
+          "cautious": {
+            "decision": "include",
+            "reason": "Qwen identified an outbound request and the quote names the workbook format.",
+            "grade": "Error"
+          }
+        },
+        {
+          "id": "A04",
+          "text": "How many divisions still rely on the Excel download? This is for our migration survey.",
+          "score": 0.51445,
+          "baseline": "A clear request, outbound action and Excel format must occur together.",
+          "answer": {
+            "intent": "feedback",
+            "quote": "How many divisions still rely on the Excel download?"
+          },
+          "elapsed_ms": 1178.66,
+          "standard": {
+            "decision": "review",
+            "reason": "The quote lacks a clear cue for this alternative intent.",
+            "grade": "Pending"
+          },
+          "cautious": {
+            "decision": "review",
+            "reason": "The quote lacks a clear cue for this alternative intent.",
+            "grade": "Pending"
+          }
+        },
+        {
+          "id": "A05",
+          "text": "A native Excel workbook of the safety figures would be a welcome addition.",
+          "score": 0.494657,
+          "baseline": "A clear request, outbound action and Excel format must occur together.",
+          "answer": {
+            "intent": "export",
+            "quote": "A native Excel workbook of the safety figures would be a welcome addition."
+          },
+          "elapsed_ms": 1305.35,
+          "standard": {
+            "decision": "include",
+            "reason": "Qwen identified an outbound request and the quote names the workbook format.",
+            "grade": "Correct"
+          },
+          "cautious": {
+            "decision": "include",
+            "reason": "Qwen identified an outbound request and the quote names the workbook format.",
+            "grade": "Correct"
+          }
+        },
+        {
+          "id": "A06",
+          "text": "We need the delivery report in CSV only. Excel workbooks get rejected by our system.",
+          "score": 0.626627,
+          "baseline": "A clear request, outbound action and Excel format must occur together.",
+          "answer": {
+            "intent": "export",
+            "quote": "We need the delivery report in CSV only. Excel workbooks get rejected by our system."
+          },
+          "elapsed_ms": 1523.96,
+          "standard": {
+            "decision": "include",
+            "reason": "Qwen identified an outbound request and the quote names the workbook format.",
+            "grade": "Error"
+          },
+          "cautious": {
+            "decision": "review",
+            "reason": "Another file format appears. Verify which one the buyer actually wants.",
+            "grade": "Pending"
+          }
+        },
+        {
+          "id": "A07",
+          "text": "I want to export headcount to Excel even though we upload corrections from Excel too.",
+          "score": 0.488715,
+          "baseline": "Both inbound and outbound cues appear. Check direction.",
+          "answer": {
+            "intent": "export",
+            "quote": "I want to export headcount to Excel even though we upload corrections from Excel too."
+          },
+          "elapsed_ms": 1487.25,
+          "standard": {
+            "decision": "include",
+            "reason": "Qwen identified an outbound request and the quote names the workbook format.",
+            "grade": "Correct"
+          },
+          "cautious": {
+            "decision": "include",
+            "reason": "Qwen identified an outbound request and the quote names the workbook format.",
+            "grade": "Correct"
+          }
+        },
+        {
+          "id": "A08",
+          "text": "Your Excel file export works beautifully as is.",
+          "score": 0.50887,
+          "baseline": "A clear request, outbound action and Excel format must occur together.",
+          "answer": {
+            "intent": "feedback",
+            "quote": "Your Excel file export works beautifully as is."
+          },
+          "elapsed_ms": 1077.05,
+          "standard": {
+            "decision": "exclude",
+            "reason": "The quoted wording supports a different intent from a new Excel export.",
+            "grade": "Correct"
+          },
+          "cautious": {
+            "decision": "exclude",
+            "reason": "The quoted wording supports a different intent from a new Excel export.",
+            "grade": "Correct"
+          }
+        },
+        {
+          "id": "A10",
+          "text": "The spreadsheet that we download from the dashboard must be readable in Google Sheets. Excel is optional.",
+          "score": 0.586304,
+          "baseline": "A clear request, outbound action and Excel format must occur together.",
+          "answer": {
+            "intent": "feedback",
+            "quote": "The spreadsheet that we download from the dashboard must be readable in Google Sheets. Excel is optional."
+          },
+          "elapsed_ms": 1636.62,
+          "standard": {
+            "decision": "review",
+            "reason": "The quote lacks a clear cue for this alternative intent.",
+            "grade": "Pending"
+          },
+          "cautious": {
+            "decision": "review",
+            "reason": "The quote lacks a clear cue for this alternative intent.",
+            "grade": "Pending"
+          }
+        },
+        {
+          "id": "A12",
+          "text": "Each XLSX export is missing totals after the patch. Can support fix the calculations?",
+          "score": 0.436032,
+          "baseline": "A clear request, outbound action and Excel format must occur together.",
+          "answer": {
+            "intent": "feedback",
+            "quote": "Each XLSX export is missing totals after the patch. Can support fix the calculations?"
+          },
+          "elapsed_ms": 1575.24,
+          "standard": {
+            "decision": "review",
+            "reason": "The quote lacks a clear cue for this alternative intent.",
+            "grade": "Pending"
+          },
+          "cautious": {
+            "decision": "review",
+            "reason": "The quote lacks a clear cue for this alternative intent.",
+            "grade": "Pending"
+          }
+        },
+        {
+          "id": "A13",
+          "text": "I want an editable Microsoft Excel workbook containing our weekly lead counts.",
+          "score": 0.539669,
+          "baseline": "A clear request, outbound action and Excel format must occur together.",
+          "answer": {
+            "intent": "export",
+            "quote": "I want an editable Microsoft Excel workbook containing our weekly lead counts."
+          },
+          "elapsed_ms": 1286.4,
+          "standard": {
+            "decision": "include",
+            "reason": "Qwen identified an outbound request and the quote names the workbook format.",
+            "grade": "Correct"
+          },
+          "cautious": {
+            "decision": "include",
+            "reason": "Qwen identified an outbound request and the quote names the workbook format.",
+            "grade": "Correct"
+          }
+        },
+        {
+          "id": "A15",
+          "text": "We'd like the territory report as an Excel attachment in addition to today's PDF.",
+          "score": 0.607368,
+          "baseline": "Check the requested format, timing or qualification.",
+          "answer": {
+            "intent": "export",
+            "quote": "We'd like the territory report as an Excel attachment in addition to today's PDF."
+          },
+          "elapsed_ms": 1492.26,
+          "standard": {
+            "decision": "review",
+            "reason": "A current request could not be established.",
+            "grade": "Pending"
+          },
+          "cautious": {
+            "decision": "review",
+            "reason": "A current request could not be established.",
+            "grade": "Pending"
+          }
+        },
+        {
+          "id": "A17",
+          "text": "The Excel integration is fine. Is there any way to get our annual audit out as XLSX too?",
+          "score": 0.610804,
+          "baseline": "A clear request, outbound action and Excel format must occur together.",
+          "answer": {
+            "intent": "export",
+            "quote": "The Excel integration is fine. Is there any way to get our annual audit out as XLSX too?"
+          },
+          "elapsed_ms": 1755.83,
+          "standard": {
+            "decision": "include",
+            "reason": "Qwen identified an outbound request and the quote names the workbook format.",
+            "grade": "Correct"
+          },
+          "cautious": {
+            "decision": "include",
+            "reason": "Qwen identified an outbound request and the quote names the workbook format.",
+            "grade": "Correct"
+          }
+        },
+        {
+          "id": "A19",
+          "text": "Could we have an XLSX copy of these equipment inspection scores?",
+          "score": 0.461056,
+          "baseline": "A clear request, outbound action and Excel format must occur together.",
+          "answer": {
+            "intent": "export",
+            "quote": "Could we have an XLSX copy of these equipment inspection scores?"
+          },
+          "elapsed_ms": 1407.15,
+          "standard": {
+            "decision": "include",
+            "reason": "Qwen identified an outbound request and the quote names the workbook format.",
+            "grade": "Correct"
+          },
+          "cautious": {
+            "decision": "include",
+            "reason": "Qwen identified an outbound request and the quote names the workbook format.",
+            "grade": "Correct"
+          }
+        },
+        {
+          "id": "A20",
+          "text": "Our Excel workbook download is great. Please send a tutorial on formulas.",
+          "score": 0.439069,
+          "baseline": "A clear request, outbound action and Excel format must occur together.",
+          "answer": {
+            "intent": "feedback",
+            "quote": "Our Excel workbook download is great."
+          },
+          "elapsed_ms": 1084.08,
+          "standard": {
+            "decision": "exclude",
+            "reason": "The quoted wording supports a different intent from a new Excel export.",
+            "grade": "Correct"
+          },
+          "cautious": {
+            "decision": "review",
+            "reason": "The quote omits part of the message. Check the full request.",
+            "grade": "Pending"
+          }
+        },
+        {
+          "id": "A24",
+          "text": "Is the Excel export available on your base plan? I am checking licensing terms only.",
+          "score": 0.565428,
+          "baseline": "A clear request, outbound action and Excel format must occur together.",
+          "answer": {
+            "intent": "feedback",
+            "quote": "Is the Excel export available on your base plan? I am checking licensing terms only."
+          },
+          "elapsed_ms": 1559.93,
+          "standard": {
+            "decision": "review",
+            "reason": "The quote lacks a clear cue for this alternative intent.",
+            "grade": "Pending"
+          },
+          "cautious": {
+            "decision": "review",
+            "reason": "The quote lacks a clear cue for this alternative intent.",
+            "grade": "Pending"
+          }
+        }
+      ]
+    }
+  }
+}

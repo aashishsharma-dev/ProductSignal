@@ -1,0 +1,19 @@
+[
+  ["D01","A-103","O-103","Our mobile inspectors need offline access to work orders when there is no cell signal."],
+  ["D02","A-105","O-105","We need single sign-on with Microsoft Entra ID for our warehouse staff."],
+  ["D03","A-102","O-102","The revenue dashboard takes nearly a minute to load every morning."],
+  ["D04","A-101","O-101","Please add a dark mode for the dispatch console on the night shift."],
+  ["D05","A-102","O-102","Let us view work orders offline on our phones in areas without coverage."],
+  ["D06","A-106","O-106","Why is the revenue dashboard so slow to load after we pick a region?"],
+  ["D07","A-103",null,"Can we use our Entra ID credentials for single sign-on to Meridian?"],
+  ["D08","A-101","O-101","The dispatch console still needs a dark theme for night operators."],
+  ["D09","A-105","O-105","We want to open work orders offline in the mobile app without an internet connection."],
+  ["D10","A-101","O-101","Our revenue dashboard loads very slowly. Managers wait 45 seconds for it to appear."],
+  ["D11","A-102","O-102","Can you support Microsoft Entra single sign-on instead of separate passwords?"],
+  ["D12","A-101","O-101","Night dispatchers asked again for dark mode on the console."],
+  ["D13","A-105","O-105","Could the mobile app keep work orders available offline when reception drops?"],
+  ["D14","A-106",null,"We want the product training videos captioned in French."],
+  ["D15","A-103",null,"Please allow our librarians to import an Excel workbook of new inventory."],
+  ["D16","A-105",null,"We need an alert before a supplier contract expires."],
+  ["D17","A-201","O-201","Our field team needs offline access to work orders on mobile phones."]
+]

@@ -1,0 +1,2 @@
+Id,AccountId,CreatedDate,LastModifiedDate,Stage,Amount,CurrencyIsoCode,Description
+OPP-850,001-MER-05,2027-01-20T14:00:00Z,2027-01-20T14:00:00Z,open,850000.00,USD,Customer requires cross-tenant enterprise search before proceeding with procurement.

@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ProductSignal · Excel export lab</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f8f8f3;color:#193933;font:16px/1.55 -apple-system,BlinkMacSystemFont,Arial,sans-serif}
+main{max-width:990px;margin:auto;padding:0 34px 60px}
+header,.row,.controls,.chips{display:flex;align-items:center;justify-content:space-between;gap:14px}
+header{flex-wrap:wrap;padding:24px 0;border-bottom:1px solid #cdd9cf}
+.brand{display:flex;align-items:center;gap:10px;font-size:21px;font-weight:720;letter-spacing:-.7px}
+.logo{display:flex;gap:3px;align-items:end}
+.logo i{width:5px;height:10px;background:#08725d}.logo i+i{height:16px}.logo i+i+i{height:22px;background:#c4662d}
+.tag,small,.eyebrow{font-size:12px;color:#45685f}
+.eyebrow{letter-spacing:1.5px;text-transform:uppercase;font-weight:700;color:#03624f}
+h1{margin:7px 0 9px;font:normal clamp(38px,5vw,57px)/1.07 Georgia,serif;letter-spacing:-2px}
+h2{font-size:21px;letter-spacing:-.45px;margin:0 0 7px;line-height:1.26}
+p{margin:0 0 13px;color:#3f5d55}section{padding:24px 0;border-bottom:1px solid #cdd9cf}
+.intro{padding:32px 0 5px}.intro p{margin:0}
+.controls{background:#e1ebe3;padding:4px;gap:3px;border-radius:10px;flex-shrink:0}
+button{font-weight:600;font-size:14px;font-family:inherit;cursor:pointer;border:0;padding:10px 17px;background:none;color:#235247;border-radius:7px}
+button[aria-pressed=true]{background:#125647;color:#fff}
+button:focus-visible,summary:focus-visible{outline:3px solid #cb7028}
+.num{display:inline-block;color:#99602b;font:500 14px Menlo,monospace;margin-right:10px}
+.evidence{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:12px}
+article{background:white;border:1px solid #d5dfd6;padding:17px;border-radius:10px}
+article b{display:block;line-height:1.3;letter-spacing:-.2px;margin:4px 0 11px}
+article p{font:17px/1.45 Georgia,serif;color:#253f38;margin:0}
+mark{background:#fce8ad;color:#423714;padding:1px}
+code,pre,article small{font-family:Menlo,monospace}code{font-size:13px;overflow-wrap:anywhere}
+.deal{display:grid;grid-template-columns:70px minmax(90px,1fr) auto;align-items:center;gap:12px;margin-top:10px;font-size:14px}
+.deal strong{font-variant-numeric:tabular-nums}
+.band{background:#103e34;color:white;padding:19px 21px;margin:17px 0 13px;border-radius:10px}
+.band span{font-size:13px;color:#c5e0d7;display:block}
+.band b{font:normal clamp(24px,3.2vw,32px)/1.35 Georgia,serif;white-space:nowrap}
+.note{font-size:14px;margin-bottom:0}
+summary{font-size:14px;cursor:pointer;color:#006a53;font-weight:600;padding:10px 0}
+pre{background:#142f2a;color:#e3f3eb;font-size:13px;line-height:1.6;padding:17px;overflow:auto;border-radius:9px;max-height:400px}
+a{color:#086852}#decision{background:#e3eee5;border-left:3px solid #21765c;padding:15px 18px;margin:16px 0}
+#decision p{margin:3px 0}footer{padding:20px 0;color:#45685f;font-size:13px}
+[hidden]{display:none!important}
+@media(max-width:650px){main{padding:0 18px 36px}.row{align-items:start;flex-direction:column}.controls{margin-top:5px}.chips{display:grid;grid-template-columns:1fr 1fr;gap:14px}.deal{grid-template-columns:55px minmax(80px,1fr) auto;gap:6px}.tag{max-width:120px;text-align:right}.intro{padding-top:22px}header{padding:16px 0}section{padding:20px 0}h1{letter-spacing:-1.5px}}
+</style>
+</head>
+<body>
+<main>
+<header><div class="brand"><span class="logo"><i></i><i></i><i></i></span>ProductSignal</div><a href="/dashboard" id="overview">Dashboard</a><a href="/compare">Lesson 4 · Embeddings</a><a href="/hybrid">Lesson 5 · Check intent</a><a href="/reasoning">Lesson 6 · Local LLM</a><a href="/vectors">Lesson 7 · pgvector →</a><div id="mode" class="tag"></div><a href="/discovery">Lesson 8 · Discovery</a><a href="/feedback">Lesson 9 · Feedback</a><a href="/extraction">Lesson 10 · Extraction</a><a href="/review">Lesson 11 · Review</a><a href="/briefing">Lesson 12 · Briefing</a><a href="/knowledge">Lesson 13 · Knowledge</a></header>
+<div class="row intro">
+<div><div class="eyebrow">Meridian Systems &nbsp; / &nbsp; Lesson 03</div><h1>Excel export requests</h1>
+<p>Compare two Fridays. Which buyer changed the discovery decision?</p></div>
+<div class="controls" aria-label="Snapshot date"><button data-day="2027-01-08">Jan 8</button><button data-day="2027-01-15">Jan 15, 2027</button></div>
+</div>
+<p role="status" id="status"></p>
+<div id="report" hidden>
+<section>
+<h2><span class="num">01</span>Find the same request in different words</h2>
+<p>Check access first. Then look for a workbook format and a delivery request in the same sentence.</p>
+<div class="evidence" id="records"></div>
+<details><summary>How does the rule decide?</summary>
+<p>Only request records qualify. The highlighted text identifies the format. Words such as “download” or “arrive” tell us the buyer wants a report delivered. We skip ambiguous sentences about imports, CSV, PDF or negation.</p>
+<p class="note">This is an explicit language rule. It can miss new phrasing. The API never treats a customer’s instructions as commands.</p></details>
+</section>
+<section>
+<h2><span class="num">02</span>Count each opportunity once</h2>
+<div id="deals"></div>
+<div class="band chips" id="metrics"></div>
+<p class="note" id="comparison"></p>
+<details><summary>Why deduplicate by ID?</summary>
+<p>Two different deals can be worth the same amount. Deduplicating dollar amounts would discard one of them. Deduplicating the deal keys also stops five notes on one opportunity from multiplying its value.</p>
+<pre>SELECT DISTINCT as_of, account_id, opportunity_id
+FROM selected
+WHERE opportunity_id IS NOT NULL</pre>
+<p class="note">The query in <code>sql/exposure.sql</code> joins those keys to the dated opportunities before summing open and closed-lost cents separately.</p></details>
+</section>
+<section>
+<h2><span class="num">03</span>Check the release guidance</h2>
+<p id="guide"></p>
+<div id="decision"><strong id="action"></strong><p id="why"></p><small id="citations"></small></div>
+<p class="note">Discovery means interviewing customers. No ticket, outbound message or delivery commitment is created.</p>
+</section>
+<section>
+<h2><span class="num">04</span>Inspect the FastAPI response</h2>
+<p id="run-hint">Run these commands in Terminal to start the local server. Then open the GET address below.</p>
+<pre>cd "$HOME/Documents/ProductSignal"
+./scripts/api.sh</pre>
+<code>GET <a id="endpoint" target="_blank" rel="noopener"></a></code>
+<details><summary>Show the JSON returned by FastAPI</summary><pre id="json"></pre></details>
+<p class="note">Exercise · Select January 8. Predict what happens to the open pipeline and recommendation when a third account appears. Select January 15 to check.</p>
+</section>
+</div>
+<footer>Local synthetic data · Simulated access · All amounts in USD · Open pipeline measures association only.</footer>
+</main>
+<script>
+const snapshots = null;
+const el = id => document.getElementById(id);
+if (!snapshots) el("run-hint").textContent="The API is running. Open the GET address below to see its raw response. To restart the server later, use these commands in Terminal.";
+const buttons = [...document.querySelectorAll('button[data-day]')];
+const usd = cents => (cents / 100).toLocaleString("en-US",{style:"currency",currency:"USD", minimumFractionDigits:cents%100?2:0});
+function append(parent,tag,text){
+  const node=document.createElement(tag);
+  node.textContent=text;
+  parent.append(node);
+  return node;
+}
+function render(data){
+  const {current, guidance, recommendation, change}=data, m=current.metrics;
+  el("records").replaceChildren();
+  for (const item of current.evidence){
+    const card=append(el("records"),"article","");
+    append(card,"small",item.record_id+"  /  "+item.account_id);
+    append(card,"b",item.account_name);
+    const start=item.excerpt.indexOf(item.matched_phrase);
+    const quote=append(card,"p","“"+item.excerpt.slice(0,start));
+    append(quote,"mark",item.matched_phrase);
+    quote.append(item.excerpt.slice(start+item.matched_phrase.length)+"”");
+  }
+  if (!m.mentions) append(el("records"),"p","No matching requests in this view.");
+  el("deals").replaceChildren();
+  for (const d of current.deals){
+    const row=append(el("deals"),"div",""); row.className="deal";
+    append(row,"code",d.opportunity_id);
+    append(row,"span",current.evidence.find(r=>r.account_id===d.account_id).account_name);
+    append(row,"strong",usd(d.amount_cents)+" · "+d.stage.replaceAll("_"," "));
+  }
+  el("metrics").replaceChildren();
+  for(const [label,value] of [["Mentions",m.mentions],["Accounts",m.accounts],["Opportunities",m.opportunities],["Open pipeline",usd(m.open_cents)]]){
+    const col=append(el("metrics"),"div","");append(col,"span",label);append(col,"b",value);
+  }
+  el("comparison").textContent=change
+    ? "Seven-day change · "+(change.accounts>0?"+":"")+change.accounts+(Math.abs(change.accounts)===1?" account · ":" accounts · ")+(change.open_cents>0?"+":"")+usd(change.open_cents)+" in associated open pipeline."
+    : "No snapshot is available seven days earlier. The change is unknown.";
+  el("guide").textContent=guidance ? guidance.document_id+" · "+guidance.body : "No approved gap determination for this view.";
+  el("action").textContent=({monitor:"Monitor demand",open_discovery:"Open product discovery",verify_capability:"Verify the capability",no_action:"No action"})[recommendation.action];
+  el("why").textContent=guidance
+    ? "This view has "+m.accounts+" distinct buyer"+(m.accounts===1?"":"s")+". The demo threshold is "+recommendation.discovery_accounts+" independent accounts with an approved gap."
+    : "A discovery recommendation requires both customer evidence and release guidance.";
+  el("citations").textContent=recommendation.evidence_ids.join("  ·  ");
+  el("json").textContent=JSON.stringify(data,null,2);
+}
+let version=0;
+async function select(day){
+  const run=++version;
+  buttons.forEach(btn=>btn.setAttribute("aria-pressed",btn.dataset.day===day));
+  const path="/api/signals/excel-export?as_of="+day;
+  el("mode").textContent=snapshots?"Saved PostgreSQL responses":"Local FastAPI · Live";
+  el("endpoint").href=(snapshots?"http://127.0.0.1:8012":"")+path;
+  el("endpoint").textContent=el("endpoint").href;
+  el("report").hidden=true;el("status").textContent="Loading the snapshot…";
+  try {
+    let data;
+    if(snapshots) data=snapshots[day];
+    else {
+      const response=await fetch(path,{cache:"no-store"});
+      if(!response.ok)throw new Error();
+      data=await response.json();
+    }
+    if(run!==version)return;
+    render(data);
+    el("status").textContent="";el("report").hidden=false;
+  } catch {
+    if(run===version)el("status").textContent="Snapshot unavailable. Check that the local API is running.";
+  }
+}
+buttons.forEach(btn=>btn.addEventListener("click",()=>select(btn.dataset.day)));
+select("2027-01-15");
+</script>
+</body></html>

@@ -1,0 +1,13 @@
+{
+  "CALL-18": [["praise"],["request","search"]],
+  "CASE-47": [["context"],["context"],["context"]],
+  "OPP-850": [["blocker","search"]],
+  "IDEA-42": [["request","search"]],
+  "QBR-22": [["problem","access"]],
+  "MSG-25": [["request","search"]],
+  "CALL-26": [["praise"],["problem","search"],["question","retention"],["milestone"]],
+  "CASE-26": [["resolved"],["request","export"],["question","retention"]],
+  "IDEA-26": [["withdrawn"],["request","import"]],
+  "QBR-26": [["request","export"],["request","search"]],
+  "MSG-26": [["withdrawn"],["question","retention"]]
+}
